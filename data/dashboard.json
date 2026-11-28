@@ -47477,16 +47477,52 @@
   ],
   "journalists": [
     {
-      "id": "Fabrizio Romano:CBMingFBVV95cUxQc1FSbmw2cmwwVDR0dXFnOHVFbFc1TExqb3lWRlVQYXBNeDlkaDRIZ1RIaTlTd1BXS3BQQ2l1UURNTjlVdmtDTWJub1B2UVZPZkpnVUlTU2tFOElxMnFVLUJPdzZyRGxrcDhvRnd5T3FjQVdQX2N5MEM2M3oxZFlsRVJxd0ozZTNmbWFxRmIxd0FKWHdqZFZSMG1VUWxqdw",
+      "id": "Rob Dawson:CBMinAFBVV95cUxNX1BXX1hBZlR3SE1mU1E1ZTk0bTFPYVlrODNPYVpWc3Z1R2Z1WHJwTkZvX1lkY1BpYlFkRHJNUlN2RXJaS1hjZVdqU0kyOS1IazV5Z3JLRzJkN2w4bGxEc0ZrVUZsX3Y0WWthajhPNWJFQ1gxR3V1ZXFablNuTENrUXI3SjVNRVhLSnV1cjRMcGVJT2R4NndXS3VvZWY",
+      "reporter": "Rob Dawson",
+      "reporterZh": "罗布·道森",
+      "reporterOutlet": "ESPN 曼联跟队",
+      "source": "ESPN",
+      "tier": 1,
+      "title": "Man United's survival hopes under Pochettino hinge on December",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX1BXX1hBZlR3SE1mU1E1ZTk0bTFPYVlrODNPYVpWc3Z1R2Z1WHJwTkZvX1lkY1BpYlFkRHJNUlN2RXJaS1hjZVdqU0kyOS1IazV5Z3JLRzJkN2w4bGxEc0ZrVUZsX3Y0WWthajhPNWJFQ1gxR3V1ZXFablNuTENrUXI3SjVNRVhLSnV1cjRMcGVJT2R4NndXS3VvZWY?oc=5",
+      "published": "2026-11-28T19:32:00.000Z",
+      "titleZh": "Man United's survival hopes under Pochettino hinge on December"
+    },
+    {
+      "id": "Chris Wheeler:CBMipgFBVV95cUxPNWtrM1FvWWRqTzYxSWFNak5NV2lsb3Jmc3ZnOVdQTFczNHZycmNyNXFGMmwwOHF3cXNEN29GY3loQUVzN3ZSZnFHbVlhTDNEaTA4eXB0N21XUFV0RkZUeFYwdEdYODRnbDl1R3NVZ0wwYjZSenAxNXJ1MTZaSHc0NFoxOHI2MGp5ek1nR1NHX3dCVElQRnZmUGhPb0p0ZUxhaW1yb1RB",
+      "reporter": "Chris Wheeler",
+      "reporterZh": "克里斯·惠勒",
+      "reporterOutlet": "每日邮报曼联跟队",
+      "source": "Daily Mail",
+      "tier": 2,
+      "title": "Manchester United vs Brentford - Premier League LIVE",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNWtrM1FvWWRqTzYxSWFNak5NV2lsb3Jmc3ZnOVdQTFczNHZycmNyNXFGMmwwOHF3cXNEN29GY3loQUVzN3ZSZnFHbVlhTDNEaTA4eXB0N21XUFV0RkZUeFYwdEdYODRnbDl1R3NVZ0wwYjZSenAxNXJ1MTZaSHc0NFoxOHI2MGp5ek1nR1NHX3dCVElQRnZmUGhPb0p0ZUxhaW1yb1RB?oc=5",
+      "published": "2026-11-28T19:14:30.000Z",
+      "titleZh": "Manchester United vs Brentford - Premier League LIVE"
+    },
+    {
+      "id": "Rob Dawson:CBMiiwFBVV95cUxQbk94SXBoRUZkaVJCUTVRQTJMRlh6dDZJV2N0d1U1U3JuenN5anhwblNQb1FNTE9CNjB2YVFpSzFRZktRNTI4b0VMaVBZM0NzOUxFNjg4Nk10SXhDam9SSnFvZ3Y5TDV1VHlfZThkSWFFTU9aaW5CdVA1U0F5S1VQYXdseXhuOFpzWWZ3",
+      "reporter": "Rob Dawson",
+      "reporterZh": "罗布·道森",
+      "reporterOutlet": "ESPN 曼联跟队",
+      "source": "ESPN",
+      "tier": 1,
+      "title": "Man United at risk of going bottom of Premier League after 4-0 Brentford loss",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbk94SXBoRUZkaVJCUTVRQTJMRlh6dDZJV2N0d1U1U3JuenN5anhwblNQb1FNTE9CNjB2YVFpSzFRZktRNTI4b0VMaVBZM0NzOUxFNjg4Nk10SXhDam9SSnFvZ3Y5TDV1VHlfZThkSWFFTU9aaW5CdVA1U0F5S1VQYXdseXhuOFpzWWZ3?oc=5",
+      "published": "2026-11-28T16:55:00.000Z",
+      "titleZh": "Man United at risk of going bottom of Premier League after 4-0 Brentford loss"
+    },
+    {
+      "id": "Fabrizio Romano:CBMifEFVX3lxTE41cmF5WXZqcjR4Tm1DR18yci1UMlgwV09wNEE3Wmp6OXZWOFpoTU9URkhtbEhlUWIyWWxJRlBaX0FzaVBSUGw5eFpqQklHNlh4X0tQUHlCMWJVcHFTVk43S05odmcxNmp5bFRfcUVJeld1UFZJS19CZUdPemPSAYIBQVVfeXFMTkNIUWlOOXZnc3hqUXJ1VzlLcnM5VkVpLUZNbUxrWmJ4a3lxbzlULWJpYWNGQ3ZNZF9aa1ByZThiMTZZRjlldEtZRjVsWlQ5MzlBcFNlNjdfTTlrLUJpakgtaTNFbTZxN3lrWFlGaFRTTnctYlRhWEcxNkRQTVF4VUNhQQ",
       "reporter": "Fabrizio Romano",
       "reporterZh": "法布里齐奥·罗马诺",
       "reporterOutlet": "国际转会记者",
-      "source": "Football365",
+      "source": "utdreport",
       "tier": 1,
-      "title": "Fabrizio Romano reveals Man Utd plan for Marcus Rashford with Pochettino key",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc1FSbmw2cmwwVDR0dXFnOHVFbFc1TExqb3lWRlVQYXBNeDlkaDRIZ1RIaTlTd1BXS3BQQ2l1UURNTjlVdmtDTWJub1B2UVZPZkpnVUlTU2tFOElxMnFVLUJPdzZyRGxrcDhvRnd5T3FjQVdQX2N5MEM2M3oxZFlsRVJxd0ozZTNmbWFxRmIxd0FKWHdqZFZSMG1VUWxqdw?oc=5",
-      "published": "2026-11-28T11:28:47.000Z",
-      "titleZh": "法布里齐奥·罗马诺透露曼联对马库斯·拉什福德的计划，波切蒂诺是关键"
+      "title": "Just in: Romano confirms dropped Man Utd star will leave in January",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41cmF5WXZqcjR4Tm1DR18yci1UMlgwV09wNEE3Wmp6OXZWOFpoTU9URkhtbEhlUWIyWWxJRlBaX0FzaVBSUGw5eFpqQklHNlh4X0tQUHlCMWJVcHFTVk43S05odmcxNmp5bFRfcUVJeld1UFZJS19CZUdPemPSAYIBQVVfeXFMTkNIUWlOOXZnc3hqUXJ1VzlLcnM5VkVpLUZNbUxrWmJ4a3lxbzlULWJpYWNGQ3ZNZF9aa1ByZThiMTZZRjlldEtZRjVsWlQ5MzlBcFNlNjdfTTlrLUJpakgtaTNFbTZxN3lrWFlGaFRTTnctYlRhWEcxNkRQTVF4VUNhQQ?oc=5",
+      "published": "2026-11-28T15:36:38.000Z",
+      "titleZh": "Just in: Romano confirms dropped Man Utd star will leave in January"
     },
     {
       "id": "James Ducker:CBMipgFBVV95cUxNRTd5aVlWQ0dQMEYyQTJ6Mi1Vb1pPbmZxaTVqM0RuX093OTE0dl9fakV0Vzd2V3ZtVTkxbjVvSzB2ek9tdGU3VGZFdE01dG5vbHZHekdzbkNGV1lXMzMtbklEaXllQ2JaczBsYi1oblFCYkJPSTVWU3E2N19nMjJlUHBYcm4wbUk0YklQbDc2QjQxdXdDSTkxWGNCQ2c1UExfbHpkVDZR",
@@ -47533,7 +47569,7 @@
       "tier": 1,
       "title": "Manchester United activate option to extend Bruno Fernandes contract - The Athletic",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXBMY2VBeWU4NXp3MzdVVl82MDdLWjN2MlVmUzNNYUlHX2VCQ3lWRDZpZ1dLXzVKOUI3dWpqMzhfOXFxaWctdF9QNE95WThVM3NFLUdSa1pOQUhhQ3pIOWhQaV9jYXBkVEMyRURTZXhMV3p1T29UeWpLRkFwekxpNzl3VjAwY1hWTjA1U0xRRkQwTlJNdEh0YVhWT2hteUZQRkx0cw?oc=5",
-      "published": "2026-11-27T13:59:28.000Z",
+      "published": "2026-11-27T14:04:30.000Z",
       "titleZh": "曼联行使布鲁诺·费尔南德斯合同的续约选项 - The Athletic"
     },
     {
@@ -47545,7 +47581,7 @@
       "tier": 1,
       "title": "The 2027 Transfer DealSheet: Latest on Man Utd, Arsenal, Liverpool, Real Madrid and more - The Athletic",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYzdTTkxpcFB2ckI4clNvX0E5OG0xd1VWY1ZFd2V1TlZadExPM3FiWlRNRGprY0Ixd3FpRkhwSTFDVkZoRnR4SWszbE93Rmd2Z2N3LUFXSW5ZbEpTTGJTQVFpdWIxT2RhTmxnUkxicWRIUkNvQkVYV1l3cnJJTUx5U2dfdk41TXBXd2xuZWY1b0FfZUpnSU5UYTNTTUVsNVJhcHU3QV9mblJYYWVJck9FZ01fSUpUd2JVQkY4Y21DdjVvUWtvc2d4bFV5WEkyaGNzbUE?oc=5",
-      "published": "2026-11-27T07:50:46.000Z",
+      "published": "2026-11-27T10:47:00.000Z",
       "titleZh": "2027年转会交易清单：曼联、阿森纳、利物浦、皇家马德里等球队的最新消息 - The Athletic"
     },
     {
@@ -47633,18 +47669,6 @@
       "titleZh": "里斯本竞技对曼联回顾"
     },
     {
-      "id": "Rob Dawson:CBMipwFBVV95cUxNNzRSQ2NiazVTUURJYUNpOHNTemxncEFSLWN1U0V5TkFZaG56VVEtUmlhVDZQclFkQVBxOEhlNXVBOUhXWGRkS0JnMWtFVDl2eklldmwxMzlheTE2eENZd0ZtaUpocGNyUkNheGhnSDhzOUlfaWRhNC1jdlNPYzh0VG5tUTkzU29jWHB6dFoxOTVERXREc1NpdXAxN3VOR2paU1owdG1yQQ",
-      "reporter": "Rob Dawson",
-      "reporterZh": "罗布·道森",
-      "reporterOutlet": "ESPN 曼联跟队",
-      "source": "ESPN",
-      "tier": 1,
-      "title": "Mauricio Pochettino: Man United were 'punished' by officials in Sporting draw",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNzRSQ2NiazVTUURJYUNpOHNTemxncEFSLWN1U0V5TkFZaG56VVEtUmlhVDZQclFkQVBxOEhlNXVBOUhXWGRkS0JnMWtFVDl2eklldmwxMzlheTE2eENZd0ZtaUpocGNyUkNheGhnSDhzOUlfaWRhNC1jdlNPYzh0VG5tUTkzU29jWHB6dFoxOTVERXREc1NpdXAxN3VOR2paU1owdG1yQQ?oc=5",
-      "published": "2026-11-26T00:01:00.000Z",
-      "titleZh": "毛里西奥·波切蒂诺：曼联在与里斯本竞技的平局中被裁判“惩罚”"
-    },
-    {
       "id": "Rob Dawson:CBMipAFBVV95cUxPNHZ1bE92MTF1NzROSzNkRjcybUFGcjlfZ2ZNTDI3Rk16Q213a0FSSThSYll0dlhyNk81QXV2NDE3b0VmMVd0dzZidXluQnhnMlE2MEVqSDJuZW9IVmY3RzNXc1g1VndmTkVNdHVqd2l4Q2R4NGtiMzlfeTd1M252a194MlBZUXZEUGI4SW92QUJaemV3QWJjdW9CLVVpaHRoM1R4UA",
       "reporter": "Rob Dawson",
       "reporterZh": "罗布·道森",
@@ -47693,16 +47717,16 @@
       "titleZh": "波切蒂诺在德里赫特身上的赌注代价高昂，但曼联的问题更为深层次"
     },
     {
-      "id": "Chris Wheeler:CBMioAJBVV95cUxPVmNCclZxNWRHUHN4Wm9tOHNIWHRKUDRPWVRvZWVaMDRzQ0s3WHV4UkJrNno0azM2UjJ6UTVBVnRhVW96bmdGVTcyaWZXWHFRWW1DSlJ2ZDZjdUFOU2NYTUo2dE4ycFBWQUlINzRZM1NSemVuT3paTDFoTm1ad3RuVEF2MWl4dW8yWlgyc2xNYlJ3UEZ0bXVfcld5d1RWblg2eUVPbWM3cVdlRy1NYWVsc2x2QnRFQ0N1OFJ2NHVpNkFUUldoZmJLbEhyUFdKTUV6blhXLVlKa2ExWVZuR2dxZDBKdFdmWmk0TVlWdDhPX3QtVHhQVFZzaEFOOFV3QTBLY0ZKQkY3Y0gzUEF1Q2hYdlJlQXFuZzRjMUhnNlRjeEU",
-      "reporter": "Chris Wheeler",
-      "reporterZh": "克里斯·惠勒",
-      "reporterOutlet": "每日邮报曼联跟队",
-      "source": "Daily Mail",
-      "tier": 2,
-      "title": "Man Utd need all of Pochettino's powers to get them out of drop zone",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVmNCclZxNWRHUHN4Wm9tOHNIWHRKUDRPWVRvZWVaMDRzQ0s3WHV4UkJrNno0azM2UjJ6UTVBVnRhVW96bmdGVTcyaWZXWHFRWW1DSlJ2ZDZjdUFOU2NYTUo2dE4ycFBWQUlINzRZM1NSemVuT3paTDFoTm1ad3RuVEF2MWl4dW8yWlgyc2xNYlJ3UEZ0bXVfcld5d1RWblg2eUVPbWM3cVdlRy1NYWVsc2x2QnRFQ0N1OFJ2NHVpNkFUUldoZmJLbEhyUFdKTUV6blhXLVlKa2ExWVZuR2dxZDBKdFdmWmk0TVlWdDhPX3QtVHhQVFZzaEFOOFV3QTBLY0ZKQkY3Y0gzUEF1Q2hYdlJlQXFuZzRjMUhnNlRjeEU?oc=5",
-      "published": "2026-11-24T15:28:47.000Z",
-      "titleZh": "曼联需要波切蒂诺的全部能力来帮助他们摆脱降级区"
+      "id": "James Ducker:CBMipgFBVV95cUxPdDc4dzd3VEVDX2ZrQnNsNlhvY0dILWpmVEhNN0FWYTRreGtIanJpdnRDdUlHM1dQaktXcDRKR0toNEh4NmVwcXN6cTdxNEk1THkwaGpRM0ZKMjZXcUlydDYxa1pudHhIdkFsTURGaDVaWXp3NTI2M1dfbFZ0dlpHQW9TT19LX1pHazFGUUhZRnRqdjlVX0ZaUDktd1EwS0JGRkVQVEln",
+      "reporter": "James Ducker",
+      "reporterZh": "詹姆斯·达克",
+      "reporterOutlet": "每日电讯报",
+      "source": "The Telegraph",
+      "tier": 1,
+      "title": "Pochettino rages about Yoro red-card controversy",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdDc4dzd3VEVDX2ZrQnNsNlhvY0dILWpmVEhNN0FWYTRreGtIanJpdnRDdUlHM1dQaktXcDRKR0toNEh4NmVwcXN6cTdxNEk1THkwaGpRM0ZKMjZXcUlydDYxa1pudHhIdkFsTURGaDVaWXp3NTI2M1dfbFZ0dlpHQW9TT19LX1pHazFGUUhZRnRqdjlVX0ZaUDktd1EwS0JGRkVQVEln?oc=5",
+      "published": "2026-11-24T16:47:00.000Z",
+      "titleZh": "Pochettino rages about Yoro red-card controversy"
     },
     {
       "id": "Simon Stone:CBMiaEFVX3lxTE5YVGw3YUJ0bHVqS3pOYy1sdFJNY25YdVhQa1JYNU5kMWgwemViTHdxN2luWEFRVW42RjZCLWt3azNrLXVQS2ttYTI4S1NpTlBKT2Y3NGpzd2x4dmVVZ3djaDI0M2dtZkk5",
@@ -47715,18 +47739,6 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YVGw3YUJ0bHVqS3pOYy1sdFJNY25YdVhQa1JYNU5kMWgwemViTHdxN2luWEFRVW42RjZCLWt3azNrLXVQS2ttYTI4S1NpTlBKT2Y3NGpzd2x4dmVVZ3djaDI0M2dtZkk5?oc=5",
       "published": "2026-11-24T08:46:15.000Z",
       "titleZh": "曼联新闻：1月份会是曼联需要的答案吗？"
-    },
-    {
-      "id": "Laurie Whitwell:CBMinAFBVV95cUxPcDVudWh1SGhoblBjaDNYd0EtT01GVk50alRWODJGQ0Q2MHY3ZjZhaGxrQVBlbDdld3dBVnhzdTdqZ3hnenRDbG14WUFMblEtVm5xVkJBSlhHYzhVU2FQRHEzQkdrLWhIUlFFS1ltb09jSGRvdTlDVlZBbVctcl93dVJZYmFsMm1sUUdLdHZzTi1XNzdHbkUtdkVFaWs",
-      "reporter": "Laurie Whitwell",
-      "reporterZh": "劳里·惠特韦尔",
-      "reporterOutlet": "The Athletic 曼联跟队",
-      "source": "The New York Times",
-      "tier": 1,
-      "title": "Manchester United to appeal Leny Yoro’s red card vs. Liverpool - The Athletic",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDVudWh1SGhoblBjaDNYd0EtT01GVk50alRWODJGQ0Q2MHY3ZjZhaGxrQVBlbDdld3dBVnhzdTdqZ3hnenRDbG14WUFMblEtVm5xVkJBSlhHYzhVU2FQRHEzQkdrLWhIUlFFS1ltb09jSGRvdTlDVlZBbVctcl93dVJZYmFsMm1sUUdLdHZzTi1XNzdHbkUtdkVFaWs?oc=5",
-      "published": "2026-11-23T23:32:25.000Z",
-      "titleZh": "曼联将就莱尼·约罗在对阵利物浦的比赛中被出示红牌提出上诉 - The Athletic"
     },
     {
       "id": "Chris Wheeler:CBMipwFBVV95cUxQTkM0dThrMEQzQ045MVZDREIzR3c1ODZGOVRZTkxPS0ptWWNHWExxU2piV0hOM0NlekE4c2tkcjRzQ0xPZ2l5OXdFa1cxOHJXZl9rVUFHaXYwR282Q3V0RjFTVm9GdWwtYlFGczllRTdObFpFQWdvQVZZM1d6U3NKSVN0cFlUdGliaUpJQzduaVMxazVVVklqdjVuMmFOZ1lMZEkydVpJNA",
@@ -47751,21 +47763,9 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV1VLVUxTYlE3TkxXWHZydC1HR0Rrb2syVWRuUmZxd29ZbHNPYW9YR2VEMDJGdlAxWFJtZEFNbTE1RXpYZk44cWNzSXBiQXExbFl5bGdUYWhjenlFWEtWWkplUDNNQ0JZWGZVeGwwV0JpNmJIeTlFTHVQaFBHQ3M4UFl4TWh5OUtVenJsWF9sTnhIR2lhQ2dIeGlVM0lBYS15WFhyWUQyWEZpZzU2UnNNTGt5Rlk0cVNhNEdoSg?oc=5",
       "published": "2026-11-23T21:24:34.000Z",
       "titleZh": "法布里齐奥·罗马诺透露，曼联“本周”将转会谈判列为重中之重"
-    },
-    {
-      "id": "Andy Mitten:CBMiqwFBVV95cUxNUndkdXkwWTJPa0s4MGg2Uk5XSENOT2dsTGZSdUdrX1VQQ1YyTDJrd2ZyODFUaU1Wc2NaTXlrMlY3LVE2SmdxanJDa3ZlM0JLMm5mSUwwb01XWDVMZHpHVXRfUFJ0dWV4a2ZrWnRGRHluNWhBYmpRQTh4U1NFYzBHSzFxdTdDV0JBZ2RvVnpYYlFkLWwtRTNkNmFfMXlYSThOSHhJZDI2NDkxVWM",
-      "reporter": "Andy Mitten",
-      "reporterZh": "安迪·米滕",
-      "reporterOutlet": "曼联资深记者",
-      "source": "United In Focus",
-      "tier": 2,
-      "title": "Andy Mitten reveals Lewis Hall was one of FOUR Man Utd targets",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUndkdXkwWTJPa0s4MGg2Uk5XSENOT2dsTGZSdUdrX1VQQ1YyTDJrd2ZyODFUaU1Wc2NaTXlrMlY3LVE2SmdxanJDa3ZlM0JLMm5mSUwwb01XWDVMZHpHVXRfUFJ0dWV4a2ZrWnRGRHluNWhBYmpRQTh4U1NFYzBHSzFxdTdDV0JBZ2RvVnpYYlFkLWwtRTNkNmFfMXlYSThOSHhJZDI2NDkxVWM?oc=5",
-      "published": "2026-11-23T19:00:00.000Z",
-      "titleZh": "安迪·米滕透露，刘易斯·霍尔是曼联的四个引援目标之一"
     }
   ],
-  "journalistsUpdatedAt": "2026-11-28T14:06:24.261Z",
+  "journalistsUpdatedAt": "2026-11-28T21:43:36.217Z",
   "predictions": {
     "league": {
       "formation": "4-3-3",

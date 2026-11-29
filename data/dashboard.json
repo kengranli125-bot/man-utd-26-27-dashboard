@@ -47477,6 +47477,30 @@
   ],
   "journalists": [
     {
+      "id": "Rob Dawson:CBMidEFVX3lxTE5Falh1bWFIZHdselhpOUpTT3VndTBIN0IxQ016cGpYVE5wMkFnYjVLTXRVaUpWTlVtMElGUUR5S2Z1YWpKNmFxcE93cl9CYXgtSVR1QTRBaUpFQk5jUTI5VVFJNW5FVnNZdE1hNFR5LWJxMEJZ",
+      "reporter": "Rob Dawson",
+      "reporterZh": "罗布·道森",
+      "reporterOutlet": "ESPN 曼联跟队",
+      "source": "ESPN",
+      "tier": 1,
+      "title": "Rose Teye Baah",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Falh1bWFIZHdselhpOUpTT3VndTBIN0IxQ016cGpYVE5wMkFnYjVLTXRVaUpWTlVtMElGUUR5S2Z1YWpKNmFxcE93cl9CYXgtSVR1QTRBaUpFQk5jUTI5VVFJNW5FVnNZdE1hNFR5LWJxMEJZ?oc=5",
+      "published": "2026-11-28T23:43:34.000Z",
+      "titleZh": "Rose Teye Baah"
+    },
+    {
+      "id": "David Ornstein:CBMipAFBVV95cUxQLXBMY2VBeWU4NXp3MzdVVl82MDdLWjN2MlVmUzNNYUlHX2VCQ3lWRDZpZ1dLXzVKOUI3dWpqMzhfOXFxaWctdF9QNE95WThVM3NFLUdSa1pOQUhhQ3pIOWhQaV9jYXBkVEMyRURTZXhMV3p1T29UeWpLRkFwekxpNzl3VjAwY1hWTjA1U0xRRkQwTlJNdEh0YVhWT2hteUZQRkx0cw",
+      "reporter": "David Ornstein",
+      "reporterZh": "大卫·奥恩斯坦",
+      "reporterOutlet": "The Athletic",
+      "source": "The New York Times",
+      "tier": 1,
+      "title": "Manchester United activate option to extend Bruno Fernandes contract - The Athletic",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXBMY2VBeWU4NXp3MzdVVl82MDdLWjN2MlVmUzNNYUlHX2VCQ3lWRDZpZ1dLXzVKOUI3dWpqMzhfOXFxaWctdF9QNE95WThVM3NFLUdSa1pOQUhhQ3pIOWhQaV9jYXBkVEMyRURTZXhMV3p1T29UeWpLRkFwekxpNzl3VjAwY1hWTjA1U0xRRkQwTlJNdEh0YVhWT2hteUZQRkx0cw?oc=5",
+      "published": "2026-11-28T21:25:00.000Z",
+      "titleZh": "曼联行使布鲁诺·费尔南德斯合同的续约选项 - The Athletic"
+    },
+    {
       "id": "Rob Dawson:CBMinAFBVV95cUxNX1BXX1hBZlR3SE1mU1E1ZTk0bTFPYVlrODNPYVpWc3Z1R2Z1WHJwTkZvX1lkY1BpYlFkRHJNUlN2RXJaS1hjZVdqU0kyOS1IazV5Z3JLRzJkN2w4bGxEc0ZrVUZsX3Y0WWthajhPNWJFQ1gxR3V1ZXFablNuTENrUXI3SjVNRVhLSnV1cjRMcGVJT2R4NndXS3VvZWY",
       "reporter": "Rob Dawson",
       "reporterZh": "罗布·道森",
@@ -47499,18 +47523,6 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNWtrM1FvWWRqTzYxSWFNak5NV2lsb3Jmc3ZnOVdQTFczNHZycmNyNXFGMmwwOHF3cXNEN29GY3loQUVzN3ZSZnFHbVlhTDNEaTA4eXB0N21XUFV0RkZUeFYwdEdYODRnbDl1R3NVZ0wwYjZSenAxNXJ1MTZaSHc0NFoxOHI2MGp5ek1nR1NHX3dCVElQRnZmUGhPb0p0ZUxhaW1yb1RB?oc=5",
       "published": "2026-11-28T19:14:30.000Z",
       "titleZh": "Manchester United vs Brentford - Premier League LIVE"
-    },
-    {
-      "id": "Rob Dawson:CBMiiwFBVV95cUxQbk94SXBoRUZkaVJCUTVRQTJMRlh6dDZJV2N0d1U1U3JuenN5anhwblNQb1FNTE9CNjB2YVFpSzFRZktRNTI4b0VMaVBZM0NzOUxFNjg4Nk10SXhDam9SSnFvZ3Y5TDV1VHlfZThkSWFFTU9aaW5CdVA1U0F5S1VQYXdseXhuOFpzWWZ3",
-      "reporter": "Rob Dawson",
-      "reporterZh": "罗布·道森",
-      "reporterOutlet": "ESPN 曼联跟队",
-      "source": "ESPN",
-      "tier": 1,
-      "title": "Man United at risk of going bottom of Premier League after 4-0 Brentford loss",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbk94SXBoRUZkaVJCUTVRQTJMRlh6dDZJV2N0d1U1U3JuenN5anhwblNQb1FNTE9CNjB2YVFpSzFRZktRNTI4b0VMaVBZM0NzOUxFNjg4Nk10SXhDam9SSnFvZ3Y5TDV1VHlfZThkSWFFTU9aaW5CdVA1U0F5S1VQYXdseXhuOFpzWWZ3?oc=5",
-      "published": "2026-11-28T16:55:00.000Z",
-      "titleZh": "Man United at risk of going bottom of Premier League after 4-0 Brentford loss"
     },
     {
       "id": "Fabrizio Romano:CBMifEFVX3lxTE41cmF5WXZqcjR4Tm1DR18yci1UMlgwV09wNEE3Wmp6OXZWOFpoTU9URkhtbEhlUWIyWWxJRlBaX0FzaVBSUGw5eFpqQklHNlh4X0tQUHlCMWJVcHFTVk43S05odmcxNmp5bFRfcUVJeld1UFZJS19CZUdPemPSAYIBQVVfeXFMTkNIUWlOOXZnc3hqUXJ1VzlLcnM5VkVpLUZNbUxrWmJ4a3lxbzlULWJpYWNGQ3ZNZF9aa1ByZThiMTZZRjlldEtZRjVsWlQ5MzlBcFNlNjdfTTlrLUJpakgtaTNFbTZxN3lrWFlGaFRTTnctYlRhWEcxNkRQTVF4VUNhQQ",
@@ -47561,18 +47573,6 @@
       "titleZh": "曼联启动与费尔南德斯的一年合同续约条款"
     },
     {
-      "id": "David Ornstein:CBMipAFBVV95cUxQLXBMY2VBeWU4NXp3MzdVVl82MDdLWjN2MlVmUzNNYUlHX2VCQ3lWRDZpZ1dLXzVKOUI3dWpqMzhfOXFxaWctdF9QNE95WThVM3NFLUdSa1pOQUhhQ3pIOWhQaV9jYXBkVEMyRURTZXhMV3p1T29UeWpLRkFwekxpNzl3VjAwY1hWTjA1U0xRRkQwTlJNdEh0YVhWT2hteUZQRkx0cw",
-      "reporter": "David Ornstein",
-      "reporterZh": "大卫·奥恩斯坦",
-      "reporterOutlet": "The Athletic",
-      "source": "The New York Times",
-      "tier": 1,
-      "title": "Manchester United activate option to extend Bruno Fernandes contract - The Athletic",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXBMY2VBeWU4NXp3MzdVVl82MDdLWjN2MlVmUzNNYUlHX2VCQ3lWRDZpZ1dLXzVKOUI3dWpqMzhfOXFxaWctdF9QNE95WThVM3NFLUdSa1pOQUhhQ3pIOWhQaV9jYXBkVEMyRURTZXhMV3p1T29UeWpLRkFwekxpNzl3VjAwY1hWTjA1U0xRRkQwTlJNdEh0YVhWT2hteUZQRkx0cw?oc=5",
-      "published": "2026-11-27T14:04:30.000Z",
-      "titleZh": "曼联行使布鲁诺·费尔南德斯合同的续约选项 - The Athletic"
-    },
-    {
       "id": "David Ornstein:CBMi0gFBVV95cUxNYzdTTkxpcFB2ckI4clNvX0E5OG0xd1VWY1ZFd2V1TlZadExPM3FiWlRNRGprY0Ixd3FpRkhwSTFDVkZoRnR4SWszbE93Rmd2Z2N3LUFXSW5ZbEpTTGJTQVFpdWIxT2RhTmxnUkxicWRIUkNvQkVYV1l3cnJJTUx5U2dfdk41TXBXd2xuZWY1b0FfZUpnSU5UYTNTTUVsNVJhcHU3QV9mblJYYWVJck9FZ01fSUpUd2JVQkY4Y21DdjVvUWtvc2d4bFV5WEkyaGNzbUE",
       "reporter": "David Ornstein",
       "reporterZh": "大卫·奥恩斯坦",
@@ -47581,7 +47581,7 @@
       "tier": 1,
       "title": "The 2027 Transfer DealSheet: Latest on Man Utd, Arsenal, Liverpool, Real Madrid and more - The Athletic",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYzdTTkxpcFB2ckI4clNvX0E5OG0xd1VWY1ZFd2V1TlZadExPM3FiWlRNRGprY0Ixd3FpRkhwSTFDVkZoRnR4SWszbE93Rmd2Z2N3LUFXSW5ZbEpTTGJTQVFpdWIxT2RhTmxnUkxicWRIUkNvQkVYV1l3cnJJTUx5U2dfdk41TXBXd2xuZWY1b0FfZUpnSU5UYTNTTUVsNVJhcHU3QV9mblJYYWVJck9FZ01fSUpUd2JVQkY4Y21DdjVvUWtvc2d4bFV5WEkyaGNzbUE?oc=5",
-      "published": "2026-11-27T10:47:00.000Z",
+      "published": "2026-11-27T07:50:46.000Z",
       "titleZh": "2027年转会交易清单：曼联、阿森纳、利物浦、皇家马德里等球队的最新消息 - The Athletic"
     },
     {
@@ -47663,7 +47663,7 @@
       "reporterOutlet": "每日邮报曼联跟队",
       "source": "Daily Mail",
       "tier": 2,
-      "title": "Sporting Lisbon vs Man United RECAP",
+      "title": "Sporting Lisbon vs Man United RECAP: Visitors held after having TWO goals ruled out in crazy clash",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNUtDSXlxSlhNME5iUElpa2xzNVZlY1BXd3pheTlkRTlwaUxDTk4zNURSY3pwaXZLdFN2R054NlJ1bTdiSE1TQ0NMN2U5cGdhdUZNX3EzaWo5bHBtX3p5enJQUndvdlJYVkZyamNteWdVdDRlMFQ1emt5RnpnUkxLbkdma0x6WXdla1Nsb0hWUVloN2pGLUdib21Ea0tZRWhpYTJobzV2aXlPa2ZFZnNUU3BfSXlDYURGU2U5RFI2c3NDd3dL?oc=5",
       "published": "2026-11-26T00:02:00.000Z",
       "titleZh": "里斯本竞技对曼联回顾"
@@ -47765,7 +47765,7 @@
       "titleZh": "法布里齐奥·罗马诺透露，曼联“本周”将转会谈判列为重中之重"
     }
   ],
-  "journalistsUpdatedAt": "2026-11-28T21:43:36.217Z",
+  "journalistsUpdatedAt": "2026-11-29T02:41:40.493Z",
   "predictions": {
     "league": {
       "formation": "4-3-3",

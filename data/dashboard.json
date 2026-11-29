@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:49:01.399Z",
+  "updatedAt": "2026-11-29T07:23:56.898Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "summary": {
@@ -46704,8 +46704,8 @@
       "headshot": "https://images.fotmob.com/image_resources/playerimages/422685.png",
       "goals": 4,
       "assists": 2,
-      "appearances": 10,
-      "minutes": 900
+      "appearances": 11,
+      "minutes": 990
     },
     {
       "id": "271170",
@@ -46714,8 +46714,8 @@
       "headshot": "https://images.fotmob.com/image_resources/playerimages/923312.png",
       "goals": 4,
       "assists": 0,
-      "appearances": 11,
-      "minutes": 915
+      "appearances": 12,
+      "minutes": 960
     },
     {
       "id": "259902",
@@ -46724,8 +46724,8 @@
       "headshot": "https://images.fotmob.com/image_resources/playerimages/863098.png",
       "goals": 1,
       "assists": 2,
-      "appearances": 11,
-      "minutes": 1645
+      "appearances": 12,
+      "minutes": 1708
     },
     {
       "id": "366781",
@@ -46734,8 +46734,8 @@
       "headshot": "https://images.fotmob.com/image_resources/playerimages/1526560.png",
       "goals": 1,
       "assists": 2,
-      "appearances": 7,
-      "minutes": 500
+      "appearances": 8,
+      "minutes": 570
     },
     {
       "id": "193297",
@@ -46744,8 +46744,8 @@
       "headshot": "https://images.fotmob.com/image_resources/playerimages/465960.png",
       "goals": 1,
       "assists": 1,
-      "appearances": 10,
-      "minutes": 723
+      "appearances": 11,
+      "minutes": 806
     },
     {
       "id": "233937",
@@ -46754,8 +46754,8 @@
       "headshot": "https://images.fotmob.com/image_resources/playerimages/847983.png",
       "goals": 1,
       "assists": 0,
-      "appearances": 9,
-      "minutes": 740
+      "appearances": 10,
+      "minutes": 785
     },
     {
       "id": "276327",
@@ -46764,8 +46764,8 @@
       "headshot": "https://images.fotmob.com/image_resources/playerimages/950830.png",
       "goals": 1,
       "assists": 0,
-      "appearances": 7,
-      "minutes": 496
+      "appearances": 8,
+      "minutes": 559
     },
     {
       "id": "289155",
@@ -46784,34 +46784,97 @@
       "headshot": "https://images.fotmob.com/image_resources/playerimages/1292810.png",
       "goals": 0,
       "assists": 1,
-      "appearances": 9,
-      "minutes": 726
+      "appearances": 10,
+      "minutes": 816
     },
     {
-      "id": "239350",
-      "name": "Noussair Mazraoui",
-      "nameZh": "努赛尔·马兹拉维",
-      "headshot": "https://images.fotmob.com/image_resources/playerimages/775539.png",
+      "id": "167127",
+      "name": "Luke Shaw",
+      "nameZh": "卢克·肖",
+      "headshot": "https://images.fotmob.com/image_resources/playerimages/362694.png",
       "goals": 0,
       "assists": 1,
       "appearances": 6,
-      "minutes": 1254
+      "minutes": 2098
     }
   ],
   "news": [
     {
-      "title": "Premier League live updates: Man United three down vs. Brentford",
-      "published": "2026-11-28T16:41:55Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50613817/premier-league-live-updates-manchester-united-brentford",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752454_1296x729_16-9.jpg",
-      "titleZh": "英超联赛实时更新：曼联对阵布伦特福德，落后三球"
+      "title": "Burley: Man United players are weak",
+      "published": "2026-11-28T23:07:10Z",
+      "url": "https://www.espn.com/video/clip/_/id/50626133/man-united-players-weak",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_COM_SOC_Analysis_Burley_Man_United_players_are_weak_20261128_GLOBAL/dm_261128_COM_SOC_Analysis_Burley_Man_United_players_are_weak_20261128_GLOBAL.jpg",
+      "titleZh": "伯利：曼联球员很弱"
+    },
+    {
+      "title": "Man United's survival hopes under Pochettino hinge on December",
+      "published": "2026-11-28T19:40:09Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50623674/manchester-united-pochettino-relegation-december",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752558_1296x729_16-9.jpg",
+      "titleZh": "曼联在波切蒂诺麾下保级的希望取决于 12 月的表现"
+    },
+    {
+      "title": "Mauricio Pochettino warns Man United that 'history' won't prevent relegation",
+      "published": "2026-11-29T02:42:16Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50623568/mauricio-pochettino-man-united-history-relegation",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752557_1182x665_16-9.jpg",
+      "titleZh": "毛里西奥·波切蒂诺警告曼联：“历史”并不能阻止球队降级"
+    },
+    {
+      "title": "Pochettino admits Man United's confidence is low after 'painful' defeat vs. Brentford",
+      "published": "2026-11-28T18:38:07Z",
+      "url": "https://www.espn.com/video/clip/_/id/50623297/pochettino-admits-man-united-confidence-low-painful-defeat-vs-brentford",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_COM_SOC_press_conference_Pochettino_admits_Man_UnitedE28099s_confidence_is_low_after_painful_defeat_vs/dm_261128_COM_SOC_press_conference_Pochettino_admits_Man_UnitedE28099s_confidence_is_low_after_painful_defeat_vs.jpg",
+      "titleZh": "波切蒂诺承认，在对阵布伦特福德的“痛苦”失利后，曼联的信心很低。"
+    },
+    {
+      "title": "Youri Tielemans denies Man United mentality problem after heavy Brentford loss",
+      "published": "2026-11-29T02:42:48Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622950/youri-tielemans-man-united-brentford",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752531_1296x729_16-9.jpg",
+      "titleZh": "尤里·蒂勒曼斯否认曼联在惨败布伦特福德后存在心态问题"
+    },
+    {
+      "title": "'Keep our home, not our owners' - Man United fans protest during Brentford loss",
+      "published": "2026-11-28T18:03:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622757/manchester-united-fan-protest-brentford-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752521_1296x729_16-9.jpg",
+      "titleZh": "“保卫我们的主场，而不是我们的老板”——曼联球迷在球队输给布伦特福德的比赛中抗议"
+    },
+    {
+      "title": "Hislop: Man United don't have the grit for a relegation fight",
+      "published": "2026-11-28T17:56:38Z",
+      "url": "https://www.espn.com/video/clip/_/id/50622715/man-united-grit-relegation-fight",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_COM_SOC_Analysis_Hislop_Man_United_don_have_the_grit_for_a_relegation_fight_20261128_GLOBAL/dm_261128_COM_SOC_Analysis_Hislop_Man_United_don_have_the_grit_for_a_relegation_fight_20261128_GLOBAL.jpg",
+      "titleZh": "希斯洛普：曼联没有保级大战的魄力"
+    },
+    {
+      "title": "Manchester United have the worst defense in Europe's top five leagues",
+      "published": "2026-11-29T02:44:59Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752497_1296x729_16-9.jpg",
+      "titleZh": "曼联的防守是欧洲五大联赛中最差的"
     },
     {
       "title": "Man United's dreadful defence breaks unwanted Premier League record",
-      "published": "2026-11-28T16:19:33Z",
+      "published": "2026-11-28T17:30:36Z",
       "url": "https://www.espn.com/soccer/story/_/id/50621721/man-united-brentford-premier-league-record",
       "image": "https://a.espncdn.com/photo/2026/1128/r1752459_1296x729_16-9.jpg",
       "titleZh": "曼联糟糕的防守创下英超不光彩纪录"
+    },
+    {
+      "title": "Premier League recap: Brentford rout United in Pochettino's home debut",
+      "published": "2026-11-28T17:30:03Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50613817/premier-league-live-updates-manchester-united-brentford",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752487_1296x729_16-9.jpg",
+      "titleZh": "英超联赛实时更新：曼联对阵布伦特福德，落后三球"
+    },
+    {
+      "title": "Man United at risk of going bottom of Premier League after 4-0 Brentford loss",
+      "published": "2026-11-29T02:41:50Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622177/man-united-brentford-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752489_1296x729_16-9.jpg",
+      "titleZh": "曼联在 4-0 输给布伦特福德后面临跌至英超垫底的风险"
     },
     {
       "title": "Bruno Fernandes overcomes illness to start for Man United vs. Brentford",
@@ -46819,83 +46882,9 @@
       "url": "https://www.espn.com/soccer/story/_/id/50620678/bruno-fernandes-man-united-brentford",
       "image": "https://a.espncdn.com/photo/2026/0830/r1709065_1296x729_16-9.jpg",
       "titleZh": "布鲁诺·费尔南德斯克服病痛，在曼联对阵布伦特福德的比赛中首发上场"
-    },
-    {
-      "title": "Transfer rumors, news: Manchester United's Bruno Fernandes still eyeing way out",
-      "published": "2026-11-28T14:08:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50619950/transfer-rumors-news-fernandes-manchester-united",
-      "image": "https://a.espncdn.com/photo/2026/1107/r1742541_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：曼联的布鲁诺·费尔南德斯仍在寻找出路"
-    },
-    {
-      "title": "Pochettino defends his Man United management style: 'I'm not nice'",
-      "published": "2026-11-27T16:04:46Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50612072/pochettino-defends-management-style-man-united",
-      "image": "https://a.espncdn.com/photo/2026/1127/r1752074_594x334_16-9.jpg",
-      "titleZh": "波切蒂诺为自己的曼联执教风格辩护：“我并不友善”"
-    },
-    {
-      "title": "Bruno Fernandes contract extended by Man United until 2028 - sources",
-      "published": "2026-11-27T14:38:39Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50610575/bruno-fernandes-man-united-brentford",
-      "image": "https://a.espncdn.com/photo/2026/1115/r1746239_1296x729_16-9.jpg",
-      "titleZh": "消息人士透露，曼联与布鲁诺·费尔南德斯续约至 2028 年"
-    },
-    {
-      "title": "Would any USMNT players really make Man United better if they followed Poch?",
-      "published": "2026-11-27T09:02:01Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50607825/usmnt-man-united-pochettino-transfers-sign-premier-league-usa",
-      "image": "https://a.espncdn.com/photo/2026/0806/r1698479_1296x729_16-9.jpg",
-      "titleZh": "如果美国男足国家队的球员们真的追随波切蒂诺，他们真的能让曼联变得更好吗？"
-    },
-    {
-      "title": "Hislop: Next games a 'barometer' in Man United relegation battle",
-      "published": "2026-11-26T17:43:52Z",
-      "url": "https://www.espn.com/video/clip/_/id/50605063/next-games-barometer-man-united-relegation-battle",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1126/dm_261126_COM_SOC_Analysis_Hislop_Next_games_a_barometer_in_Man_United_relegation_battle_20261126_GLOBA/dm_261126_COM_SOC_Analysis_Hislop_Next_games_a_barometer_in_Man_United_relegation_battle_20261126_GLOBA.jpg",
-      "titleZh": "希斯洛普：接下来的比赛是曼联保级大战的“晴雨表”"
-    },
-    {
-      "title": "Xabi Alonso: Wesley Fofana interview row 'closed' after apology",
-      "published": "2026-11-26T15:59:44Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50604615/xabi-alonso-wesley-fofana-chelsea",
-      "image": "https://a.espncdn.com/photo/2026/1121/r1749249_1296x729_16-9.jpg",
-      "titleZh": "哈维·阿隆索：韦斯利·福法纳的采访风波在道歉后“告一段落”"
-    },
-    {
-      "title": "FA panel details 'obvious error' in Leny Yoro red card against Liverpool",
-      "published": "2026-11-26T13:29:12Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50604016/leny-yoro-manchester-united-red-card",
-      "image": "https://a.espncdn.com/photo/2026/1124/r1750787_1296x729_16-9.jpg",
-      "titleZh": "英足总委员会详细说明了莱尼·约罗在对阵利物浦的比赛中被出示红牌的“明显错误”"
-    },
-    {
-      "title": "Fernandes 'not closing door' on Sporting return amid United contract uncertainty",
-      "published": "2026-11-26T11:14:27Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50603455/bruno-fernandes-man-united-contract-talks-sporting-cp",
-      "image": "https://a.espncdn.com/photo/2026/1125/r1751286_1296x729_16-9.jpg",
-      "titleZh": "在曼联合同存在不确定性的情况下，费尔南德斯“没有关上”重返葡萄牙体育的大门"
-    },
-    {
-      "title": "Joshua Zirkzee backs Senne Lammens: 'We didn't draw because of him'",
-      "published": "2026-11-26T09:37:17Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50602701/joshua-zirkzee-senne-lammens-man-united",
-      "image": "https://a.espncdn.com/photo/2026/1126/r1751550_2_1296x729_16-9.jpg",
-      "titleZh": "约书亚·齐尔克泽力挺森内·拉门斯：“我们不是因为他才打平的”"
     }
   ],
-  "transfers": [
-    {
-      "title": "Transfer rumors, news: Manchester United's Bruno Fernandes still eyeing way out",
-      "published": "2026-11-28T14:08:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50619950/transfer-rumors-news-fernandes-manchester-united",
-      "image": "https://a.espncdn.com/photo/2026/1107/r1742541_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：曼联的布鲁诺·费尔南德斯仍在寻找出路",
-      "player": "",
-      "status": "推进中",
-      "statusType": "progress"
-    }
-  ],
+  "transfers": [],
   "roster": [
     {
       "id": "301425",
@@ -47770,7 +47759,7 @@
     "league": {
       "formation": "4-3-3",
       "title": "英超预测首发",
-      "summary": "以最近一场英超对利物浦的已确认首发为基线，并优先排除官方伤缺球员。",
+      "summary": "以最近一场英超对布伦特福德的已确认首发为基线，并优先排除官方伤缺球员。",
       "players": [
         {
           "id": "301425",
@@ -47792,18 +47781,18 @@
           "role": "门将"
         },
         {
-          "id": "239349",
-          "name": "Matthijs de Ligt",
-          "nameZh": "马泰斯·德利赫特",
-          "shortName": "M. de Ligt",
-          "shortNameZh": "德利赫特",
-          "jersey": "4",
+          "id": "157073",
+          "name": "Harry Maguire",
+          "nameZh": "哈里·马奎尔",
+          "shortName": "H. Maguire",
+          "shortNameZh": "马奎尔",
+          "jersey": "5",
           "position": "Defender",
-          "age": 27,
-          "nationality": "Netherlands",
-          "nationalityZh": "荷兰",
-          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
-          "headshot": "https://images.fotmob.com/image_resources/playerimages/769895.png",
+          "age": 33,
+          "nationality": "England",
+          "nationalityZh": "英格兰",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/255610.png",
           "statusType": "available",
           "statusLabel": "可用",
           "availabilityScore": 90,
@@ -47925,18 +47914,18 @@
           "role": "中场"
         },
         {
-          "id": "259902",
-          "name": "Matheus Cunha",
-          "nameZh": "马特乌斯·库尼亚",
-          "shortName": "M. Cunha",
-          "shortNameZh": "库尼亚",
-          "jersey": "10",
+          "id": "276327",
+          "name": "Joshua Zirkzee",
+          "nameZh": "约书亚·齐尔克泽",
+          "shortName": "J. Zirkzee",
+          "shortNameZh": "齐尔克泽",
+          "jersey": "11",
           "position": "Forward",
-          "age": 27,
-          "nationality": "Brazil",
-          "nationalityZh": "巴西",
-          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-          "headshot": "https://images.fotmob.com/image_resources/playerimages/863098.png",
+          "age": 25,
+          "nationality": "Netherlands",
+          "nationalityZh": "荷兰",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/950830.png",
           "statusType": "available",
           "statusLabel": "可用",
           "availabilityScore": 90,
@@ -47963,18 +47952,18 @@
           "role": "左翼"
         },
         {
-          "id": "271170",
-          "name": "Bryan Mbeumo",
-          "nameZh": "布莱恩·姆伯莫",
-          "shortName": "B. Mbeumo",
-          "shortNameZh": "姆伯莫",
-          "jersey": "19",
+          "id": "291630",
+          "name": "Amad Diallo",
+          "nameZh": "阿马德·迪亚洛",
+          "shortName": "A. Diallo",
+          "shortNameZh": "阿马德",
+          "jersey": "16",
           "position": "Forward",
-          "age": 27,
-          "nationality": "Cameroon",
-          "nationalityZh": "喀麦隆",
-          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crm.png",
-          "headshot": "https://images.fotmob.com/image_resources/playerimages/923312.png",
+          "age": 24,
+          "nationality": "Ivory Coast",
+          "nationalityZh": "科特迪瓦",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/civ.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/1070052.png",
           "statusType": "available",
           "statusLabel": "可用",
           "availabilityScore": 90,

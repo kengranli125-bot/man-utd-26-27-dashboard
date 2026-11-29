@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T07:23:56.898Z",
+  "updatedAt": "2026-11-29T20:29:09.934Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "summary": {
@@ -46800,6 +46800,34 @@
   ],
   "news": [
     {
+      "title": "Manchester United have the worst defense in Europe's top five leagues",
+      "published": "2026-11-29T17:14:46Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752497_1296x729_16-9.jpg",
+      "titleZh": "曼联的防守是欧洲五大联赛中最差的"
+    },
+    {
+      "title": "Man United avoid humiliating drop to foot of Premier League as Crystal Palace lose",
+      "published": "2026-11-29T17:31:34Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50632397/man-united-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752497_1296x729_16-9.jpg",
+      "titleZh": "曼联避免了因水晶宫失利而跌至英超垫底的耻辱"
+    },
+    {
+      "title": "Police called to Man United training ground due to 'small protest'",
+      "published": "2026-11-29T16:27:52Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50632979/manchester-united-police-carrington-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1129/r1752959_1296x729_16-9.jpg",
+      "titleZh": "因“小规模抗议”事件，警方被叫到曼联训练场"
+    },
+    {
+      "title": "Transfer rumors, news: Manchester United eye move for defender Calvin Bassey",
+      "published": "2026-11-29T14:30:31Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50630837/transfer-rumors-news-manchester-united-bassey",
+      "image": "https://a.espncdn.com/photo/2026/1129/r1752856_1296x729_16-9.jpg",
+      "titleZh": "转会传闻、新闻：曼联有意引进后卫卡尔文·巴塞"
+    },
+    {
       "title": "Burley: Man United players are weak",
       "published": "2026-11-28T23:07:10Z",
       "url": "https://www.espn.com/video/clip/_/id/50626133/man-united-players-weak",
@@ -46849,42 +46877,25 @@
       "titleZh": "希斯洛普：曼联没有保级大战的魄力"
     },
     {
-      "title": "Manchester United have the worst defense in Europe's top five leagues",
-      "published": "2026-11-29T02:44:59Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752497_1296x729_16-9.jpg",
-      "titleZh": "曼联的防守是欧洲五大联赛中最差的"
-    },
-    {
       "title": "Man United's dreadful defence breaks unwanted Premier League record",
       "published": "2026-11-28T17:30:36Z",
       "url": "https://www.espn.com/soccer/story/_/id/50621721/man-united-brentford-premier-league-record",
       "image": "https://a.espncdn.com/photo/2026/1128/r1752459_1296x729_16-9.jpg",
       "titleZh": "曼联糟糕的防守创下英超不光彩纪录"
-    },
-    {
-      "title": "Premier League recap: Brentford rout United in Pochettino's home debut",
-      "published": "2026-11-28T17:30:03Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50613817/premier-league-live-updates-manchester-united-brentford",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752487_1296x729_16-9.jpg",
-      "titleZh": "英超联赛实时更新：曼联对阵布伦特福德，落后三球"
-    },
-    {
-      "title": "Man United at risk of going bottom of Premier League after 4-0 Brentford loss",
-      "published": "2026-11-29T02:41:50Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50622177/man-united-brentford-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752489_1296x729_16-9.jpg",
-      "titleZh": "曼联在 4-0 输给布伦特福德后面临跌至英超垫底的风险"
-    },
-    {
-      "title": "Bruno Fernandes overcomes illness to start for Man United vs. Brentford",
-      "published": "2026-11-28T14:22:10Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50620678/bruno-fernandes-man-united-brentford",
-      "image": "https://a.espncdn.com/photo/2026/0830/r1709065_1296x729_16-9.jpg",
-      "titleZh": "布鲁诺·费尔南德斯克服病痛，在曼联对阵布伦特福德的比赛中首发上场"
     }
   ],
-  "transfers": [],
+  "transfers": [
+    {
+      "title": "Transfer rumors, news: Manchester United eye move for defender Calvin Bassey",
+      "published": "2026-11-29T14:30:31Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50630837/transfer-rumors-news-manchester-united-bassey",
+      "image": "https://a.espncdn.com/photo/2026/1129/r1752856_1296x729_16-9.jpg",
+      "titleZh": "转会传闻、新闻：曼联有意引进后卫卡尔文·巴塞",
+      "player": "",
+      "status": "推进中",
+      "statusType": "progress"
+    }
+  ],
   "roster": [
     {
       "id": "301425",

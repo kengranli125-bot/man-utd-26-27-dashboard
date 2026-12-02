@@ -47477,28 +47477,100 @@
   ],
   "journalists": [
     {
+      "id": "James Ducker:CBMipAFBVV95cUxOMjlHeTlXaGVfdDVkLVF6ZEt0XzJiMnB1ZlFPU2hVMTI2MWJQX29tVC0wRDA2OHg2ekhFTUR2VFBISmhuTGZZRzVCeHZXR29DRk5xa0JNNFZ5WldUUXVWZFZQUXk4YjAtQ3hfa1dxaWpxVU45bVcyVkdGWUFtRUlCNVd6SG12OVRBNHFmVEIxSnZSZnlWSTFDMmg4SnEwTTJoT3Bxcg",
+      "reporter": "James Ducker",
+      "reporterZh": "詹姆斯·达克",
+      "reporterOutlet": "每日电讯报",
+      "source": "The Telegraph",
+      "tier": 1,
+      "title": "Death threats and 24-hour security: How ‘vile’ abuse took its toll on Jason Wilcox",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMjlHeTlXaGVfdDVkLVF6ZEt0XzJiMnB1ZlFPU2hVMTI2MWJQX29tVC0wRDA2OHg2ekhFTUR2VFBISmhuTGZZRzVCeHZXR29DRk5xa0JNNFZ5WldUUXVWZFZQUXk4YjAtQ3hfa1dxaWpxVU45bVcyVkdGWUFtRUlCNVd6SG12OVRBNHFmVEIxSnZSZnlWSTFDMmg4SnEwTTJoT3Bxcg?oc=5",
+      "published": "2026-12-02T06:00:00.000Z",
+      "titleZh": "死亡威胁和24小时安保：杰森·威尔科克斯如何受到“卑鄙”虐待的折磨"
+    },
+    {
+      "id": "James Ducker:CBMimwFBVV95cUxQMHEzSmh4bFlwdUVvcEtXbnUzNkgtY3B4Q2FyTzRLTGhWbW0tTndyQlBMQUN3T2x3TlVmZlpYOUZqWFRVMjJ6X0Z3YkZ0OUE3VmRGZ01MMGlfWV9DTXZNVHdSMC1TZVZySWViQ3dKd3FUX0ZlMklIUVFUcUlkMU1YUGRGdVNIS2N1dk4tSHNFa3NVaUxJcGdTSGxIVQ",
+      "reporter": "James Ducker",
+      "reporterZh": "詹姆斯·达克",
+      "reporterOutlet": "每日电讯报",
+      "source": "The Telegraph",
+      "tier": 1,
+      "title": "Jason Wilcox axed by Man Utd after ‘dithering’ over Carrick exit",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMHEzSmh4bFlwdUVvcEtXbnUzNkgtY3B4Q2FyTzRLTGhWbW0tTndyQlBMQUN3T2x3TlVmZlpYOUZqWFRVMjJ6X0Z3YkZ0OUE3VmRGZ01MMGlfWV9DTXZNVHdSMC1TZVZySWViQ3dKd3FUX0ZlMklIUVFUcUlkMU1YUGRGdVNIS2N1dk4tSHNFa3NVaUxJcGdTSGxIVQ?oc=5",
+      "published": "2026-12-01T19:45:00.000Z",
+      "titleZh": "杰森·威尔科克斯因在卡里克离队一事上“犹豫不决”而被曼联解雇"
+    },
+    {
       "id": "Laurie Whitwell:CBMilAFBVV95cUxQV0xHMWFrUktPNjdTX3JxMnUwRFUtb1FXSGkzd01SWVphbGZ6cnJZM0hRQVFLazJzRTJzYnFvZ2FybElCdWk1UzdmN0pnN0JhQXZpclg3cmZSNGxwWXlWa1BQb0NybVdnX2lkSWtqQXc1TTJSTS1peUtZcHA1RzZnMFFpVS0telBSY05QQUV1NnUycnFG",
       "reporter": "Laurie Whitwell",
       "reporterZh": "劳里·惠特韦尔",
       "reporterOutlet": "The Athletic 曼联跟队",
       "source": "The New York Times",
       "tier": 1,
-      "title": "Manchester United director of football Jason Wilcox leaves club",
+      "title": "Manchester United director of football Jason Wilcox leaves club - The Athletic",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV0xHMWFrUktPNjdTX3JxMnUwRFUtb1FXSGkzd01SWVphbGZ6cnJZM0hRQVFLazJzRTJzYnFvZ2FybElCdWk1UzdmN0pnN0JhQXZpclg3cmZSNGxwWXlWa1BQb0NybVdnX2lkSWtqQXc1TTJSTS1peUtZcHA1RzZnMFFpVS0telBSY05QQUV1NnUycnFG?oc=5",
-      "published": "2026-12-01T12:11:45.000Z",
+      "published": "2026-12-01T15:42:36.000Z",
       "titleZh": "曼联足球总监杰森·威尔科克斯离任"
     },
     {
-      "id": "Fabrizio Romano:CBMijAJBVV95cUxOUHRIYWhOMy1ZX29feF96ZmR0R0hUS1RlQjRIQVBvMUNVZFBqOUJKS2gxQWcxSzR2MnRlN2Q0NlZFQnVFNUc4ZXdLOHVLLVNmVEpuZXVVSkxyTXlXNGN5QkVhcVhTSEViaE5pNjhCU2g4TXgwX0V6U0lndHNXRDlvS1ZwZmdUMVZNS19KanM4enhxLU13SzVsTGVGRHlyTXBmaTJ2dmZUa253Y3lGc0hzOUFwbTlxREVuVXZsSlBNZ1ZxQm1SbWtocnZWWFdEbXAyVTlPbnVrcHdoV0dOMXpOOFNXUTJIWldJZ29LZG1wV2J2b3ZkblNtN3lRLW02RExwanAxZUxDM1c3WmRM",
+      "id": "David Ornstein:CBMi8gFBVV95cUxPWmtMbFBxUDJxVE9IZHp2UUZROW43VEJQUXNoSWhfRWdBam4xZ1FfNEZsd1JYZjJudjV1UHVDSFFxcVJURXhuSy1WWmlJREpJNkZ5SnRKNzhnM2c5VG1LRXc3Rklma05ZNjZIcjN2bks3U2N0V0lJTkZ3cFpOa3Q2OExmdUVWWEowdmpjQTN3dUZWb3lOOFZfMGhFZko0Tzh4MTFjNWFUUkJkX2RlcEFLUmxod2pHbVc5dnhwNEVYRjJsbDdiVjRNVzF2T29hcXJyZzhOb01lX1NuRzN1VWVPQXlQMDl5Q0w3Y2FucE0tOHdsZw",
+      "reporter": "David Ornstein",
+      "reporterZh": "大卫·奥恩斯坦",
+      "reporterOutlet": "The Athletic",
+      "source": "LiveScore",
+      "tier": 1,
+      "title": "Tues afternoon update: David Ornstein confirms breaking news out of Carrington as major exit finalised",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWmtMbFBxUDJxVE9IZHp2UUZROW43VEJQUXNoSWhfRWdBam4xZ1FfNEZsd1JYZjJudjV1UHVDSFFxcVJURXhuSy1WWmlJREpJNkZ5SnRKNzhnM2c5VG1LRXc3Rklma05ZNjZIcjN2bks3U2N0V0lJTkZ3cFpOa3Q2OExmdUVWWEowdmpjQTN3dUZWb3lOOFZfMGhFZko0Tzh4MTFjNWFUUkJkX2RlcEFLUmxod2pHbVc5dnhwNEVYRjJsbDdiVjRNVzF2T29hcXJyZzhOb01lX1NuRzN1VWVPQXlQMDl5Q0w3Y2FucE0tOHdsZw?oc=5",
+      "published": "2026-12-01T12:55:04.000Z",
+      "titleZh": "周二下午最新消息：大卫·奥恩斯坦证实卡灵顿传出突发新闻，重大转会已敲定"
+    },
+    {
+      "id": "Rob Dawson:CBMiogFBVV95cUxQU1p5S2lFbm4temIwOTQwbU1xMFU2NUE3SmNjaDQ4d3JIMXZyWjNXVndOYl9sNU5WTXdsOUwzTFZYRW1Ybzc1TFlYMEc3X3lzekRCQW5EMV9NblRhOENtdGNxajlKSEwyc204UTF3SHBHQlJaZk9IbkRuNDEyeVBkTm4tbDFjYWRhdjMzS1Zhdk5ucVVKNUNVVGh0Vzl5UTlyRHc",
+      "reporter": "Rob Dawson",
+      "reporterZh": "罗布·道森",
+      "reporterOutlet": "ESPN 曼联跟队",
+      "source": "ESPN",
+      "tier": 1,
+      "title": "Espanyol's Roberto Fernández among Man United options in January - sources",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU1p5S2lFbm4temIwOTQwbU1xMFU2NUE3SmNjaDQ4d3JIMXZyWjNXVndOYl9sNU5WTXdsOUwzTFZYRW1Ybzc1TFlYMEc3X3lzekRCQW5EMV9NblRhOENtdGNxajlKSEwyc204UTF3SHBHQlJaZk9IbkRuNDEyeVBkTm4tbDFjYWRhdjMzS1Zhdk5ucVVKNUNVVGh0Vzl5UTlyRHc?oc=5",
+      "published": "2026-12-01T11:53:00.000Z",
+      "titleZh": "消息人士称，西班牙人的罗伯托·费尔南德斯是曼联1月份的引援人选之一"
+    },
+    {
+      "id": "Fabrizio Romano:CBMilgFBVV95cUxOaVI2ZFAzV0pLRU95Y1dVUXdjSXhkVkNnTlFWRmE3VWs4UGdiZ3pMOVozbE5GdVdfdVp4Q094bVBOa21JMU5PeXRETHY5ZGdmSGZfRWlxYVFPb1ozUjdGV29sRkQ3eG91ZEZmT3ZHQWhJY0E5b0QyNnUtMjdWcE85T1JDcWJENjhwTGQxN1ZHOERjVDFHU2fSAZsBQVVfeXFMTUdDcVBkX0VzQnk2cFEweGhhNEFyZm1NN2tuN3FzQnp5U0ZPbFhkVWJUdm9JclBsSWZfVXlPQWczcEdiT25jd081VmJJY3lRR1JhazFfU1RUTkJXTGlNSVJrdDhUaEVYSGthdXdKNG5rUml1V3JhX21zekw2MktfazRkYU5DdW1HQ0FQRUlPMHNCYUJzcHZvbVlMTkE",
       "reporter": "Fabrizio Romano",
       "reporterZh": "法布里齐奥·罗马诺",
       "reporterOutlet": "国际转会记者",
-      "source": "LiveScore",
+      "source": "utdreport",
       "tier": 1,
       "title": "Fabrizio Romano confirms 75-goal Premier League frontman wants to sign for Man United in January, talks underway",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOUHRIYWhOMy1ZX29feF96ZmR0R0hUS1RlQjRIQVBvMUNVZFBqOUJKS2gxQWcxSzR2MnRlN2Q0NlZFQnVFNUc4ZXdLOHVLLVNmVEpuZXVVSkxyTXlXNGN5QkVhcVhTSEViaE5pNjhCU2g4TXgwX0V6U0lndHNXRDlvS1ZwZmdUMVZNS19KanM4enhxLU13SzVsTGVGRHlyTXBmaTJ2dmZUa253Y3lGc0hzOUFwbTlxREVuVXZsSlBNZ1ZxQm1SbWtocnZWWFdEbXAyVTlPbnVrcHdoV0dOMXpOOFNXUTJIWldJZ29LZG1wV2J2b3ZkblNtN3lRLW02RExwanAxZUxDM1c3WmRM?oc=5",
-      "published": "2026-12-01T10:39:27.000Z",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaVI2ZFAzV0pLRU95Y1dVUXdjSXhkVkNnTlFWRmE3VWs4UGdiZ3pMOVozbE5GdVdfdVp4Q094bVBOa21JMU5PeXRETHY5ZGdmSGZfRWlxYVFPb1ozUjdGV29sRkQ3eG91ZEZmT3ZHQWhJY0E5b0QyNnUtMjdWcE85T1JDcWJENjhwTGQxN1ZHOERjVDFHU2fSAZsBQVVfeXFMTUdDcVBkX0VzQnk2cFEweGhhNEFyZm1NN2tuN3FzQnp5U0ZPbFhkVWJUdm9JclBsSWZfVXlPQWczcEdiT25jd081VmJJY3lRR1JhazFfU1RUTkJXTGlNSVJrdDhUaEVYSGthdXdKNG5rUml1V3JhX21zekw2MktfazRkYU5DdW1HQ0FQRUlPMHNCYUJzcHZvbVlMTkE?oc=5",
+      "published": "2026-12-01T10:32:07.000Z",
       "titleZh": "法布里齐奥·罗马诺证实，这位打入 75 球的英超前锋希望在 1 月份加盟曼联，谈判正在进行中。"
+    },
+    {
+      "id": "Simon Stone:CBMiaEFVX3lxTFBDQkdoNmlzQXRWZUZLZFh6N2dQRmxQc2NuYTBxTjl3R2dTSTdkRlp5eEpiMkc3MVdnbnpYU05jRnc2TjlEMk9IUERpem1SUVp1N0xLMFdEX3h2cW9scmRwSXNJTEJuWGI0",
+      "reporter": "Simon Stone",
+      "reporterZh": "西蒙·斯通",
+      "reporterOutlet": "BBC 体育",
+      "source": "BBC",
+      "tier": 1,
+      "title": "Man Utd: Premier League side face reality of relegation battle",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDQkdoNmlzQXRWZUZLZFh6N2dQRmxQc2NuYTBxTjl3R2dTSTdkRlp5eEpiMkc3MVdnbnpYU05jRnc2TjlEMk9IUERpem1SUVp1N0xLMFdEX3h2cW9scmRwSXNJTEJuWGI0?oc=5",
+      "published": "2026-11-30T18:28:53.000Z",
+      "titleZh": "曼联：英超球队面临保级大战的现实"
+    },
+    {
+      "id": "Chris Wheeler:CBMiyAJBVV95cUxQWVl4cG9IUWEtZV9mcDY2WFZYejBvU1c4aHVKOEg4QnFkMEpXakF1TmhadVNWNmxxYmRZdGNubUJJYm13eUZzOHZHbl9DcHdsYnNST3M0V3JCTUtKeGN0MExrYjVQbUg2VTRpMDZPY0JhN3pPbVN3MlVlN25wX3E2blhmeWtjMTRUX1NDUS1hTjZ6b25IVndMeGJvSzNhUENZcWZoUnhFY3k5VDZ0dTRTTzg5TlZYN0czVTBQSWdfZU1PeVZtQmFkSE9aRmRvb1JPaVdsVURGOEdIWEYxQlhpWEtscUVZcEVaci1ka3ZfOXJVbEJPUkkydkVISmxmMzZRYU00bjlyXzI1TGdHSVB5Qkl0OUVHemlWQWFSM2FYOUcyUjYxekoxOWx0RUN6VU9WR1BLcGlpT2tGclRvMWEycDNSS2NPZHNZ",
+      "reporter": "Chris Wheeler",
+      "reporterZh": "克里斯·惠勒",
+      "reporterOutlet": "每日邮报曼联跟队",
+      "source": "Daily Mail",
+      "tier": 2,
+      "title": "The four fixes Pochettino must make to avert a full-blown crisis",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQWVl4cG9IUWEtZV9mcDY2WFZYejBvU1c4aHVKOEg4QnFkMEpXakF1TmhadVNWNmxxYmRZdGNubUJJYm13eUZzOHZHbl9DcHdsYnNST3M0V3JCTUtKeGN0MExrYjVQbUg2VTRpMDZPY0JhN3pPbVN3MlVlN25wX3E2blhmeWtjMTRUX1NDUS1hTjZ6b25IVndMeGJvSzNhUENZcWZoUnhFY3k5VDZ0dTRTTzg5TlZYN0czVTBQSWdfZU1PeVZtQmFkSE9aRmRvb1JPaVdsVURGOEdIWEYxQlhpWEtscUVZcEVaci1ka3ZfOXJVbEJPUkkydkVISmxmMzZRYU00bjlyXzI1TGdHSVB5Qkl0OUVHemlWQWFSM2FYOUcyUjYxekoxOWx0RUN6VU9WR1BLcGlpT2tGclRvMWEycDNSS2NPZHNZ?oc=5",
+      "published": "2026-11-30T10:18:53.000Z",
+      "titleZh": "波切蒂诺必须采取的四项措施，以避免全面危机"
     },
     {
       "id": "Simon Stone:CBMia0FVX3lxTE13NVpRUHg2dEFOdEJQdDByS0tMOHAzbjY5SkxRcXNCR1BLUjdwREQxQ201TkRTT2hmZWdKNmFvazAxT1psdmZHbFo3NEhJRGYtOEpkYXNNNDg2Q21IdEpLZnNabUh6Qlo3WG9F",
@@ -47525,18 +47597,6 @@
       "titleZh": "罗马诺透露，曼联的 1 月引援候选名单上有四人，其中包括波切蒂诺的长期目标。"
     },
     {
-      "id": "Chris Wheeler:CBMiyAJBVV95cUxQWVl4cG9IUWEtZV9mcDY2WFZYejBvU1c4aHVKOEg4QnFkMEpXakF1TmhadVNWNmxxYmRZdGNubUJJYm13eUZzOHZHbl9DcHdsYnNST3M0V3JCTUtKeGN0MExrYjVQbUg2VTRpMDZPY0JhN3pPbVN3MlVlN25wX3E2blhmeWtjMTRUX1NDUS1hTjZ6b25IVndMeGJvSzNhUENZcWZoUnhFY3k5VDZ0dTRTTzg5TlZYN0czVTBQSWdfZU1PeVZtQmFkSE9aRmRvb1JPaVdsVURGOEdIWEYxQlhpWEtscUVZcEVaci1ka3ZfOXJVbEJPUkkydkVISmxmMzZRYU00bjlyXzI1TGdHSVB5Qkl0OUVHemlWQWFSM2FYOUcyUjYxekoxOWx0RUN6VU9WR1BLcGlpT2tGclRvMWEycDNSS2NPZHNZ",
-      "reporter": "Chris Wheeler",
-      "reporterZh": "克里斯·惠勒",
-      "reporterOutlet": "每日邮报曼联跟队",
-      "source": "Daily Mail",
-      "tier": 2,
-      "title": "The four fixes Pochettino must make to avert a full-blown crisis",
-      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQWVl4cG9IUWEtZV9mcDY2WFZYejBvU1c4aHVKOEg4QnFkMEpXakF1TmhadVNWNmxxYmRZdGNubUJJYm13eUZzOHZHbl9DcHdsYnNST3M0V3JCTUtKeGN0MExrYjVQbUg2VTRpMDZPY0JhN3pPbVN3MlVlN25wX3E2blhmeWtjMTRUX1NDUS1hTjZ6b25IVndMeGJvSzNhUENZcWZoUnhFY3k5VDZ0dTRTTzg5TlZYN0czVTBQSWdfZU1PeVZtQmFkSE9aRmRvb1JPaVdsVURGOEdIWEYxQlhpWEtscUVZcEVaci1ka3ZfOXJVbEJPUkkydkVISmxmMzZRYU00bjlyXzI1TGdHSVB5Qkl0OUVHemlWQWFSM2FYOUcyUjYxekoxOWx0RUN6VU9WR1BLcGlpT2tGclRvMWEycDNSS2NPZHNZ?oc=5",
-      "published": "2026-11-29T02:00:00.000Z",
-      "titleZh": "波切蒂诺必须采取的四项措施，以避免全面危机"
-    },
-    {
       "id": "Fabrizio Romano:CBMinwFBVV95cUxQT1VrTVQ1VDRDVzRJM1Y2YmMzMzUxV2hXcGxzbnRPZ0NBM3Fua1Z4ZnZQdmF1dmVYRDZYVVlkRG9XXzFOZHVmOFhDejVrWVF0UEg3NmFmWnRwT0taREhuMjJtTThJSU5GNVNId0N6aGVkOEt1ZkVNQnRxdVIzU3NqeHdMY0drM2N6eGppaHR5ZTdJZkNaUDRvZDRHVVNhZVE",
       "reporter": "Fabrizio Romano",
       "reporterZh": "法布里齐奥·罗马诺",
@@ -47549,18 +47609,6 @@
       "titleZh": "法布里齐奥·罗马诺证实曼联对这位22岁的中场明星感兴趣"
     },
     {
-      "id": "Rob Dawson:CBMidEFVX3lxTE5Falh1bWFIZHdselhpOUpTT3VndTBIN0IxQ016cGpYVE5wMkFnYjVLTXRVaUpWTlVtMElGUUR5S2Z1YWpKNmFxcE93cl9CYXgtSVR1QTRBaUpFQk5jUTI5VVFJNW5FVnNZdE1hNFR5LWJxMEJZ",
-      "reporter": "Rob Dawson",
-      "reporterZh": "罗布·道森",
-      "reporterOutlet": "ESPN 曼联跟队",
-      "source": "ESPN",
-      "tier": 1,
-      "title": "Rose Teye Baah",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Falh1bWFIZHdselhpOUpTT3VndTBIN0IxQ016cGpYVE5wMkFnYjVLTXRVaUpWTlVtMElGUUR5S2Z1YWpKNmFxcE93cl9CYXgtSVR1QTRBaUpFQk5jUTI5VVFJNW5FVnNZdE1hNFR5LWJxMEJZ?oc=5",
-      "published": "2026-11-28T23:43:34.000Z",
-      "titleZh": "Rose Teye Baah"
-    },
-    {
       "id": "Laurie Whitwell:CBMingFBVV95cUxNS3FNVVN6NTF4X19KQVRQZDdNV0JidHk1VGlmcWN6V2dRU2FXMmtfSnFNZV9hc2VwR1pxY2Zld1NRTTBKU0dPcTRnT1BqLWVTQmpjTDQ4RE5ZWFIzaThaSTl4ZFhEMXhzVlFNdVQ4eXE2YUgxM2s0eU90N2ZRMnFyWGNCeVJaTXBHeWFHMnFOTnpJMDd6bkN4c1hkbDhJUQ",
       "reporter": "Laurie Whitwell",
       "reporterZh": "劳里·惠特韦尔",
@@ -47571,6 +47619,30 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS3FNVVN6NTF4X19KQVRQZDdNV0JidHk1VGlmcWN6V2dRU2FXMmtfSnFNZV9hc2VwR1pxY2Zld1NRTTBKU0dPcTRnT1BqLWVTQmpjTDQ4RE5ZWFIzaThaSTl4ZFhEMXhzVlFNdVQ4eXE2YUgxM2s0eU90N2ZRMnFyWGNCeVJaTXBHeWFHMnFOTnpJMDd6bkN4c1hkbDhJUQ?oc=5",
       "published": "2026-11-28T21:26:00.000Z",
       "titleZh": "曼联对VAR流程以及职业裁判对莱尼·约罗红牌的看法表示关切——The Athletic"
+    },
+    {
+      "id": "Laurie Whitwell:CBMirwFBVV95cUxQaDFvMWc2WFNwVmRDTnhyYVFPVGhyOW1sUUVpVUdPQ1dmOXZEZ0VnLWVVNzFsb21xLTl0azFHZFZSdWh4Zmk1WGNtSWtkTkZsa2ZibHpJcy15UVJuZDRVUmRvbFpsdWpTYkVnTVAtR2RDVzRFQVJBYTZUWVhoNUZfU01mTkJPZk02aXBReThaX1pMbW82Wm9OWDc5emQ1LTRLeFlZdVBqZFJFbFRFWWRr",
+      "reporter": "Laurie Whitwell",
+      "reporterZh": "劳里·惠特韦尔",
+      "reporterOutlet": "The Athletic 曼联跟队",
+      "source": "The New York Times",
+      "tier": 1,
+      "title": "Manchester United must ‘unconditionally’ support players, recruit in transfer window – Pochettino",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaDFvMWc2WFNwVmRDTnhyYVFPVGhyOW1sUUVpVUdPQ1dmOXZEZ0VnLWVVNzFsb21xLTl0azFHZFZSdWh4Zmk1WGNtSWtkTkZsa2ZibHpJcy15UVJuZDRVUmRvbFpsdWpTYkVnTVAtR2RDVzRFQVJBYTZUWVhoNUZfU01mTkJPZk02aXBReThaX1pMbW82Wm9OWDc5emQ1LTRLeFlZdVBqZFJFbFRFWWRr?oc=5",
+      "published": "2026-11-28T20:08:06.000Z",
+      "titleZh": "波切蒂诺：曼联必须“无条件”支持球员，并在转会窗口招募球员"
+    },
+    {
+      "id": "James Ducker:CBMipwFBVV95cUxQaElIMjcwLWxIVzhEY2lWWlZiZWhRRzk2Q3pwRXRtUFJfcGVaMlVMcXhSaUhYV2E3WTU0YkNycU9qY0w5X2N1ekFZY2hVajVvbWtWNHBScE5tNUlCWWlxOHVuVm9xNE9xWFlqdTFZMWxrWWZid1VGSXU3NjZLaUhxR1JjYi1EdThUQkVyLWZuMzFEV2YtMHJ6UG1WN2NGOXlwbld5c1BhOA",
+      "reporter": "James Ducker",
+      "reporterZh": "詹姆斯·达克",
+      "reporterOutlet": "每日电讯报",
+      "source": "The Telegraph",
+      "tier": 1,
+      "title": "Pochettino: Our history will not save us from relegation",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaElIMjcwLWxIVzhEY2lWWlZiZWhRRzk2Q3pwRXRtUFJfcGVaMlVMcXhSaUhYV2E3WTU0YkNycU9qY0w5X2N1ekFZY2hVajVvbWtWNHBScE5tNUlCWWlxOHVuVm9xNE9xWFlqdTFZMWxrWWZid1VGSXU3NjZLaUhxR1JjYi1EdThUQkVyLWZuMzFEV2YtMHJ6UG1WN2NGOXlwbld5c1BhOA?oc=5",
+      "published": "2026-11-28T19:45:00.000Z",
+      "titleZh": "波切蒂诺：我们的历史不会让我们免于降级"
     },
     {
       "id": "Rob Dawson:CBMinAFBVV95cUxNX1BXX1hBZlR3SE1mU1E1ZTk0bTFPYVlrODNPYVpWc3Z1R2Z1WHJwTkZvX1lkY1BpYlFkRHJNUlN2RXJaS1hjZVdqU0kyOS1IazV5Z3JLRzJkN2w4bGxEc0ZrVUZsX3Y0WWthajhPNWJFQ1gxR3V1ZXFablNuTENrUXI3SjVNRVhLSnV1cjRMcGVJT2R4NndXS3VvZWY",
@@ -47609,16 +47681,16 @@
       "titleZh": "士气低落的曼联以 0-4 被布伦特福德痛宰"
     },
     {
-      "id": "Fabrizio Romano:CBMi5gFBVV95cUxNYmd4bk90M25OQ3k3TFZ0TWFTdVlvY0trdF9XUDJLVUtZeW5tTFJfMXpQbzl2Y25BZFNhZ3dzUnRTMzRNYXZFWGtxWWNxV0VFc01PZFJ5b1NYQjVYWXNEUHJVUTBrQzlaaWtVNGFiUnRrRDBUeVh6b1RLa01nMlRTMkZ1LVItWFpUdHBvVktmQmdkV0hvUktBcnNaUXo5Zlc0a29Ba1VfNXRldDh5TWg0OWY5V1JPUTBCbktsNXlWOUFTYjJrWnR4MkhIWTl6VnZGSTM3Z1pqalUxX1dETDMwVHFEVUdHUQ",
+      "id": "Fabrizio Romano:CBMifEFVX3lxTE41cmF5WXZqcjR4Tm1DR18yci1UMlgwV09wNEE3Wmp6OXZWOFpoTU9URkhtbEhlUWIyWWxJRlBaX0FzaVBSUGw5eFpqQklHNlh4X0tQUHlCMWJVcHFTVk43S05odmcxNmp5bFRfcUVJeld1UFZJS19CZUdPemPSAYIBQVVfeXFMTkNIUWlOOXZnc3hqUXJ1VzlLcnM5VkVpLUZNbUxrWmJ4a3lxbzlULWJpYWNGQ3ZNZF9aa1ByZThiMTZZRjlldEtZRjVsWlQ5MzlBcFNlNjdfTTlrLUJpakgtaTNFbTZxN3lrWFlGaFRTTnctYlRhWEcxNkRQTVF4VUNhQQ",
       "reporter": "Fabrizio Romano",
       "reporterZh": "法布里齐奥·罗马诺",
       "reporterOutlet": "国际转会记者",
-      "source": "LiveScore",
+      "source": "utdreport",
       "tier": 1,
-      "title": "Pochettino connection sparks Man United links as Romano confirms interest in 22-year-old",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYmd4bk90M25OQ3k3TFZ0TWFTdVlvY0trdF9XUDJLVUtZeW5tTFJfMXpQbzl2Y25BZFNhZ3dzUnRTMzRNYXZFWGtxWWNxV0VFc01PZFJ5b1NYQjVYWXNEUHJVUTBrQzlaaWtVNGFiUnRrRDBUeVh6b1RLa01nMlRTMkZ1LVItWFpUdHBvVktmQmdkV0hvUktBcnNaUXo5Zlc0a29Ba1VfNXRldDh5TWg0OWY5V1JPUTBCbktsNXlWOUFTYjJrWnR4MkhIWTl6VnZGSTM3Z1pqalUxX1dETDMwVHFEVUdHUQ?oc=5",
-      "published": "2026-11-28T09:45:11.000Z",
-      "titleZh": "罗曼诺确认曼联对这位22岁球员的兴趣，波切蒂诺的联系引发了与曼联的传闻"
+      "title": "Just in: Romano confirms dropped Man Utd star will leave in January",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41cmF5WXZqcjR4Tm1DR18yci1UMlgwV09wNEE3Wmp6OXZWOFpoTU9URkhtbEhlUWIyWWxJRlBaX0FzaVBSUGw5eFpqQklHNlh4X0tQUHlCMWJVcHFTVk43S05odmcxNmp5bFRfcUVJeld1UFZJS19CZUdPemPSAYIBQVVfeXFMTkNIUWlOOXZnc3hqUXJ1VzlLcnM5VkVpLUZNbUxrWmJ4a3lxbzlULWJpYWNGQ3ZNZF9aa1ByZThiMTZZRjlldEtZRjVsWlQ5MzlBcFNlNjdfTTlrLUJpakgtaTNFbTZxN3lrWFlGaFRTTnctYlRhWEcxNkRQTVF4VUNhQQ?oc=5",
+      "published": "2026-11-28T15:36:38.000Z",
+      "titleZh": "最新消息：罗马诺确认曼联弃将将于 1 月离队"
     },
     {
       "id": "James Ducker:CBMipgFBVV95cUxNRTd5aVlWQ0dQMEYyQTJ6Mi1Vb1pPbmZxaTVqM0RuX093OTE0dl9fakV0Vzd2V3ZtVTkxbjVvSzB2ek9tdGU3VGZFdE01dG5vbHZHekdzbkNGV1lXMzMtbklEaXllQ2JaczBsYi1oblFCYkJPSTVWU3E2N19nMjJlUHBYcm4wbUk0YklQbDc2QjQxdXdDSTkxWGNCQ2c1UExfbHpkVDZR",
@@ -47645,16 +47717,16 @@
       "titleZh": "波切蒂诺为自己在曼联的管理风格辩护：“我并不友善”"
     },
     {
-      "id": "David Ornstein:CBMipAFBVV95cUxQLXBMY2VBeWU4NXp3MzdVVl82MDdLWjN2MlVmUzNNYUlHX2VCQ3lWRDZpZ1dLXzVKOUI3dWpqMzhfOXFxaWctdF9QNE95WThVM3NFLUdSa1pOQUhhQ3pIOWhQaV9jYXBkVEMyRURTZXhMV3p1T29UeWpLRkFwekxpNzl3VjAwY1hWTjA1U0xRRkQwTlJNdEh0YVhWT2hteUZQRkx0cw",
+      "id": "David Ornstein:CBMiT0FVX3lxTE9wMm5HLWF4aG01OVo2NDRDeHhDOWJBYThoTHI1cGtKZlFSaFdzbGR2YkZ6ekxldzRTYWNHMjI3Z2hsZWY1bXBsdFpPbDB3VjA",
       "reporter": "David Ornstein",
       "reporterZh": "大卫·奥恩斯坦",
       "reporterOutlet": "The Athletic",
-      "source": "The New York Times",
+      "source": "懂球帝",
       "tier": 1,
-      "title": "Manchester United activate option to extend Bruno Fernandes contract - The Athletic",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXBMY2VBeWU4NXp3MzdVVl82MDdLWjN2MlVmUzNNYUlHX2VCQ3lWRDZpZ1dLXzVKOUI3dWpqMzhfOXFxaWctdF9QNE95WThVM3NFLUdSa1pOQUhhQ3pIOWhQaV9jYXBkVEMyRURTZXhMV3p1T29UeWpLRkFwekxpNzl3VjAwY1hWTjA1U0xRRkQwTlJNdEh0YVhWT2hteUZQRkx0cw?oc=5",
-      "published": "2026-11-27T14:04:30.000Z",
-      "titleZh": "曼联行使布鲁诺·费尔南德斯合同的续约选项 - The Athletic"
+      "title": "Ornstein confirms Man Utd interest in Nico Paz as Real Madrid return looks unlikely",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wMm5HLWF4aG01OVo2NDRDeHhDOWJBYThoTHI1cGtKZlFSaFdzbGR2YkZ6ekxldzRTYWNHMjI3Z2hsZWY1bXBsdFpPbDB3VjA?oc=5",
+      "published": "2026-11-27T10:49:00.000Z",
+      "titleZh": "奥恩斯坦证实曼联对尼科·帕斯有意，皇马回归似乎不太可能"
     },
     {
       "id": "Laurie Whitwell:CBMingFBVV95cUxPZHlrcENrYXYyS29OS2pmcTY4bVllY3FGVE4tSlQtUXdSTEduNkhKVGJlTEdaOUltZzZYQjJudGdGV0NlMng5bHBIRnhLbkNySmRaSUVHaHpRaFlKQ0hSQ1B5YTlXQWExcC1qZFN2YVFUR1Jrd2lNdzFHb0lFeXJSTHVXcGlLalFORVFVdU4wZ2xYVXZQNzVucDBlUlBUZw",
@@ -47691,81 +47763,9 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rcWdEQmlTUDhyTGhtRTIzemJZVzhDeW9YRE1TMGRvb0d3RFlmZFRNejV3ejQ5Z09sRzJyMU5sLTlrM3o0d09YUUlTUW5lVVZqUkcwVGIwVDNwdUE5VW1DT25SbFMxQQ?oc=5",
       "published": "2026-11-26T09:48:52.000Z",
       "titleZh": "视频：大卫·奥恩斯坦谈波切蒂诺对曼联的影响"
-    },
-    {
-      "id": "James Ducker:CBMioAFBVV95cUxObDl2MWFyMm80ajlMLUttdkxuMXNjejg5QXRZV0Q5ekt2UzcyQ1JMUF9NUHBUQjM5MWRtMkFZQ3FGWENQTU5PR2tWUnpta001LXhLN0VZYXFKM2s0UDk5MG9tUkpxc2tWbGMxelR5dEFCZjcwSHBhUUJRc3I0T21LU1dRbHFwdzZLRk5icUh2cG9kY1gtNEVVaTVyNG9tN0tJ",
-      "reporter": "James Ducker",
-      "reporterZh": "詹姆斯·达克",
-      "reporterOutlet": "每日电讯报",
-      "source": "The Telegraph",
-      "tier": 1,
-      "title": "Joshua Zirkzee: It feels like the world is against Man Utd",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObDl2MWFyMm80ajlMLUttdkxuMXNjejg5QXRZV0Q5ekt2UzcyQ1JMUF9NUHBUQjM5MWRtMkFZQ3FGWENQTU5PR2tWUnpta001LXhLN0VZYXFKM2s0UDk5MG9tUkpxc2tWbGMxelR5dEFCZjcwSHBhUUJRc3I0T21LU1dRbHFwdzZLRk5icUh2cG9kY1gtNEVVaTVyNG9tN0tJ?oc=5",
-      "published": "2026-11-26T09:31:00.000Z",
-      "titleZh": "约书亚·齐尔克泽：感觉全世界都在和曼联作对"
-    },
-    {
-      "id": "Simon Stone:CBMia0FVX3lxTE4yZW9TVEZwRFA4Z0tQM3V1Yi05Y3p4RnBKVUZXQlQ3RVhUaG41bEhTdHlJRFBNX1ZCc0Uyd3lIYlhvOGNhRUxOU01BcGZIRkdmRGxCbFROLU9zSEl3dTVpcWgtTmRLT09CbTBV",
-      "reporter": "Simon Stone",
-      "reporterZh": "西蒙·斯通",
-      "reporterOutlet": "BBC 体育",
-      "source": "BBC",
-      "tier": 1,
-      "title": "'This team is a family' - Zirkzee backs goalkeeper Lammens",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yZW9TVEZwRFA4Z0tQM3V1Yi05Y3p4RnBKVUZXQlQ3RVhUaG41bEhTdHlJRFBNX1ZCc0Uyd3lIYlhvOGNhRUxOU01BcGZIRkdmRGxCbFROLU9zSEl3dTVpcWgtTmRLT09CbTBV?oc=5",
-      "published": "2026-11-26T09:12:10.000Z",
-      "titleZh": "“这支球队就是一个大家庭”——齐尔克泽力挺门将拉门斯"
-    },
-    {
-      "id": "Simon Stone:CBMiaEFVX3lxTE83dU43RjBaRUs2N0h4bl9yMG16QW56Zkw1TDAzUWJpX0VOc3Yyb012ZEVxMWwwbkRpZlVSVUk1LXlobGMzWnNDSmszOGZMUHlHam92WVF5SXVMdGM5XzI3R3kydHFSNlA4",
-      "reporter": "Simon Stone",
-      "reporterZh": "西蒙·斯通",
-      "reporterOutlet": "BBC 体育",
-      "source": "BBC",
-      "tier": 1,
-      "title": "Man Utd on wrong end of more controversial decisions in Sporting draw",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83dU43RjBaRUs2N0h4bl9yMG16QW56Zkw1TDAzUWJpX0VOc3Yyb012ZEVxMWwwbkRpZlVSVUk1LXlobGMzWnNDSmszOGZMUHlHam92WVF5SXVMdGM5XzI3R3kydHFSNlA4?oc=5",
-      "published": "2026-11-26T00:24:48.000Z",
-      "titleZh": "曼联在与葡萄牙体育的平局中因更多有争议的判罚而处于不利地位"
-    },
-    {
-      "id": "Chris Wheeler:CBMixAFBVV95cUxQNUtDSXlxSlhNME5iUElpa2xzNVZlY1BXd3pheTlkRTlwaUxDTk4zNURSY3pwaXZLdFN2R054NlJ1bTdiSE1TQ0NMN2U5cGdhdUZNX3EzaWo5bHBtX3p5enJQUndvdlJYVkZyamNteWdVdDRlMFQ1emt5RnpnUkxLbkdma0x6WXdla1Nsb0hWUVloN2pGLUdib21Ea0tZRWhpYTJobzV2aXlPa2ZFZnNUU3BfSXlDYURGU2U5RFI2c3NDd3dL",
-      "reporter": "Chris Wheeler",
-      "reporterZh": "克里斯·惠勒",
-      "reporterOutlet": "每日邮报曼联跟队",
-      "source": "Daily Mail",
-      "tier": 2,
-      "title": "Sporting Lisbon vs Man United RECAP: Visitors held after having TWO goals ruled out in crazy clash",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNUtDSXlxSlhNME5iUElpa2xzNVZlY1BXd3pheTlkRTlwaUxDTk4zNURSY3pwaXZLdFN2R054NlJ1bTdiSE1TQ0NMN2U5cGdhdUZNX3EzaWo5bHBtX3p5enJQUndvdlJYVkZyamNteWdVdDRlMFQ1emt5RnpnUkxLbkdma0x6WXdla1Nsb0hWUVloN2pGLUdib21Ea0tZRWhpYTJobzV2aXlPa2ZFZnNUU3BfSXlDYURGU2U5RFI2c3NDd3dL?oc=5",
-      "published": "2026-11-26T00:02:00.000Z",
-      "titleZh": "里斯本竞技对曼联回顾：客队在疯狂的对决中被判无效两个进球后被逼平"
-    },
-    {
-      "id": "Laurie Whitwell:CBMimwFBVV95cUxObkYtdHJZWHp1MjNZZjdFa1A5QlByajdLaXlkMTZzSFNKNHp1Y0taV0RuekU5blRnaVBaQUgzaG0yU1o2aUFsWVBLS3FIQmk5TWhsN1FMcW1SOFNvRURjYTNKdmVhUDMwR3NyWmhOZkdWZTM2LXl2U010cURQcjltYTZNeXlwUnRBQ1JTbTkwWmZQbW9LVGxPUm9jQQ",
-      "reporter": "Laurie Whitwell",
-      "reporterZh": "劳里·惠特韦尔",
-      "reporterOutlet": "The Athletic 曼联跟队",
-      "source": "The New York Times",
-      "tier": 1,
-      "title": "Manchester United’s Mauricio Pochettino payment to U.S. Soccer detailed in financial update - The Athletic",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObkYtdHJZWHp1MjNZZjdFa1A5QlByajdLaXlkMTZzSFNKNHp1Y0taV0RuekU5blRnaVBaQUgzaG0yU1o2aUFsWVBLS3FIQmk5TWhsN1FMcW1SOFNvRURjYTNKdmVhUDMwR3NyWmhOZkdWZTM2LXl2U010cURQcjltYTZNeXlwUnRBQ1JTbTkwWmZQbW9LVGxPUm9jQQ?oc=5",
-      "published": "2026-11-25T08:00:00.000Z",
-      "titleZh": "曼联向美国足球协会支付的毛里西奥·波切蒂诺费用在财务更新中得到详细说明"
-    },
-    {
-      "id": "David Ornstein:CBMiogFBVV95cUxQOUJBR1lxSUEwTzFCa0h6ME5ta3cwd1B4UGVHVkVpdVJUM1FXRlNETzNIdHB0VU9pal9LbXM1ZUdDUHJOQmt3MXRUSGR6dS1QVjd1bG9LdVhzZGNXNUFLQldiWnZDckxfV2E3Ry1VUVg4VDhhSWpFV2dxMTY0NGxCV3BoRTVDcFdPN2dGTUhUdExHUFhxbmpvMTF0UzhfTVhsX1E",
-      "reporter": "David Ornstein",
-      "reporterZh": "大卫·奥恩斯坦",
-      "reporterOutlet": "The Athletic",
-      "source": "The New York Times",
-      "tier": 1,
-      "title": "David Ornstein’s The Athletic FC Q&A: Will Man Utd try to do business in January? Does Glasner have support?",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOUJBR1lxSUEwTzFCa0h6ME5ta3cwd1B4UGVHVkVpdVJUM1FXRlNETzNIdHB0VU9pal9LbXM1ZUdDUHJOQmt3MXRUSGR6dS1QVjd1bG9LdVhzZGNXNUFLQldiWnZDckxfV2E3Ry1VUVg4VDhhSWpFV2dxMTY0NGxCV3BoRTVDcFdPN2dGTUhUdExHUFhxbmpvMTF0UzhfTVhsX1E?oc=5",
-      "published": "2026-11-25T05:04:40.000Z",
-      "titleZh": "大卫·奥恩斯坦的《The Athletic FC》问答：曼联是否会在1月份尝试进行引援？格拉斯纳有支持吗？"
     }
   ],
-  "journalistsUpdatedAt": "2026-12-01T12:22:44.263Z",
+  "journalistsUpdatedAt": "2026-12-02T11:16:15.237Z",
   "predictions": {
     "league": {
       "formation": "4-3-3",

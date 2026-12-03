@@ -42,7 +42,7 @@ function setView(view, updateHash = true) {
 
 function renderStats() {
   const s = state.data.summary;
-  const items = [['联赛排名', s.position ? `${s.position}` : '—', s.position ? '位' : '未开赛'], ['已赛', s.played ?? 0, '场'], ['积分', s.points ?? 0, '分'], ['净胜球', s.goalDifference > 0 ? `+${s.goalDifference}` : (s.goalDifference ?? 0), '球']];
+  const items = [['联赛排名', s.position ? `${s.position}` : '—', s.position ? '位' : (state.data.standingsStatus === 'unverified' ? '待核实' : '未开赛')], ['已赛', s.played ?? '—', '场'], ['积分', s.points ?? '—', '分'], ['净胜球', s.goalDifference > 0 ? `+${s.goalDifference}` : (s.goalDifference ?? '—'), '球']];
   $('#statGrid').innerHTML = items.map(([label, value, unit]) => `<div class="stat"><span class="label">${label}</span><strong>${value}<small>${unit}</small></strong></div>`).join('');
 }
 
@@ -101,7 +101,13 @@ function renderMatchRecap(recap) {
 
 function renderStandings() {
   const rows = state.data.standings || [];
-  if (!rows.length) { $('#standingsBody').innerHTML = `<tr><td colspan="8">${empty('积分榜尚未产生', '新赛季开始后将自动载入完整排名。')}</td></tr>`; return; }
+  if (!rows.length) {
+    const message = state.data.standingsStatus === 'unverified'
+      ? empty('积分榜待核实', '暂不展示完整排名。总览仅从已同步的英超赛果计算已赛、积分和净胜球。')
+      : empty('积分榜尚未产生', '新赛季开始后将自动载入完整排名。');
+    $('#standingsBody').innerHTML = `<tr><td colspan="8">${message}</td></tr>`;
+    return;
+  }
   $('#standingsBody').innerHTML = rows.map(t => `<tr class="${t.id === '360' ? 'united' : ''} ${t.position <= 4 ? 'zone-ucl' : t.position >= 18 ? 'zone-relegation' : ''}"><td>${t.position}</td><td><div class="table-club"><img src="${safe(t.logo)}" alt="" />${safe(t.nameZh || t.name)}</div></td><td>${t.played}</td><td>${t.wins}</td><td>${t.draws}</td><td>${t.losses}</td><td>${t.goalDifference > 0 ? '+' : ''}${t.goalDifference}</td><td><strong>${t.points}</strong></td></tr>`).join('');
 }
 

@@ -1,11 +1,13 @@
 import { readFile } from 'node:fs/promises';
+import { checkLeagueSummary } from './league-summary.mjs';
 
-const data = JSON.parse(await readFile(new URL('../data/dashboard.json', import.meta.url), 'utf8'));
-const completedLeagueMatches = (data.fixtures || []).filter(fixture => fixture.competitionGroup === 'league' && fixture.status === 'completed');
+const file = process.argv[2] || new URL('../data/dashboard.json', import.meta.url);
+const data = JSON.parse(await readFile(file, 'utf8'));
+const problem = checkLeagueSummary(data);
 
-if (completedLeagueMatches.length > 0 && Number(data.summary?.played || 0) === 0) {
-  console.error(`Summary consistency failed: ${completedLeagueMatches.length} completed league matches but summary.played is 0.`);
-  process.exit(1);
+if (problem) {
+  console.error(`Summary consistency failed: ${problem}`);
+  process.exitCode = 1;
+} else {
+  console.log(`Summary consistency passed: ${data.summary?.played ?? 'unknown'} matches; table ${data.standingsStatus || 'verified'}.`);
 }
-
-console.log(`Summary consistency passed: ${completedLeagueMatches.length} completed league matches, summary.played=${data.summary?.played ?? 'missing'}.`);

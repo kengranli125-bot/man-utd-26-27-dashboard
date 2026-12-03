@@ -49190,6 +49190,30 @@
   ],
   "journalists": [
     {
+      "id": "Laurie Whitwell:CBMisgFBVV95cUxNWmRYYndOS2tNTWJ0OGdCUG1zTGlCYnFDTXVKMGtfRTgxSFhtN3ZFVXNOMm9uN1JidkJfZ25hX3FuUy1SRzdpY2dhMHVPSmdyT1cxS0FvUFNKcXYyYkFYRk1FcXI1RnM1bkdiMnRCb0UtZWFpTUppVU9UeFpDRjU0dTM2a1BCeG1UM2xaSEtMZGJpSVQ1OGJ1TWVBSlFRNGRST1BRYjc2RjJtRHhaSjZEZkx3",
+      "reporter": "Laurie Whitwell",
+      "reporterZh": "劳里·惠特韦尔",
+      "reporterOutlet": "The Athletic 曼联跟队",
+      "source": "The New York Times",
+      "tier": 1,
+      "title": "Manchester United and the grim night the relegation threat became real",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWmRYYndOS2tNTWJ0OGdCUG1zTGlCYnFDTXVKMGtfRTgxSFhtN3ZFVXNOMm9uN1JidkJfZ25hX3FuUy1SRzdpY2dhMHVPSmdyT1cxS0FvUFNKcXYyYkFYRk1FcXI1RnM1bkdiMnRCb0UtZWFpTUppVU9UeFpDRjU0dTM2a1BCeG1UM2xaSEtMZGJpSVQ1OGJ1TWVBSlFRNGRST1BRYjc2RjJtRHhaSjZEZkx3?oc=5",
+      "published": "2026-12-03T10:59:00.000Z",
+      "titleZh": "曼联和那场降级威胁成为现实的惨淡之夜"
+    },
+    {
+      "id": "James Ducker:CBMiqwFBVV95cUxPNmxWRmdOX1ppR1czdzNNdjIwWFhlUWxsT29sNUVuLUxVZU9wR2tEUWt2NFRKUm04MkhjNllwWk9INnU5cmwyd0taQlY4RUk1RUU2RDcyOXhLZ1ZWdnVOU00xYl80RUstRlJtZzEtc2k1QXNPTzh5Q0Z0TW9VejRtTC1yaXFHWERfdGFCVk1MNzRBZllBbWEwa0Jpa0JxYTc3X1dTTDRHMmlEMUE",
+      "reporter": "James Ducker",
+      "reporterZh": "詹姆斯·达克",
+      "reporterOutlet": "每日电讯报",
+      "source": "The Telegraph",
+      "tier": 1,
+      "title": "Pochettino and Manchester United must rip up transfer plans to avoid relegation",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNmxWRmdOX1ppR1czdzNNdjIwWFhlUWxsT29sNUVuLUxVZU9wR2tEUWt2NFRKUm04MkhjNllwWk9INnU5cmwyd0taQlY4RUk1RUU2RDcyOXhLZ1ZWdnVOU00xYl80RUstRlJtZzEtc2k1QXNPTzh5Q0Z0TW9VejRtTC1yaXFHWERfdGFCVk1MNzRBZllBbWEwa0Jpa0JxYTc3X1dTTDRHMmlEMUE?oc=5",
+      "published": "2026-12-03T06:00:00.000Z",
+      "titleZh": "波切蒂诺和曼联必须放弃转会计划，以避免降级"
+    },
+    {
       "id": "Laurie Whitwell:CBMilAFBVV95cUxQV0xHMWFrUktPNjdTX3JxMnUwRFUtb1FXSGkzd01SWVphbGZ6cnJZM0hRQVFLazJzRTJzYnFvZ2FybElCdWk1UzdmN0pnN0JhQXZpclg3cmZSNGxwWXlWa1BQb0NybVdnX2lkSWtqQXc1TTJSTS1peUtZcHA1RzZnMFFpVS0telBSY05QQUV1NnUycnFG",
       "reporter": "Laurie Whitwell",
       "reporterZh": "劳里·惠特韦尔",
@@ -49322,6 +49346,18 @@
       "titleZh": "消息人士称，西班牙人的罗伯托·费尔南德斯是曼联1月份的引援人选之一"
     },
     {
+      "id": "Fabrizio Romano:CBMilgFBVV95cUxOaVI2ZFAzV0pLRU95Y1dVUXdjSXhkVkNnTlFWRmE3VWs4UGdiZ3pMOVozbE5GdVdfdVp4Q094bVBOa21JMU5PeXRETHY5ZGdmSGZfRWlxYVFPb1ozUjdGV29sRkQ3eG91ZEZmT3ZHQWhJY0E5b0QyNnUtMjdWcE85T1JDcWJENjhwTGQxN1ZHOERjVDFHU2fSAZsBQVVfeXFMTUdDcVBkX0VzQnk2cFEweGhhNEFyZm1NN2tuN3FzQnp5U0ZPbFhkVWJUdm9JclBsSWZfVXlPQWczcEdiT25jd081VmJJY3lRR1JhazFfU1RUTkJXTGlNSVJrdDhUaEVYSGthdXdKNG5rUml1V3JhX21zekw2MktfazRkYU5DdW1HQ0FQRUlPMHNCYUJzcHZvbVlMTkE",
+      "reporter": "Fabrizio Romano",
+      "reporterZh": "法布里齐奥·罗马诺",
+      "reporterOutlet": "国际转会记者",
+      "source": "utdreport",
+      "tier": 1,
+      "title": "Fabrizio Romano confirms 75-goal Premier League frontman wants to sign for Man United in January, talks underway",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaVI2ZFAzV0pLRU95Y1dVUXdjSXhkVkNnTlFWRmE3VWs4UGdiZ3pMOVozbE5GdVdfdVp4Q094bVBOa21JMU5PeXRETHY5ZGdmSGZfRWlxYVFPb1ozUjdGV29sRkQ3eG91ZEZmT3ZHQWhJY0E5b0QyNnUtMjdWcE85T1JDcWJENjhwTGQxN1ZHOERjVDFHU2fSAZsBQVVfeXFMTUdDcVBkX0VzQnk2cFEweGhhNEFyZm1NN2tuN3FzQnp5U0ZPbFhkVWJUdm9JclBsSWZfVXlPQWczcEdiT25jd081VmJJY3lRR1JhazFfU1RUTkJXTGlNSVJrdDhUaEVYSGthdXdKNG5rUml1V3JhX21zekw2MktfazRkYU5DdW1HQ0FQRUlPMHNCYUJzcHZvbVlMTkE?oc=5",
+      "published": "2026-12-01T10:32:07.000Z",
+      "titleZh": "法布里齐奥·罗马诺确认，这位打进 75 球的英超前锋希望在 1 月份加盟曼联，谈判正在进行中。"
+    },
+    {
       "id": "Simon Stone:CBMia0FVX3lxTE13NVpRUHg2dEFOdEJQdDByS0tMOHAzbjY5SkxRcXNCR1BLUjdwREQxQ201TkRTT2hmZWdKNmFvazAxT1psdmZHbFo3NEhJRGYtOEpkYXNNNDg2Q21IdEpLZnNabUh6Qlo3WG9F",
       "reporter": "Simon Stone",
       "reporterZh": "西蒙·斯通",
@@ -49358,18 +49394,6 @@
       "titleZh": "曼联的训练场被封锁"
     },
     {
-      "id": "Fabrizio Romano:CBMi7wFBVV95cUxQeFpqQ1BxY0dtQ29Xcl9PblVOVDhvaExiVzljOVd5dGxVQm95NldKX3gxRF85V18xMDlpTWtVNk51U2VnT25oZ2FQWjFvemtYWEtDUHZZMXpuVGRNS0dndW9aMm9iem9RT1NsNW1OQ3c3S2poSzM4c2Rmb3drVjM1M1RRbW5fTFp5Z0YzZWgzTDhlSWh3bEpoWEZ3Mm5QS1RMUm9ac3A1ckhOOUZDbmR1OUdrbmtkd04xRDFfUE5CVUxtelNKdUY2OWFyakZkQ2VKRnoyTU54VFlXb25qX0JYeW04NkZpTElYWVhkMXZQcw",
-      "reporter": "Fabrizio Romano",
-      "reporterZh": "法布里齐奥·罗马诺",
-      "reporterOutlet": "国际转会记者",
-      "source": "NewsBreak: Local News & Alerts",
-      "tier": 1,
-      "title": "Man Utd reach instant decision on sacking Pochettino as Romano reveals damning ‘feeling inside club’",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeFpqQ1BxY0dtQ29Xcl9PblVOVDhvaExiVzljOVd5dGxVQm95NldKX3gxRF85V18xMDlpTWtVNk51U2VnT25oZ2FQWjFvemtYWEtDUHZZMXpuVGRNS0dndW9aMm9iem9RT1NsNW1OQ3c3S2poSzM4c2Rmb3drVjM1M1RRbW5fTFp5Z0YzZWgzTDhlSWh3bEpoWEZ3Mm5QS1RMUm9ac3A1ckhOOUZDbmR1OUdrbmtkd04xRDFfUE5CVUxtelNKdUY2OWFyakZkQ2VKRnoyTU54VFlXb25qX0JYeW04NkZpTElYWVhkMXZQcw?oc=5",
-      "published": "2026-11-29T09:52:10.000Z",
-      "titleZh": "据罗马诺透露，曼联内部“情绪低落”，因此立即决定解雇波切蒂诺。"
-    },
-    {
       "id": "Fabrizio Romano:CBMinwFBVV95cUxQT1VrTVQ1VDRDVzRJM1Y2YmMzMzUxV2hXcGxzbnRPZ0NBM3Fua1Z4ZnZQdmF1dmVYRDZYVVlkRG9XXzFOZHVmOFhDejVrWVF0UEg3NmFmWnRwT0taREhuMjJtTThJSU5GNVNId0N6aGVkOEt1ZkVNQnRxdVIzU3NqeHdMY0drM2N6eGppaHR5ZTdJZkNaUDRvZDRHVVNhZVE",
       "reporter": "Fabrizio Romano",
       "reporterZh": "法布里齐奥·罗马诺",
@@ -49392,18 +49416,6 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaDFvMWc2WFNwVmRDTnhyYVFPVGhyOW1sUUVpVUdPQ1dmOXZEZ0VnLWVVNzFsb21xLTl0azFHZFZSdWh4Zmk1WGNtSWtkTkZsa2ZibHpJcy15UVJuZDRVUmRvbFpsdWpTYkVnTVAtR2RDVzRFQVJBYTZUWVhoNUZfU01mTkJPZk02aXBReThaX1pMbW82Wm9OWDc5emQ1LTRLeFlZdVBqZFJFbFRFWWRr?oc=5",
       "published": "2026-11-28T20:08:06.000Z",
       "titleZh": "波切蒂诺：曼联必须“无条件”支持球员，并在转会窗口招募球员"
-    },
-    {
-      "id": "James Ducker:CBMipwFBVV95cUxQaElIMjcwLWxIVzhEY2lWWlZiZWhRRzk2Q3pwRXRtUFJfcGVaMlVMcXhSaUhYV2E3WTU0YkNycU9qY0w5X2N1ekFZY2hVajVvbWtWNHBScE5tNUlCWWlxOHVuVm9xNE9xWFlqdTFZMWxrWWZid1VGSXU3NjZLaUhxR1JjYi1EdThUQkVyLWZuMzFEV2YtMHJ6UG1WN2NGOXlwbld5c1BhOA",
-      "reporter": "James Ducker",
-      "reporterZh": "詹姆斯·达克",
-      "reporterOutlet": "每日电讯报",
-      "source": "The Telegraph",
-      "tier": 1,
-      "title": "Pochettino: Our history will not save us from relegation",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaElIMjcwLWxIVzhEY2lWWlZiZWhRRzk2Q3pwRXRtUFJfcGVaMlVMcXhSaUhYV2E3WTU0YkNycU9qY0w5X2N1ekFZY2hVajVvbWtWNHBScE5tNUlCWWlxOHVuVm9xNE9xWFlqdTFZMWxrWWZid1VGSXU3NjZLaUhxR1JjYi1EdThUQkVyLWZuMzFEV2YtMHJ6UG1WN2NGOXlwbld5c1BhOA?oc=5",
-      "published": "2026-11-28T19:45:00.000Z",
-      "titleZh": "波切蒂诺：我们的历史不会让我们免于降级"
     },
     {
       "id": "Rob Dawson:CBMinAFBVV95cUxNX1BXX1hBZlR3SE1mU1E1ZTk0bTFPYVlrODNPYVpWc3Z1R2Z1WHJwTkZvX1lkY1BpYlFkRHJNUlN2RXJaS1hjZVdqU0kyOS1IazV5Z3JLRzJkN2w4bGxEc0ZrVUZsX3Y0WWthajhPNWJFQ1gxR3V1ZXFablNuTENrUXI3SjVNRVhLSnV1cjRMcGVJT2R4NndXS3VvZWY",
@@ -49454,18 +49466,6 @@
       "titleZh": "罗曼诺确认曼联对这位22岁球员的兴趣，波切蒂诺的联系引发了与曼联的传闻"
     },
     {
-      "id": "James Ducker:CBMipgFBVV95cUxNRTd5aVlWQ0dQMEYyQTJ6Mi1Vb1pPbmZxaTVqM0RuX093OTE0dl9fakV0Vzd2V3ZtVTkxbjVvSzB2ek9tdGU3VGZFdE01dG5vbHZHekdzbkNGV1lXMzMtbklEaXllQ2JaczBsYi1oblFCYkJPSTVWU3E2N19nMjJlUHBYcm4wbUk0YklQbDc2QjQxdXdDSTkxWGNCQ2c1UExfbHpkVDZR",
-      "reporter": "James Ducker",
-      "reporterZh": "詹姆斯·达克",
-      "reporterOutlet": "每日电讯报",
-      "source": "The Telegraph",
-      "tier": 1,
-      "title": "Mauricio Pochettino hits back at accusations he is ‘too nice’",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRTd5aVlWQ0dQMEYyQTJ6Mi1Vb1pPbmZxaTVqM0RuX093OTE0dl9fakV0Vzd2V3ZtVTkxbjVvSzB2ek9tdGU3VGZFdE01dG5vbHZHekdzbkNGV1lXMzMtbklEaXllQ2JaczBsYi1oblFCYkJPSTVWU3E2N19nMjJlUHBYcm4wbUk0YklQbDc2QjQxdXdDSTkxWGNCQ2c1UExfbHpkVDZR?oc=5",
-      "published": "2026-11-27T18:13:00.000Z",
-      "titleZh": "毛里西奥·波切蒂诺反驳了“过于友善”的指责"
-    },
-    {
       "id": "Rob Dawson:CBMimgFBVV95cUxNN2FCLXFNQWVJYUVtV1l1UV9yWXpudjlKZ2pKTEZFTVA5cHNPcS13cWVfWWFIcnd0clZFTHQtalFDWWVOUEhId3lPX2wzVHNTZTZJLUlocFhoUzBTb0xmbUR3QUx0SkctNVdJUHpsdWp6ZW1DTjFwdi1LdnV0VmFSMGQybjNIQVd1RnRUYTh3UGsyU2F2T1NnSy13",
       "reporter": "Rob Dawson",
       "reporterZh": "罗布·道森",
@@ -49478,7 +49478,7 @@
       "titleZh": "波切蒂诺为自己在曼联的管理风格辩护：“我并不友善”"
     }
   ],
-  "journalistsUpdatedAt": "2026-12-03T04:46:37.145Z",
+  "journalistsUpdatedAt": "2026-12-03T13:35:52.823Z",
   "predictions": {
     "league": {
       "formation": "4-3-3",

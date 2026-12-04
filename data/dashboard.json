@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:13:49.127Z",
+  "updatedAt": "2026-12-04T07:54:20.818Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -46982,7 +46982,7 @@
             ]
           }
         ],
-        "generatedAt": "2026-12-03T07:13:47.554Z"
+        "generatedAt": "2026-12-04T07:54:19.370Z"
       }
     },
     {
@@ -47751,11 +47751,24 @@
       "points": 20
     },
     {
+      "id": "367",
+      "name": "Tottenham Hotspur",
+      "nameZh": "托特纳姆热刺",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+      "position": 8,
+      "played": 13,
+      "wins": 5,
+      "draws": 4,
+      "losses": 4,
+      "goalDifference": 3,
+      "points": 19
+    },
+    {
       "id": "363",
       "name": "Chelsea",
       "nameZh": "切尔西",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-      "position": 8,
+      "position": 9,
       "played": 13,
       "wins": 6,
       "draws": 1,
@@ -47768,7 +47781,7 @@
       "name": "Newcastle United",
       "nameZh": "纽卡斯尔联",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-      "position": 9,
+      "position": 10,
       "played": 13,
       "wins": 5,
       "draws": 4,
@@ -47781,24 +47794,11 @@
       "name": "Hull City",
       "nameZh": "赫尔城",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-      "position": 10,
+      "position": 11,
       "played": 13,
       "wins": 4,
       "draws": 6,
       "losses": 3,
-      "goalDifference": 3,
-      "points": 18
-    },
-    {
-      "id": "367",
-      "name": "Tottenham Hotspur",
-      "nameZh": "托特纳姆热刺",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-      "position": 11,
-      "played": 12,
-      "wins": 5,
-      "draws": 3,
-      "losses": 4,
       "goalDifference": 3,
       "points": 18
     },
@@ -47855,30 +47855,30 @@
       "points": 13
     },
     {
+      "id": "370",
+      "name": "Fulham",
+      "nameZh": "富勒姆",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+      "position": 16,
+      "played": 13,
+      "wins": 2,
+      "draws": 6,
+      "losses": 5,
+      "goalDifference": -3,
+      "points": 12
+    },
+    {
       "id": "373",
       "name": "Ipswich Town",
       "nameZh": "伊普斯维奇",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-      "position": 16,
+      "position": 17,
       "played": 13,
       "wins": 3,
       "draws": 3,
       "losses": 7,
       "goalDifference": -9,
       "points": 12
-    },
-    {
-      "id": "370",
-      "name": "Fulham",
-      "nameZh": "富勒姆",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-      "position": 17,
-      "played": 12,
-      "wins": 2,
-      "draws": 5,
-      "losses": 5,
-      "goalDifference": -3,
-      "points": 11
     },
     {
       "id": "366",
@@ -48494,6 +48494,41 @@
   ],
   "news": [
     {
+      "title": "Meet Wimborne Town: The seventh-tier club dreaming of Man United in the FA Cup",
+      "published": "2026-12-03T18:10:28Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50675444/wimborne-town-fa-cup-bradford-man-united",
+      "image": "https://a.espncdn.com/photo/2026/1203/r1755076_2_1296x729_16-9.jpg",
+      "titleZh": "认识温伯恩镇：一支梦想在足总杯中与曼联交锋的第七级别俱乐部"
+    },
+    {
+      "title": "Mauricio Pochettino: Man United players getting 'microdoses' of preseason training",
+      "published": "2026-12-03T13:44:00Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50674792/mauricio-pochettino-man-united-premier-league-relegation",
+      "image": "https://a.espncdn.com/photo/2026/1203/r1755023_1296x729_16-9.jpg",
+      "titleZh": "毛里西奥·波切蒂诺：曼联球员正在接受“微剂量”的季前训练"
+    },
+    {
+      "title": "Carlos Tevez reveals Real Madrid agreement, says Sir Alex Ferguson 'lied to my face'",
+      "published": "2026-12-03T12:03:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50674158/carlos-tevez-alex-ferguson-manchester-united-real-madrid",
+      "image": "https://a.espncdn.com/photo/2026/1203/r1754989_1296x729_16-9.jpg",
+      "titleZh": "卡洛斯·特维斯透露与皇家马德里达成协议，并称弗格森爵士“当面撒谎”"
+    },
+    {
+      "title": "Mauricio Pochettino accepts 'reality' as poor start continues at Man United",
+      "published": "2026-12-03T11:58:36Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50674092/mauricio-pochettino-manchester-united-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1203/r1754988_1296x729_16-9.jpg",
+      "titleZh": "曼联开局不利持续，毛里西奥·波切蒂诺接受“现实”"
+    },
+    {
+      "title": "'Baffling' for Pochettino to bench Mbeumo, Cunha at Man United - Gary Neville",
+      "published": "2026-12-03T10:04:43Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50673681/gary-neville-mauricio-pochettino-bryan-mbeumo-matheus-cunha-man-united",
+      "image": "https://a.espncdn.com/photo/2026/1203/r1754953_1296x729_16-9.jpg",
+      "titleZh": "加里·内维尔：波切蒂诺让姆贝莫和库尼亚在对阵曼联的比赛中坐板凳令人费解"
+    },
+    {
       "title": "Luke Shaw: Man United players must 'look at themselves in the mirror'",
       "published": "2026-12-03T00:22:21Z",
       "url": "https://www.espn.com/soccer/story/_/id/50669078/luke-shaw-man-united-newcastle-players",
@@ -48508,8 +48543,8 @@
       "titleZh": "曼联正处于自由落体状态，而毛里西奥·波切蒂诺对此束手无策。"
     },
     {
-      "title": "Champs Arsenal drop points, Man United lose again: Premier League reaction",
-      "published": "2026-12-02T23:33:35Z",
+      "title": "Liverpool, Chelsea win late; Man United lose again: Premier League reaction",
+      "published": "2026-12-03T08:51:11Z",
       "url": "https://www.espn.com/soccer/story/_/id/50666720/premier-league-reaction-results-man-united-lose",
       "image": "https://a.espncdn.com/photo/2026/1202/r1754687_1296x729_16-9.jpg",
       "titleZh": "卫冕冠军阿森纳失分，曼联再次落败：英超联赛赛后反应"
@@ -48541,41 +48576,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50665634/newcastle-man-united-live-premier-league-updates",
       "image": "https://a.espncdn.com/photo/2026/1202/r1754707_1296x729_16-9.jpg",
       "titleZh": "纽卡斯尔2-1曼联：波切蒂诺的球队遭遇英超三连败——赛事回顾"
-    },
-    {
-      "title": "Premier League recap: Man United lose to Newcastle, winless in 11 league matches",
-      "published": "2026-12-02T23:02:17Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50614643/premier-league-live-updates-newcastle-united-manchester-united",
-      "image": "https://a.espncdn.com/photo/2026/1202/r1754710_1296x729_16-9.jpg",
-      "titleZh": "英超联赛回顾：曼联不敌纽卡斯尔，联赛11场不胜"
-    },
-    {
-      "title": "Pochettino makes worst Man United start in 105 years after loss at Newcastle",
-      "published": "2026-12-02T22:49:21Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879217",
-      "image": "https://a.espncdn.com/photo/2026/1202/r1754731_1296x729_16-9.jpg",
-      "titleZh": "波切蒂诺在曼联输给纽卡斯尔联后创下105年来最差开局"
-    },
-    {
-      "title": "Leny Yoro red card against Liverpool was correct - Key Match Incidents panel",
-      "published": "2026-12-02T11:45:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50663028/leny-yoro-man-united-red-card-liverpool-kmi-refereeing",
-      "image": "https://a.espncdn.com/photo/2026/1202/r1754416_1296x729_16-9.jpg",
-      "titleZh": "莱尼·约罗对利物浦的红牌判罚正确——关键比赛事件小组"
-    },
-    {
-      "title": "Man United loanee Chido Obi dropped by rock-bottom team for shunning 'rules'",
-      "published": "2026-12-02T17:43:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50662672/chido-obu-man-united-willem-ii",
-      "image": "https://a.espncdn.com/photo/2026/1202/r1754401_1296x729_16-9.jpg",
-      "titleZh": "曼联租借球员奇多·奥比因不遵守“规则”被垫底球队弃用"
-    },
-    {
-      "title": "Squad market value: Manchester United are Europe's most underperforming team",
-      "published": "2026-12-02T09:30:00Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50661820/transfer-squad-market-value-manchester-united-worst-europe",
-      "image": "https://a.espncdn.com/photo/2025/0722/r1521982_1296x729_16-9.jpg",
-      "titleZh": "球队阵容市场价值：曼联是欧洲表现最差的球队"
     }
   ],
   "transfers": [
@@ -48598,16 +48598,6 @@
       "player": "",
       "status": "推进中",
       "statusType": "progress"
-    },
-    {
-      "title": "Man United loanee Chido Obi dropped by rock-bottom team for shunning 'rules'",
-      "published": "2026-12-02T17:43:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50662672/chido-obu-man-united-willem-ii",
-      "image": "https://a.espncdn.com/photo/2026/1202/r1754401_1296x729_16-9.jpg",
-      "titleZh": "曼联租借球员奇多·奥比因不遵守“规则”被垫底球队弃用",
-      "player": "",
-      "status": "租借",
-      "statusType": "loan"
     }
   ],
   "roster": [

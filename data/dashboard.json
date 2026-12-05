@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T20:47:59.386Z",
+  "updatedAt": "2026-12-05T07:42:57.802Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -46982,7 +46982,7 @@
             ]
           }
         ],
-        "generatedAt": "2026-12-04T20:47:58.306Z"
+        "generatedAt": "2026-12-05T07:42:57.799Z"
       }
     },
     {
@@ -48494,6 +48494,13 @@
   ],
   "news": [
     {
+      "title": "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
+      "published": "2026-12-04T21:50:33Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755657_1296x729_16-9.jpg",
+      "titleZh": "转会传闻、新闻：曼联、曼城、阿森纳争相追逐科莫明星球员尼科·帕斯"
+    },
+    {
       "title": "Mauricio Pochettino warns Bruno Fernandes to watch his 'manners' with referees",
       "published": "2026-12-04T15:46:05Z",
       "url": "https://www.espn.com/soccer/story/_/id/50684750/bruno-fernandes-man-united-mauricio-pochettino",
@@ -48506,13 +48513,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50684410/pochettino-no-magic-touch-turn-manchester-united-around",
       "image": "https://a.espncdn.com/photo/2026/1202/r1754731_1296x729_16-9.jpg",
       "titleZh": "波切蒂诺表示，他没有“点石成金”的魔力来扭转曼联的颓势"
-    },
-    {
-      "title": "Transfer rumors, news: Man United, City, Arsenal line up for Como star Nico Paz",
-      "published": "2026-12-04T14:27:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz",
-      "image": "https://a.espncdn.com/photo/2026/1112/r1744747_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：曼联、曼城、阿森纳争相追逐科莫明星球员尼科·帕斯"
     },
     {
       "title": "Man United transfer targets assessed: Who could help avoid Premier League relegation?",
@@ -48579,16 +48579,6 @@
     }
   ],
   "transfers": [
-    {
-      "title": "Transfer rumors, news: Man United, City, Arsenal line up for Como star Nico Paz",
-      "published": "2026-12-04T14:27:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz",
-      "image": "https://a.espncdn.com/photo/2026/1112/r1744747_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：曼联、曼城、阿森纳争相追逐科莫明星球员尼科·帕斯",
-      "player": "",
-      "status": "推进中",
-      "statusType": "progress"
-    },
     {
       "title": "Man United transfer targets assessed: Who could help avoid Premier League relegation?",
       "published": "2026-12-04T12:10:57Z",

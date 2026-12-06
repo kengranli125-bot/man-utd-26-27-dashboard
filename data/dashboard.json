@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:27:31.899Z",
+  "updatedAt": "2026-12-06T07:28:25.096Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -48746,7 +48746,7 @@
             ]
           }
         ],
-        "generatedAt": "2026-12-05T20:27:31.398Z"
+        "generatedAt": "2026-12-06T07:28:23.429Z"
       }
     },
     {
@@ -49418,12 +49418,12 @@
       "nameZh": "曼城",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
       "position": 2,
-      "played": 13,
+      "played": 14,
       "wins": 8,
-      "draws": 2,
+      "draws": 3,
       "losses": 3,
       "goalDifference": 10,
-      "points": 26
+      "points": 27
     },
     {
       "id": "364",
@@ -49465,11 +49465,24 @@
       "points": 23
     },
     {
+      "id": "337",
+      "name": "Brentford",
+      "nameZh": "布伦特福德",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+      "position": 6,
+      "played": 14,
+      "wins": 5,
+      "draws": 7,
+      "losses": 2,
+      "goalDifference": 13,
+      "points": 22
+    },
+    {
       "id": "363",
       "name": "Chelsea",
       "nameZh": "切尔西",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-      "position": 6,
+      "position": 7,
       "played": 14,
       "wins": 7,
       "draws": 1,
@@ -49482,26 +49495,13 @@
       "name": "AFC Bournemouth",
       "nameZh": "伯恩茅斯",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-      "position": 7,
+      "position": 8,
       "played": 14,
       "wins": 6,
       "draws": 4,
       "losses": 4,
       "goalDifference": 3,
       "points": 22
-    },
-    {
-      "id": "337",
-      "name": "Brentford",
-      "nameZh": "布伦特福德",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-      "position": 8,
-      "played": 13,
-      "wins": 5,
-      "draws": 6,
-      "losses": 2,
-      "goalDifference": 13,
-      "points": 21
     },
     {
       "id": "306",
@@ -50234,102 +50234,91 @@
   ],
   "news": [
     {
-      "title": "Man United arrive late at Old Trafford for Coventry clash after fan protest",
-      "published": "2026-12-05T18:08:22Z",
+      "title": "Wayne Rooney finds out about Manchester United on I'm A Celebrity",
+      "published": "2026-12-06T01:20:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50697413/wayne-rooney-manchester-united-im-celebrity",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756114_1295x729_16-9.png",
+      "titleZh": "韦恩·鲁尼在《我是名人》节目中了解曼联"
+    },
+    {
+      "title": "Man United claim much-needed win after fan protests",
+      "published": "2026-12-06T00:43:27Z",
+      "url": "https://www.espn.com/video/clip/_/id/50697379/man-united-claim-much-needed-win-fan-protests",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_EPL_Highlight_Man_United_claim_muchneeded_win_after_fan_protests___20261226_AUS_ONLY/dm_261205_EPL_Highlight_Man_United_claim_muchneeded_win_after_fan_protests___20261226_AUS_ONLY.jpg",
+      "titleZh": "曼联在球迷抗议后取得急需的胜利"
+    },
+    {
+      "title": "Will Man United face punishment from the Premier League after fan protest?",
+      "published": "2026-12-05T23:11:59Z",
+      "url": "https://www.espn.com/video/clip/_/id/50696623/will-man-united-face-punishment-premier-league-fan-protest",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_COM_SOC_Analysis_Will_Man_United_face_punishment_from_the_Premier_League_after_fan_protest3F_GLOBAL/dm_261205_COM_SOC_Analysis_Will_Man_United_face_punishment_from_the_Premier_League_after_fan_protest3F_GLOBAL.jpg",
+      "titleZh": "在球迷抗议后，曼联是否会受到英超联赛的处罚？"
+    },
+    {
+      "title": "Pochettino: I want to be the bridge between Man United and the fans",
+      "published": "2026-12-05T22:23:05Z",
+      "url": "https://www.espn.com/video/clip/_/id/50696088/want-bridge-man-united-fans",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_COM_SOC_Press_Conference_Pochettino3A_I_want_to_be_the_bridge_between_Man_United_and_the_fans_GLOBA/dm_261205_COM_SOC_Press_Conference_Pochettino3A_I_want_to_be_the_bridge_between_Man_United_and_the_fans_GLOBA.jpg",
+      "titleZh": "波切蒂诺：我想成为曼联与球迷之间的桥梁"
+    },
+    {
+      "title": "Pochettino seeks 'bridge' with Man United fans after day of protests, 1st win",
+      "published": "2026-12-05T22:15:19Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50694959/man-united-fan-protests-mauricio-pochettino-coventry",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1756040_1296x729_16-9.jpg",
+      "titleZh": "在经历抗议日和首场胜利后，波切蒂诺寻求与曼联球迷建立“桥梁”"
+    },
+    {
+      "title": "Man United stormed past Coventry, but one win won't stop fan protests",
+      "published": "2026-12-05T20:22:57Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50693899/man-united-coventry-premier-league-fan-protests-carrington",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755972_1296x729_16-9.jpg",
+      "titleZh": "曼联大胜考文垂，但一场胜利无法平息球迷的抗议"
+    },
+    {
+      "title": "1 arrest, 2 police officers injured after Man United fans block team bus",
+      "published": "2026-12-05T20:17:08Z",
       "url": "https://www.espn.com/soccer/story/_/id/50691496/man-united-carrington-protest-coventry-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755902_1296x729_16-9.jpg",
-      "titleZh": "Man United arrive late at Old Trafford for Coventry clash after fan protest"
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755891_1296x729_16-9.jpg",
+      "titleZh": "曼联球迷阻挡球队大巴，导致1人被捕，2名警员受伤"
     },
     {
-      "title": "Mauricio Pochettino asks Man United protestor for unity as talk posted online",
-      "published": "2026-12-05T17:19:16Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50692902/mauricio-pochettino-man-united",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755921_1296x729_16-9.jpg",
-      "titleZh": "Mauricio Pochettino asks Man United protestor for unity as talk posted online"
+      "title": "Burley has sympathy for protesting Manchester United fans",
+      "published": "2026-12-05T20:01:52Z",
+      "url": "https://www.espn.com/video/clip/_/id/50694331/burley-sympathy-protesting-manchester-united-fans",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_Burnley_has_sympathy_for_protesting_Manchester_United_fans/dm_261205_Burnley_has_sympathy_for_protesting_Manchester_United_fans.jpg",
+      "titleZh": "伯利对曼联球迷的抗议表示同情"
     },
     {
-      "title": "Bruno Fernandes apologises to Coventry after kickoff delayed in Man United game",
-      "published": "2026-12-05T16:34:53Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50692643/bruno-fernandes-man-united-coventry",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755905_1296x729_16-9.jpg",
-      "titleZh": "Bruno Fernandes apologises to Coventry after kickoff delayed in Man United game"
+      "title": "Nicol: Man Utd proved what they're capable of in Coventry win",
+      "published": "2026-12-05T19:07:28Z",
+      "url": "https://www.espn.com/video/clip/_/id/50693947/man-utd-proved-capable-coventry-win",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_Nicol_Man_Utd_proved_what_theyre_capable_of_in_Coventry_win/dm_261205_Nicol_Man_Utd_proved_what_theyre_capable_of_in_Coventry_win.jpg",
+      "titleZh": "尼科尔：曼联在战胜考文垂的比赛中证明了自己的实力"
     },
     {
       "title": "How Man United fans delayed game vs. Coventry and why they are protesting",
-      "published": "2026-12-05T17:12:54Z",
+      "published": "2026-12-05T18:57:28Z",
       "url": "https://www.espn.com/soccer/story/_/id/50692410/man-united-fan-protests-glazers-coventry-premier-league",
       "image": "https://a.espncdn.com/photo/2026/1205/r1755891_1296x729_16-9.jpg",
-      "titleZh": "How Man United fans delayed game vs. Coventry and why they are protesting"
+      "titleZh": "曼联球迷如何延误与考文垂的比赛，以及他们为何抗议"
     },
     {
-      "title": "Nicol: Fan protests will only hurt Manchester United",
-      "published": "2026-12-05T14:55:23Z",
-      "url": "https://www.espn.com/video/clip/_/id/50692095/fan-protests-only-hurt-manchester-united",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_Nicol_Fan_protests_will_only_hurt_Manchester_United/dm_261205_Nicol_Fan_protests_will_only_hurt_Manchester_United.jpg",
-      "titleZh": "Nicol: Fan protests will only hurt Manchester United"
+      "title": "Man United record much-needed win over Coventry after day of fan protests",
+      "published": "2026-12-05T20:45:42Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879210",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755969_1296x729_16-9.jpg",
+      "titleZh": "在球迷抗议日后，曼联在与考文垂的比赛中取得了急需的胜利。"
     },
     {
-      "title": "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
-      "published": "2026-12-04T21:50:33Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755657_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：曼联、曼城、阿森纳争相追逐科莫明星球员尼科·帕斯"
-    },
-    {
-      "title": "Mauricio Pochettino warns Bruno Fernandes to watch his 'manners' with referees",
-      "published": "2026-12-04T15:46:05Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50684750/bruno-fernandes-man-united-mauricio-pochettino",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755504_1296x729_16-9.jpg",
-      "titleZh": "毛里西奥·波切蒂诺警告布鲁诺·费尔南德斯要注意与裁判的“礼仪”"
-    },
-    {
-      "title": "Pochettino says he doesn't have 'magic touch' to turn Man United around",
-      "published": "2026-12-04T14:51:32Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50684410/pochettino-no-magic-touch-turn-manchester-united-around",
-      "image": "https://a.espncdn.com/photo/2026/1202/r1754731_1296x729_16-9.jpg",
-      "titleZh": "波切蒂诺表示，他没有“点石成金”的魔力来扭转曼联的颓势"
-    },
-    {
-      "title": "Man United transfer targets assessed: Who could help avoid Premier League relegation?",
-      "published": "2026-12-04T12:10:57Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50673819/manchester-united-premier-league-relegation-transfers-january",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1754975_1296x729_16-9.jpg",
-      "titleZh": "曼联引援目标评估：谁能帮助球队避免英超降级？"
-    },
-    {
-      "title": "Meet Wimborne Town: The seventh-tier club dreaming of Man United in the FA Cup",
-      "published": "2026-12-04T08:57:52Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50675444/wimborne-town-fa-cup-bradford-man-united",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1755076_2_1296x729_16-9.jpg",
-      "titleZh": "认识温伯恩镇：一支梦想在足总杯中与曼联交锋的第七级别俱乐部"
-    },
-    {
-      "title": "Premier League distance data: Does running equal winning?",
-      "published": "2026-12-04T08:34:38Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50669348/premier-league-distance-data-sprinting-running-teams-ranked",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755361_1296x729_16-9.jpg",
-      "titleZh": "英超联赛跑动距离数据：跑动距离长就等于胜利吗？"
-    },
-    {
-      "title": "Mauricio Pochettino: Man United players getting 'microdoses' of preseason training",
-      "published": "2026-12-03T13:44:00Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50674792/mauricio-pochettino-man-united-premier-league-relegation",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1755023_1296x729_16-9.jpg",
-      "titleZh": "毛里西奥·波切蒂诺：曼联球员正在接受“微剂量”的季前训练"
+      "title": "Premier League recap: Man United earn crucial win after fan protests",
+      "published": "2026-12-05T18:38:45Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50677506/premier-league-live-updates-chelsea-liverpool-manchester-united",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755948_1296x729_16-9.jpg",
+      "titleZh": "英超联赛回顾：曼联在球迷抗议后取得关键胜利"
     }
   ],
-  "transfers": [
-    {
-      "title": "Man United transfer targets assessed: Who could help avoid Premier League relegation?",
-      "published": "2026-12-04T12:10:57Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50673819/manchester-united-premier-league-relegation-transfers-january",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1754975_1296x729_16-9.jpg",
-      "titleZh": "曼联引援目标评估：谁能帮助球队避免英超降级？",
-      "player": "",
-      "status": "推进中",
-      "statusType": "progress"
-    }
-  ],
+  "transfers": [],
   "roster": [
     {
       "id": "301425",

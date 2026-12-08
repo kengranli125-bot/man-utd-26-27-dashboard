@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:04:41.081Z",
+  "updatedAt": "2026-12-08T01:57:53.774Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -48746,7 +48746,7 @@
             ]
           }
         ],
-        "generatedAt": "2026-12-07T08:04:41.075Z"
+        "generatedAt": "2026-12-08T01:57:52.250Z"
       }
     },
     {
@@ -50234,6 +50234,76 @@
   ],
   "news": [
     {
+      "title": "How must Pochettino manage Man United's fans and players during this difficult period?",
+      "published": "2026-12-07T23:22:19Z",
+      "url": "https://www.espn.com/video/clip/_/id/50717363/how-pochettino-manage-man-united-fans-players-difficult-period",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_ANALYSIS_How_must_Pochettino_manage_Man_Uniteds_fans_and_players_during_this_difficult_per/dm_261207_COM_SOC_ANALYSIS_How_must_Pochettino_manage_Man_Uniteds_fans_and_players_during_this_difficult_per.jpg",
+      "titleZh": "在这段艰难时期，波切蒂诺该如何管理曼联的球迷和球员？"
+    },
+    {
+      "title": "FA Cup third round: Pochettino back at Chelsea, the Wear-Tees derby returns, more",
+      "published": "2026-12-07T22:59:58Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50716030/fa-cup-draw-biggest-ties-man-united-chelsea-sunderland",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756974_1296x729_16-9.jpg",
+      "titleZh": "足总杯第三轮：波切蒂诺重返切尔西，泰恩-威尔德比重燃战火，更多精彩赛事"
+    },
+    {
+      "title": "FA Cup draw: Man United to face Chelsea, Liverpool travel to Nottingham Forest",
+      "published": "2026-12-07T22:02:52Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50715521/fa-cup-draw-liverpool-man-united-chelsea",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756955_1296x729_16-9.jpg",
+      "titleZh": "足总杯抽签：曼联将对阵切尔西，利物浦将客场挑战诺丁汉森林"
+    },
+    {
+      "title": "Tottenham rising, Arsenal waning? PLUS: Man United win wasn't due to fan protest",
+      "published": "2026-12-07T15:47:47Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50710426/arsenal-tottenham-man-united-protest-man-city-charges",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756814_1296x729_16-9.jpg",
+      "titleZh": "热刺崛起，阿森纳衰落？此外：曼联的胜利并非拜球迷抗议所赐"
+    },
+    {
+      "title": "Mauricio Pochettino: Man United pre-match plans unchanged after fan protest",
+      "published": "2026-12-07T15:36:58Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50714433/mauricio-pochettino-man-united-match-plans-fan-protest",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756864_1296x729_16-9.jpg",
+      "titleZh": "毛里西奥·波切蒂诺：球迷抗议后，曼联的赛前计划未变"
+    },
+    {
+      "title": "Man United blame Leny Yoro injury on Premier League decision for short warm-up",
+      "published": "2026-12-07T15:03:48Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50713322/leny-yoro-man-united-injury",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756802_1296x729_16-9.jpg",
+      "titleZh": "曼联将莱尼·约罗受伤归咎于英超联赛决定缩短热身时间"
+    },
+    {
+      "title": "Gary Neville: Man United fan protest 'will be remembered for 50 or 100 years'",
+      "published": "2026-12-07T11:34:18Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50712806/gary-neville-man-united-fan-protest-coventry-bus-training",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756781_1296x729_16-9.jpg",
+      "titleZh": "加里·内维尔：曼联球迷的抗议“将被铭记50年或100年”"
+    },
+    {
+      "title": "Man United still have 'quality' - Leipzig's Arsenal-linked Antonio Nusa",
+      "published": "2026-12-07T11:31:29Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50713178/man-united-leipzig-antonio-nusa",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756796_1296x729_16-9.jpg",
+      "titleZh": "曼联仍具备“实力”——莱比锡与阿森纳有关联的安东尼奥·努萨"
+    },
+    {
+      "title": "Welcome to Manchester: The Premier League's capital of chaos",
+      "published": "2026-12-07T13:22:18Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50712567/manchester-united-city-protest-glazer-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756774_1296x729_16-9.jpg",
+      "titleZh": "欢迎来到曼彻斯特：英超联赛的混乱之都"
+    },
+    {
+      "title": "Ogden: Premier League should contact the Glazers after Man United fan protest",
+      "published": "2026-12-07T09:18:19Z",
+      "url": "https://www.espn.com/video/clip/_/id/50712405/premier-league-contact-glazers-man-united-fan-protest",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_Analysis_Ogden3A_Premier_League_should_contact_the_GlazerE28099s_after_Man_United_fan_protest_GL/dm_261207_COM_SOC_Analysis_Ogden3A_Premier_League_should_contact_the_GlazerE28099s_after_Man_United_fan_protest_GL.jpg",
+      "titleZh": "奥格登：曼联球迷抗议后，英超联赛应与格雷泽家族联系"
+    },
+    {
       "title": "Pochettino blames rushed warm-up after protests for Yoro injury, calls for PL review",
       "published": "2026-12-06T15:49:49Z",
       "url": "https://www.espn.com/soccer/story/_/id/50702448/man-united-leny-yoro-injury-pochettino-protests",
@@ -50246,76 +50316,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50701641/man-united-glazers-avram-glazer-protests-ratcliffe",
       "image": "https://a.espncdn.com/photo/2024/0125/r1282179_1296x729_16-9.jpg",
       "titleZh": "曼联联席主席阿夫拉姆·格雷泽“不怪”球迷感到沮丧"
-    },
-    {
-      "title": "Wayne Rooney finds out about Manchester United on I'm A Celebrity",
-      "published": "2026-12-06T01:20:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50697413/wayne-rooney-manchester-united-im-celebrity",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756114_1295x729_16-9.png",
-      "titleZh": "韦恩·鲁尼在《我是名人》节目中了解曼联"
-    },
-    {
-      "title": "Man United claim much-needed win after fan protests",
-      "published": "2026-12-06T00:43:27Z",
-      "url": "https://www.espn.com/video/clip/_/id/50697379/man-united-claim-much-needed-win-fan-protests",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_EPL_Highlight_Man_United_claim_muchneeded_win_after_fan_protests___20261226_AUS_ONLY/dm_261205_EPL_Highlight_Man_United_claim_muchneeded_win_after_fan_protests___20261226_AUS_ONLY.jpg",
-      "titleZh": "曼联在球迷抗议后取得急需的胜利"
-    },
-    {
-      "title": "Will Man United face punishment from the Premier League after fan protest?",
-      "published": "2026-12-05T23:11:59Z",
-      "url": "https://www.espn.com/video/clip/_/id/50696623/will-man-united-face-punishment-premier-league-fan-protest",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_COM_SOC_Analysis_Will_Man_United_face_punishment_from_the_Premier_League_after_fan_protest3F_GLOBAL/dm_261205_COM_SOC_Analysis_Will_Man_United_face_punishment_from_the_Premier_League_after_fan_protest3F_GLOBAL.jpg",
-      "titleZh": "在球迷抗议后，曼联是否会受到英超联赛的处罚？"
-    },
-    {
-      "title": "Pochettino: I want to be the bridge between Man United and the fans",
-      "published": "2026-12-05T22:23:05Z",
-      "url": "https://www.espn.com/video/clip/_/id/50696088/want-bridge-man-united-fans",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_COM_SOC_Press_Conference_Pochettino3A_I_want_to_be_the_bridge_between_Man_United_and_the_fans_GLOBA/dm_261205_COM_SOC_Press_Conference_Pochettino3A_I_want_to_be_the_bridge_between_Man_United_and_the_fans_GLOBA.jpg",
-      "titleZh": "波切蒂诺：我想成为曼联与球迷之间的桥梁"
-    },
-    {
-      "title": "Pochettino seeks 'bridge' with Man United fans after day of protests, 1st win",
-      "published": "2026-12-05T22:15:19Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50694959/man-united-fan-protests-mauricio-pochettino-coventry",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1756040_1296x729_16-9.jpg",
-      "titleZh": "在经历抗议日和首场胜利后，波切蒂诺寻求与曼联球迷建立“桥梁”"
-    },
-    {
-      "title": "Man United stormed past Coventry, but one win won't stop fan protests",
-      "published": "2026-12-05T20:22:57Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50693899/man-united-coventry-premier-league-fan-protests-carrington",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755972_1296x729_16-9.jpg",
-      "titleZh": "曼联大胜考文垂，但一场胜利无法平息球迷的抗议"
-    },
-    {
-      "title": "1 arrest, 2 police officers injured after Man United fans block team bus",
-      "published": "2026-12-05T20:17:08Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50691496/man-united-carrington-protest-coventry-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755891_1296x729_16-9.jpg",
-      "titleZh": "曼联球迷阻挡球队大巴，导致1人被捕，2名警员受伤"
-    },
-    {
-      "title": "Burley has sympathy for protesting Manchester United fans",
-      "published": "2026-12-05T20:01:52Z",
-      "url": "https://www.espn.com/video/clip/_/id/50694331/burley-sympathy-protesting-manchester-united-fans",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_Burnley_has_sympathy_for_protesting_Manchester_United_fans/dm_261205_Burnley_has_sympathy_for_protesting_Manchester_United_fans.jpg",
-      "titleZh": "伯利对曼联球迷的抗议表示同情"
-    },
-    {
-      "title": "Nicol: Man Utd proved what they're capable of in Coventry win",
-      "published": "2026-12-05T19:07:28Z",
-      "url": "https://www.espn.com/video/clip/_/id/50693947/man-utd-proved-capable-coventry-win",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_Nicol_Man_Utd_proved_what_theyre_capable_of_in_Coventry_win/dm_261205_Nicol_Man_Utd_proved_what_theyre_capable_of_in_Coventry_win.jpg",
-      "titleZh": "尼科尔：曼联在战胜考文垂的比赛中证明了自己的实力"
-    },
-    {
-      "title": "How Man United fans delayed game vs. Coventry and why they are protesting",
-      "published": "2026-12-05T18:57:28Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50692410/man-united-fan-protests-glazers-coventry-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755891_1296x729_16-9.jpg",
-      "titleZh": "曼联球迷如何延误与考文垂的比赛，以及他们为何抗议"
     }
   ],
   "transfers": [],

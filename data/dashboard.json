@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:57:53.774Z",
+  "updatedAt": "2026-12-08T18:20:34.489Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -50234,6 +50234,27 @@
   ],
   "news": [
     {
+      "title": "Man United fan group: No protest before Leipzig game",
+      "published": "2026-12-08T12:43:15Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50721399/man-united-fan-group-protest-leipzig",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756781_1296x729_16-9.jpg",
+      "titleZh": "曼联球迷团体：莱比锡比赛前不会抗议"
+    },
+    {
+      "title": "Man United's attack is better than Arsenal's - Paul Merson",
+      "published": "2026-12-08T12:32:06Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50721205/man-united-arsenal-paul-merson",
+      "image": "https://a.espncdn.com/photo/2026/1126/r1751637_1296x729_16-9.jpg",
+      "titleZh": "保罗·默森：曼联的进攻比阿森纳更好"
+    },
+    {
+      "title": "'Bad, is it?' Everything Wayne Rooney missed at Man United while on 'I'm A Celeb'",
+      "published": "2026-12-08T08:37:00Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50720490/wayne-rooney-celebrity-premier-league",
+      "image": "https://a.espncdn.com/photo/2025/1107/r1572120_1296x729_16-9.jpg",
+      "titleZh": "“很糟糕，是吗？”韦恩·鲁尼参加《我是名人》期间错过了曼联的所有比赛"
+    },
+    {
       "title": "How must Pochettino manage Man United's fans and players during this difficult period?",
       "published": "2026-12-07T23:22:19Z",
       "url": "https://www.espn.com/video/clip/_/id/50717363/how-pochettino-manage-man-united-fans-players-difficult-period",
@@ -50242,7 +50263,7 @@
     },
     {
       "title": "FA Cup third round: Pochettino back at Chelsea, the Wear-Tees derby returns, more",
-      "published": "2026-12-07T22:59:58Z",
+      "published": "2026-12-08T08:20:00Z",
       "url": "https://www.espn.com/soccer/story/_/id/50716030/fa-cup-draw-biggest-ties-man-united-chelsea-sunderland",
       "image": "https://a.espncdn.com/photo/2026/1207/r1756974_1296x729_16-9.jpg",
       "titleZh": "足总杯第三轮：波切蒂诺重返切尔西，泰恩-威尔德比重燃战火，更多精彩赛事"
@@ -50295,27 +50316,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50712567/manchester-united-city-protest-glazer-premier-league",
       "image": "https://a.espncdn.com/photo/2026/1207/r1756774_1296x729_16-9.jpg",
       "titleZh": "欢迎来到曼彻斯特：英超联赛的混乱之都"
-    },
-    {
-      "title": "Ogden: Premier League should contact the Glazers after Man United fan protest",
-      "published": "2026-12-07T09:18:19Z",
-      "url": "https://www.espn.com/video/clip/_/id/50712405/premier-league-contact-glazers-man-united-fan-protest",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_COM_SOC_Analysis_Ogden3A_Premier_League_should_contact_the_GlazerE28099s_after_Man_United_fan_protest_GL/dm_261207_COM_SOC_Analysis_Ogden3A_Premier_League_should_contact_the_GlazerE28099s_after_Man_United_fan_protest_GL.jpg",
-      "titleZh": "奥格登：曼联球迷抗议后，英超联赛应与格雷泽家族联系"
-    },
-    {
-      "title": "Pochettino blames rushed warm-up after protests for Yoro injury, calls for PL review",
-      "published": "2026-12-06T15:49:49Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50702448/man-united-leny-yoro-injury-pochettino-protests",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756318_1296x729_16-9.jpg",
-      "titleZh": "波切蒂诺将约罗的受伤归咎于抗议活动后仓促的热身，并呼吁英超联赛进行审查"
-    },
-    {
-      "title": "Man United co-chair Avram Glazer 'doesn't blame' fans for frustration",
-      "published": "2026-12-06T15:43:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50701641/man-united-glazers-avram-glazer-protests-ratcliffe",
-      "image": "https://a.espncdn.com/photo/2024/0125/r1282179_1296x729_16-9.jpg",
-      "titleZh": "曼联联席主席阿夫拉姆·格雷泽“不怪”球迷感到沮丧"
     }
   ],
   "transfers": [],
@@ -50566,7 +50566,7 @@
       "shortNameZh": "Kamason",
       "jersey": "56",
       "position": "Defender",
-      "age": 19,
+      "age": 20,
       "nationality": "England",
       "nationalityZh": "英格兰",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",

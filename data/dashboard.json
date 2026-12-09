@@ -51450,6 +51450,18 @@
   ],
   "journalists": [
     {
+      "id": "David Ornstein:CBMinAFBVV95cUxOb0hDc3NlekNoYmNkaDZqNnpxX3FWM200bWI3MXI5aXdiWVFtdFlvaEFsRjljbHVGcmFxTmoyQ2JKenprTEpEMldnNnFVa1g1ajdEYUdGQ0xDSXg1SUpyTG5QTDF0SzJsY1RSY2xZN1ZzTFNXMXdybVRaZXdNQ0sySGpWRFM5ckxJcHdhb3llaE9QS0x3YUFnUFJmSW8",
+      "reporter": "David Ornstein",
+      "reporterZh": "大卫·奥恩斯坦",
+      "reporterOutlet": "The Athletic",
+      "source": "The New York Times",
+      "tier": 1,
+      "title": "David Ornstein’s The Athletic FC Q&A: Will Man Utd protests affect Glazers? Are clubs circling City players?",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0hDc3NlekNoYmNkaDZqNnpxX3FWM200bWI3MXI5aXdiWVFtdFlvaEFsRjljbHVGcmFxTmoyQ2JKenprTEpEMldnNnFVa1g1ajdEYUdGQ0xDSXg1SUpyTG5QTDF0SzJsY1RSY2xZN1ZzTFNXMXdybVRaZXdNQ0sySGpWRFM5ckxJcHdhb3llaE9QS0x3YUFnUFJmSW8?oc=5",
+      "published": "2026-12-08T21:03:29.000Z",
+      "titleZh": "David Ornstein’s The Athletic FC Q&A: Will Man Utd protests affect Glazers? Are clubs circling City players?"
+    },
+    {
       "id": "Carl Anka:CBMimwFBVV95cUxPSlUxMk5MdkQzeEw5NWhJRjFLNzgwVjJjU3lVRHpra0JPWTRoMTl0dHpBNTRIcThSSFhzVzAwUkgzR0NJOFB1UXRFR0R3Z2tEVS1xNjdJU1c1OEZlYUUzdkZuSXpnYjhEd0NwM0ZVR05WdHF5QUd2RThaWGo5NEthenhZOEc1UENOSGxVM3ZzOFE2WHZiMHdBMDhMMA",
       "reporter": "Carl Anka",
       "reporterZh": "卡尔·安卡",
@@ -51458,8 +51470,20 @@
       "tier": 2,
       "title": "Wood, Rudiger, Toney? Players Man Utd could realistically sign in January to change their season - The Athletic",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSlUxMk5MdkQzeEw5NWhJRjFLNzgwVjJjU3lVRHpra0JPWTRoMTl0dHpBNTRIcThSSFhzVzAwUkgzR0NJOFB1UXRFR0R3Z2tEVS1xNjdJU1c1OEZlYUUzdkZuSXpnYjhEd0NwM0ZVR05WdHF5QUd2RThaWGo5NEthenhZOEc1UENOSGxVM3ZzOFE2WHZiMHdBMDhMMA?oc=5",
-      "published": "2026-12-08T05:12:23.000Z",
+      "published": "2026-12-08T17:14:10.000Z",
       "titleZh": "伍德、吕迪格、托尼？曼联1月份可能真正签下的球员，以改变本赛季的命运——《The Athletic》"
+    },
+    {
+      "id": "Rob Dawson:CBMirAFBVV95cUxOdkJBdUtuR29nZTdoQTM1b3hrQ3JOeWx1UE42NnYwam16QlNqMkNuRF94LVhrUXdhQndZY1c5aWsxZWZUdTJHWDBRRDJWLUJKQXBYSi1icFlmM0g3MmNMb0ZCRlZiNk05NERJaVhLdENEbW5TZ2Vzb2RmX0lQaUxFQnVDODFsRjRfejZHRU94cFpkQ0pZLUtFbVR3c2pkaEotdzdQT0JwcGZaYWVF",
+      "reporter": "Rob Dawson",
+      "reporterZh": "罗布·道森",
+      "reporterOutlet": "ESPN 曼联跟队",
+      "source": "ESPN",
+      "tier": 1,
+      "title": "How must Pochettino manage Man United's fans and players during this difficult period?",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdkJBdUtuR29nZTdoQTM1b3hrQ3JOeWx1UE42NnYwam16QlNqMkNuRF94LVhrUXdhQndZY1c5aWsxZWZUdTJHWDBRRDJWLUJKQXBYSi1icFlmM0g3MmNMb0ZCRlZiNk05NERJaVhLdENEbW5TZ2Vzb2RmX0lQaUxFQnVDODFsRjRfejZHRU94cFpkQ0pZLUtFbVR3c2pkaEotdzdQT0JwcGZaYWVF?oc=5",
+      "published": "2026-12-07T23:22:02.000Z",
+      "titleZh": "How must Pochettino manage Man United's fans and players during this difficult period?"
     },
     {
       "id": "Laurie Whitwell:CBMiswFBVV95cUxOaUZfMDZJbFBhSFRadllzcmtIVllsQXp1SWxqVFgwV2t5TGttMXRwVm1ickJXa2hhMFpTMnpGQ1c4QkpsYjdZMDRhOTA5SVJOUnozQWF1OVV5RzVwUEMxYzRTcGhDZExaZ3VLUF9iQ1RwcGs2OUU4NlkyY1hzSWNIMVNnbng0OHk0eVhEdTZ0dTctd1MtVnhZb1JuRUo2dEpDT05EVU81eDF3cENfLU1iTFh1VQ",
@@ -51472,6 +51496,18 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaUZfMDZJbFBhSFRadllzcmtIVllsQXp1SWxqVFgwV2t5TGttMXRwVm1ickJXa2hhMFpTMnpGQ1c4QkpsYjdZMDRhOTA5SVJOUnozQWF1OVV5RzVwUEMxYzRTcGhDZExaZ3VLUF9iQ1RwcGs2OUU4NlkyY1hzSWNIMVNnbng0OHk0eVhEdTZ0dTctd1MtVnhZb1JuRUo2dEpDT05EVU81eDF3cENfLU1iTFh1VQ?oc=5",
       "published": "2026-12-07T16:36:07.000Z",
       "titleZh": "尽管卡灵顿训练基地发生抗议事件，曼联仍将保持对阵莱比锡的赛前计划不变——The Athletic"
+    },
+    {
+      "id": "Simon Stone:CBMia0FVX3lxTE5XNUhCbUdaVXJPaHdHOTQ5ZDh2R294eDNKdU5PR1J0ejZoRmQ3ckg5Tjltck5nWktHRlI0YjhzVV83YkNaZzFZUEdWOU5UeF9NeW94d052M1ZCVW9RVHQ3SXlrVTdTTGFQWVJF",
+      "reporter": "Simon Stone",
+      "reporterZh": "西蒙·斯通",
+      "reporterOutlet": "BBC 体育",
+      "source": "BBC",
+      "tier": 1,
+      "title": "Manchester Utd blame Premier League for Leny Yoro injury",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XNUhCbUdaVXJPaHdHOTQ5ZDh2R294eDNKdU5PR1J0ejZoRmQ3ckg5Tjltck5nWktHRlI0YjhzVV83YkNaZzFZUEdWOU5UeF9NeW94d052M1ZCVW9RVHQ3SXlrVTdTTGFQWVJF?oc=5",
+      "published": "2026-12-07T12:55:40.000Z",
+      "titleZh": "Manchester Utd blame Premier League for Leny Yoro injury"
     },
     {
       "id": "Rob Dawson:CBMihgFBVV95cUxNX01fVEk5T3hpdlVjR0g3ZFR3bDR4QnVtUFZ5UjkxeDFjVGZDRlFlWmdvMF9lR0JfNjBYNExOVlBUTWRDeVZIdkhqTVM1NHg4aGZtTVJjempJTExXc1BzRnRsYWhyT0YyS2J2NnM1Y3VHR1pYOXRIU1p5YWdFRktPZURncWRodw",
@@ -51510,6 +51546,18 @@
       "titleZh": "Protestors will continue to wage war on Man Utd after Carrington siege"
     },
     {
+      "id": "Simon Stone:CBMiaEFVX3lxTE9Ra2xuZ3RYOGVGTnE0bTkyUDl4ZmM1Q0xoVFZ6Y2M0SzAtM0FRdk1yMmhQOEptck9zU0JBVHRQSlFuSWg5c0lfVzBOME1JcnhHb1V5ckNrMTM2TDZrMWR3UkJWMDRta3p5",
+      "reporter": "Simon Stone",
+      "reporterZh": "西蒙·斯通",
+      "reporterOutlet": "BBC 体育",
+      "source": "BBC",
+      "tier": 1,
+      "title": "Manchester United protests: Co-chair Avi Glazer says he 'doesn't blame' fans for frustration",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ra2xuZ3RYOGVGTnE0bTkyUDl4ZmM1Q0xoVFZ6Y2M0SzAtM0FRdk1yMmhQOEptck9zU0JBVHRQSlFuSWg5c0lfVzBOME1JcnhHb1V5ckNrMTM2TDZrMWR3UkJWMDRta3p5?oc=5",
+      "published": "2026-12-06T11:59:19.000Z",
+      "titleZh": "Manchester United protests: Co-chair Avi Glazer says he 'doesn't blame' fans for frustration"
+    },
+    {
       "id": "Laurie Whitwell:CBMioAFBVV95cUxPOE53ODVtY1RqMndpZkJFOHBVMnE5dFJWdEFJSGhJQkpra1B4SDlMN1ZFU0gxcGVpaUJodDMzMklTbkdOVC16V3pBOW1sLUFiVkZMSElPbFhtbDl5eE42UTlKT1NfcUYwSFlaTHBZb1g0cmhkaXJBUEtvOUJUUXNzeWlrbUs1Xzk0RnFERDhId0dkbUNPc3l1N0F5ZW1vV2p6",
       "reporter": "Laurie Whitwell",
       "reporterZh": "劳里·惠特韦尔",
@@ -51522,18 +51570,6 @@
       "titleZh": "曼联考虑因出场时间不足而召回租借至威廉二世的奇多·奥比 - The Athletic"
     },
     {
-      "id": "Rob Dawson:CBMiogFBVV95cUxQeVVYRkJTcGgzOEUzV2ttVGNHUFJiNnlHVndzZUJvallNM21vTnY4Y2Q2elJ6aGFnMmVMbXZOS1ZxUlp5dVkyVnhZdTlKN0lYeThPbWNQSEhwczc1OXNwc09Wamt2cGtyQ2ZjYXplSDN3aTJhcF9USGhxUW5OUUUyd0VRRnpORU1NUXE2bGpjdThhM05EZHlVdHhUOHprdzBub0E",
-      "reporter": "Rob Dawson",
-      "reporterZh": "罗布·道森",
-      "reporterOutlet": "ESPN 曼联跟队",
-      "source": "ESPN",
-      "tier": 1,
-      "title": "Pochettino seeks 'bridge' with Man United fans after day of protests, 1st win",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeVVYRkJTcGgzOEUzV2ttVGNHUFJiNnlHVndzZUJvallNM21vTnY4Y2Q2elJ6aGFnMmVMbXZOS1ZxUlp5dVkyVnhZdTlKN0lYeThPbWNQSEhwczc1OXNwc09Wamt2cGtyQ2ZjYXplSDN3aTJhcF9USGhxUW5OUUUyd0VRRnpORU1NUXE2bGpjdThhM05EZHlVdHhUOHprdzBub0E?oc=5",
-      "published": "2026-12-05T20:46:00.000Z",
-      "titleZh": "在经历抗议日和取得首场胜利后，波切蒂诺寻求与曼联球迷建立“桥梁”"
-    },
-    {
       "id": "Rob Dawson:CBMisAFBVV95cUxNUnNOOE9VMjV2VzZoS0Q2OWoxTDYxNjhHYmlfaWl5S1gyU0VKSGh1V0VmRW5faHlrLV9fNTd5ck0xV0hfcklIR2Q0YjFTYXFJVmhnM2xTSThndzVQMU81OWhEdVUtN0NrSklabkxwTG9lSzVJbDNDY0V0QjI1MnBnM0hTSERtOE9fV3d1LVk0TUIyTkFuQUtfRGxKOXEwZnNtZEtwN1pDNC1XdzNiU0pVVA",
       "reporter": "Rob Dawson",
       "reporterZh": "罗布·道森",
@@ -51544,6 +51580,18 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUnNOOE9VMjV2VzZoS0Q2OWoxTDYxNjhHYmlfaWl5S1gyU0VKSGh1V0VmRW5faHlrLV9fNTd5ck0xV0hfcklIR2Q0YjFTYXFJVmhnM2xTSThndzVQMU81OWhEdVUtN0NrSklabkxwTG9lSzVJbDNDY0V0QjI1MnBnM0hTSERtOE9fV3d1LVk0TUIyTkFuQUtfRGxKOXEwZnNtZEtwN1pDNC1XdzNiU0pVVA?oc=5",
       "published": "2026-12-05T20:37:51.000Z",
       "titleZh": "曼联大胜考文垂，但一场胜利无法平息球迷的抗议"
+    },
+    {
+      "id": "James Ducker:CBMirAFBVV95cUxOS3YzNEg0Y1J4SU9kMVZLTUlTdGU4ZzdKcXdmcUdxQ1NYcC13TnR5NzRqVEVFUUMyVk5NejdyUFFBeV9wRC00eGVjTDdRaFZoZEJxQW5oOEpZSkVfcDE3Ykk2OFRnaUdDOS1TempVSFpleG5CaHBrNVgxbHdxQ3NzWVBWTmlHRkZrbjh1VFcwbVRBNTk5eEpXYUlwbmJ5WUVGRkRlWFU0VFFGelRB",
+      "reporter": "James Ducker",
+      "reporterZh": "詹姆斯·达克",
+      "reporterOutlet": "每日电讯报",
+      "source": "The Telegraph",
+      "tier": 1,
+      "title": "Pochettino pleads with fans as protests delay Man Utd match by 95 minutes",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS3YzNEg0Y1J4SU9kMVZLTUlTdGU4ZzdKcXdmcUdxQ1NYcC13TnR5NzRqVEVFUUMyVk5NejdyUFFBeV9wRC00eGVjTDdRaFZoZEJxQW5oOEpZSkVfcDE3Ykk2OFRnaUdDOS1TempVSFpleG5CaHBrNVgxbHdxQ3NzWVBWTmlHRkZrbjh1VFcwbVRBNTk5eEpXYUlwbmJ5WUVGRkRlWFU0VFFGelRB?oc=5",
+      "published": "2026-12-05T18:14:00.000Z",
+      "titleZh": "Pochettino pleads with fans as protests delay Man Utd match by 95 minutes"
     },
     {
       "id": "Rob Dawson:CBMijwFBVV95cUxQdlFQSnBoNmRxRExpZ0ctNl9RREdXRjktaDVJbVFXWFRvMzhZbUg4V1RySm1uRHFDOFlzZzFzQUkzYVJ1cW5tLWx2N3MyeDdHem1IQy05Qmp2czZhY0g3REdrTTE5d2dZdldIWTVHYW5YLTJCNWRiYmpxUzFkLWJwQ0NNOTl3TnVOeWtkLUFJZw",
@@ -51594,6 +51642,18 @@
       "titleZh": "曼联招募总监克里斯托弗·维维尔续约 - The Athletic"
     },
     {
+      "id": "David Ornstein:CBMirgFBVV95cUxPTEQtNmxWYy1XVWhVQUhBakw4NW9OZnRxT3JCMUROM0lSM2xqRE85Z1pzMzZnTXNIUG9DcWdGSldRMmx5RkdmQzlnUGdTbG53QVFPZFA5OWFmcmdFczJldDl2UzFsUS0xeGZ0R2RqTGZPMVljdUpYbXA2MkxmWWVqdVR5cnp6SFFXVkZwZHFSN0tvX181SERvSXhlUGlXaTR6S18xbmVLTXBSY1lINGc",
+      "reporter": "David Ornstein",
+      "reporterZh": "大卫·奥恩斯坦",
+      "reporterOutlet": "The Athletic",
+      "source": "The New York Times",
+      "tier": 1,
+      "title": "Manchester United fan says he was ejected from Old Trafford for ‘Chuckle Brothers’ banner - The Athletic",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTEQtNmxWYy1XVWhVQUhBakw4NW9OZnRxT3JCMUROM0lSM2xqRE85Z1pzMzZnTXNIUG9DcWdGSldRMmx5RkdmQzlnUGdTbG53QVFPZFA5OWFmcmdFczJldDl2UzFsUS0xeGZ0R2RqTGZPMVljdUpYbXA2MkxmWWVqdVR5cnp6SFFXVkZwZHFSN0tvX181SERvSXhlUGlXaTR6S18xbmVLTXBSY1lINGc?oc=5",
+      "published": "2026-12-05T08:00:00.000Z",
+      "titleZh": "Manchester United fan says he was ejected from Old Trafford for ‘Chuckle Brothers’ banner - The Athletic"
+    },
+    {
       "id": "Laurie Whitwell:CBMisgFBVV95cUxNWmRYYndOS2tNTWJ0OGdCUG1zTGlCYnFDTXVKMGtfRTgxSFhtN3ZFVXNOMm9uN1JidkJfZ25hX3FuUy1SRzdpY2dhMHVPSmdyT1cxS0FvUFNKcXYyYkFYRk1FcXI1RnM1bkdiMnRCb0UtZWFpTUppVU9UeFpDRjU0dTM2a1BCeG1UM2xaSEtMZGJpSVQ1OGJ1TWVBSlFRNGRST1BRYjc2RjJtRHhaSjZEZkx3",
       "reporter": "Laurie Whitwell",
       "reporterZh": "劳里·惠特韦尔",
@@ -51618,18 +51678,6 @@
       "titleZh": "罗马诺确认巴洛贡报价，曼联签约获批"
     },
     {
-      "id": "David Ornstein:CBMitgFBVV95cUxOZGRqZC1EQXFhRzJDbnlSbElEMmtZS1cwcFdlZmEzN3NnYVJFRkJ1a2otUEIzTU1PM3J4c0FPRk15aENaak1DRkgxMjBaSkE3ZzU4ZTRtV19nYkxWWnBMSGNmTV9PdU5LUnBhR1hYaVdGekIxcTBSSUdoQmtHWUlYaFk5YWc1ZVIydkNZdXBQX3AwTlRoajZmUkNJMVF4RnVBQ3ZWVDFWYUZTdEprNVEzRDVuSmRlZw",
-      "reporter": "David Ornstein",
-      "reporterZh": "大卫·奥恩斯坦",
-      "reporterOutlet": "The Athletic",
-      "source": "Football365",
-      "tier": 1,
-      "title": "Bruno Fernandes reaches verdict on 'quitting' Man Utd after David Ornstein reveals bombshell update",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZGRqZC1EQXFhRzJDbnlSbElEMmtZS1cwcFdlZmEzN3NnYVJFRkJ1a2otUEIzTU1PM3J4c0FPRk15aENaak1DRkgxMjBaSkE3ZzU4ZTRtV19nYkxWWnBMSGNmTV9PdU5LUnBhR1hYaVdGekIxcTBSSUdoQmtHWUlYaFk5YWc1ZVIydkNZdXBQX3AwTlRoajZmUkNJMVF4RnVBQ3ZWVDFWYUZTdEprNVEzRDVuSmRlZw?oc=5",
-      "published": "2026-12-04T16:26:11.000Z",
-      "titleZh": "在戴维·奥恩斯坦爆出重磅消息后，布鲁诺·费尔南德斯对“离开”曼联一事做出决定"
-    },
-    {
       "id": "Fabrizio Romano:CBMilwFBVV95cUxPclhTTjBfdTNzamJ3cFV0bUxORDRodTBRT1hRRmllZGZKeW1oaUNvV201dk03bmVsWW10WXpKbERsU0JRTUl0d2ZHa2RtMG13YjUycVRHdy1iWDR3cXZhb1NSdy1UX1dSZmRscFNQYVppM1A1V21xRzZWeE5UN2hKRlFmS2NCNTR0N003NHM4LUM5RklveERR",
       "reporter": "Fabrizio Romano",
       "reporterZh": "法布里齐奥·罗马诺",
@@ -51642,16 +51690,28 @@
       "titleZh": "法布里齐奥·罗马诺透露罗伯托·费尔南德斯对曼联转会的立场"
     },
     {
-      "id": "Fabrizio Romano:CBMirgFBVV95cUxPcGNQQ1c1Vk9jWTFGNEMxZjJQRWx6S2ZPRW50NWxUdDVLam1DdUJxVUZLbjc1TGJhdGNRMmVlQnBveHdfV1pnbDZTYlZOUG5LTlIxQVBUZE1kTUhZdnNBLURJR25NdG9Wc3hxSWhYWWVEQmVmNWxiclRCcG0wcVgwX3IyU1NMeGZWc3VFZ0FfbmJ1c3dkR2tqZ3BpR3htdV9LRUZuTEd6dnpxVDY0dlE",
+      "id": "Fabrizio Romano:CBMivwFBVV95cUxNd2VIV2NfWG1IRFNWeEVIb0U4VEdJMTdiQkg3WVUxUlRvTGZTdlBzeUZ1cjZaMTFIXzRfVkRUSHpvbGtDUG91Qnc0TjJrTDFZRjY4alNaWF9Ec002TjBLejJMaEp5bUJmMmlOV1JQUmkxVFFSSGtlZ2hPSG5QN3VwVk94Rm56dHk4b0pueEE2VDU2QjhkVFd2Y3VRTFhkS0E3ODVGckFMVWo3d0laYXhRNDFCcEttLV9EbVl0a2ZlRQ",
       "reporter": "Fabrizio Romano",
       "reporterZh": "法布里齐奥·罗马诺",
       "reporterOutlet": "国际转会记者",
-      "source": "Football365",
+      "source": "TEAMtalk",
       "tier": 1,
-      "title": "Romano reveals Man Utd have been 'offered' THREE strikers as Spain star says yes to joining",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGNQQ1c1Vk9jWTFGNEMxZjJQRWx6S2ZPRW50NWxUdDVLam1DdUJxVUZLbjc1TGJhdGNRMmVlQnBveHdfV1pnbDZTYlZOUG5LTlIxQVBUZE1kTUhZdnNBLURJR25NdG9Wc3hxSWhYWWVEQmVmNWxiclRCcG0wcVgwX3IyU1NMeGZWc3VFZ0FfbmJ1c3dkR2tqZ3BpR3htdV9LRUZuTEd6dnpxVDY0dlE?oc=5",
-      "published": "2026-12-04T13:50:41.000Z",
-      "titleZh": "罗马诺透露，曼联已收到三名前锋的“报价”，西班牙球星已同意加盟"
+      "title": "Man Utd: Spain star reaches decision on joining Red Devils as Romano reveals INEOS 'offered' three strikers",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2VIV2NfWG1IRFNWeEVIb0U4VEdJMTdiQkg3WVUxUlRvTGZTdlBzeUZ1cjZaMTFIXzRfVkRUSHpvbGtDUG91Qnc0TjJrTDFZRjY4alNaWF9Ec002TjBLejJMaEp5bUJmMmlOV1JQUmkxVFFSSGtlZ2hPSG5QN3VwVk94Rm56dHk4b0pueEE2VDU2QjhkVFd2Y3VRTFhkS0E3ODVGckFMVWo3d0laYXhRNDFCcEttLV9EbVl0a2ZlRQ?oc=5",
+      "published": "2026-12-04T14:24:39.000Z",
+      "titleZh": "Man Utd: Spain star reaches decision on joining Red Devils as Romano reveals INEOS 'offered' three strikers"
+    },
+    {
+      "id": "Simon Stone:CBMiaEFVX3lxTE01Y0NweDlmTkhHUEZjZGczdk9IZV9Xd3VTTjFEcDBkMmlCMjVaTmhXUDQzRjY4WDllQkZmQkpCaXpWbS1odEE1MnZROVU5ZUh5d0NaMVZwREJhcTcyeXktZ040VU9sanpf",
+      "reporter": "Simon Stone",
+      "reporterZh": "西蒙·斯通",
+      "reporterOutlet": "BBC 体育",
+      "source": "BBC",
+      "tier": 1,
+      "title": "Man Utd news: Fans plan new stadium protest before Coventry game",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01Y0NweDlmTkhHUEZjZGczdk9IZV9Xd3VTTjFEcDBkMmlCMjVaTmhXUDQzRjY4WDllQkZmQkpCaXpWbS1odEE1MnZROVU5ZUh5d0NaMVZwREJhcTcyeXktZ040VU9sanpf?oc=5",
+      "published": "2026-12-04T10:21:48.000Z",
+      "titleZh": "Man Utd news: Fans plan new stadium protest before Coventry game"
     },
     {
       "id": "James Ducker:CBMiqwFBVV95cUxPNmxWRmdOX1ppR1czdzNNdjIwWFhlUWxsT29sNUVuLUxVZU9wR2tEUWt2NFRKUm04MkhjNllwWk9INnU5cmwyd0taQlY4RUk1RUU2RDcyOXhLZ1ZWdnVOU00xYl80RUstRlJtZzEtc2k1QXNPTzh5Q0Z0TW9VejRtTC1yaXFHWERfdGFCVk1MNzRBZllBbWEwa0Jpa0JxYTc3X1dTTDRHMmlEMUE",
@@ -51676,69 +51736,9 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSmpBYkx5bUNEbmZ3ZC1RRTJTZzZMMnBfbDR4LVkyTzJSdjhpcl9MRDBEUi1JUm5rcURCakdPUzRNOEpmNnNqaWoyNTdqNXZNai1zdldVZFpfOEJ5Y0YzY2tuRFdzc3BkQjdpaldKNFBhdjV5RzVHeHNBbE14M21HRXBvRy1zNUw1cEVFMlJ2U25xdHMyVnUxbEphbVBjem5QTmhR?oc=5",
       "published": "2026-12-02T13:34:52.000Z",
       "titleZh": "揭秘杰森·威尔科克斯（Jason Wilcox）作为曼联足球总监的下台内幕"
-    },
-    {
-      "id": "Fabrizio Romano:CBMipgFBVV95cUxQaUtFaV9vU0Z4VktjRzFwWTBOdlRmaVNoZTZGQm8yMmZUTVd6ejVYNDg2MXFZcmE2MTdzTER1NFRzTDVJR09IX0VQcDBraVAwNjI0b2dxRVlaSXM5dVpybFpVUjJJSGc1MFlpYWNUWFpjQWFYT3c4d0FXRzBvMGZ4cTdlVXVmakJ6ODVKRGthV3ctZzFKWmQ2VmdHc01oT2tQWGJvQ2p3",
-      "reporter": "Fabrizio Romano",
-      "reporterZh": "法布里齐奥·罗马诺",
-      "reporterOutlet": "国际转会记者",
-      "source": "Tu Futbolero",
-      "tier": 1,
-      "title": "Bruno Fernandes likely to leave United in summer, Romano says",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaUtFaV9vU0Z4VktjRzFwWTBOdlRmaVNoZTZGQm8yMmZUTVd6ejVYNDg2MXFZcmE2MTdzTER1NFRzTDVJR09IX0VQcDBraVAwNjI0b2dxRVlaSXM5dVpybFpVUjJJSGc1MFlpYWNUWFpjQWFYT3c4d0FXRzBvMGZ4cTdlVXVmakJ6ODVKRGthV3ctZzFKWmQ2VmdHc01oT2tQWGJvQ2p3?oc=5",
-      "published": "2026-12-02T13:19:07.000Z",
-      "titleZh": "罗马诺称布鲁诺·费尔南德斯很可能在夏季离开曼联"
-    },
-    {
-      "id": "David Ornstein:CBMitgFBVV95cUxPLXBvcDZqckgxb1JIMS1XZVl4OTVjaWlSTHNtY2FIOFlxZkFZejhrNUFoWEtIMzJfNnNPcTFiT2otSVpKeUZZZFdPaVhldWpWRURoSU1sR3BGMVBGOU9iT3ZTdndIUTNlVDIyTEh0UlZxQmJTWTVlT2FPTENwY1ltMV9hbjdaS2U3TGZFXzF0dGJsUkdUZjg0eTAyckFHdlFWX1M5TUN2WWQ3aEhRNW5YSmZKMC1lUQ",
-      "reporter": "David Ornstein",
-      "reporterZh": "大卫·奥恩斯坦",
-      "reporterOutlet": "The Athletic",
-      "source": "Football365",
-      "tier": 1,
-      "title": "Man Utd: Ornstein reveals Vivell new contract details as shake-up sees Joel Glazer emerge in fresh role",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLXBvcDZqckgxb1JIMS1XZVl4OTVjaWlSTHNtY2FIOFlxZkFZejhrNUFoWEtIMzJfNnNPcTFiT2otSVpKeUZZZFdPaVhldWpWRURoSU1sR3BGMVBGOU9iT3ZTdndIUTNlVDIyTEh0UlZxQmJTWTVlT2FPTENwY1ltMV9hbjdaS2U3TGZFXzF0dGJsUkdUZjg0eTAyckFHdlFWX1M5TUN2WWQ3aEhRNW5YSmZKMC1lUQ?oc=5",
-      "published": "2026-12-02T13:10:25.000Z",
-      "titleZh": "曼联：奥恩斯坦透露维维尔新合同的细节，随着人事变动，乔尔·格雷泽将担任新职务"
-    },
-    {
-      "id": "James Ducker:CBMiogFBVV95cUxPSkNjamRITFBJemNQOG1YY29vZjd4VHVXd3I2WnF4UUFhaXhWeHk4MzJoZ2I5eUg2ajhzb2dPcy1EVFBUTDZEQzdSdGUtZThDNl9WMjRoQV9kQVZMMUZUaFBjaDhNOVRSQUxCYWlqSThDQzE1TUdTT1JrN2IyMThRcDVaV2lselBVckdqWDF1WW12MTVSb1V6bm5TcFNKbHVDVVE",
-      "reporter": "James Ducker",
-      "reporterZh": "詹姆斯·达克",
-      "reporterOutlet": "每日电讯报",
-      "source": "The Telegraph",
-      "tier": 1,
-      "title": "Real Madrid in formal talks with Man Utd over JJ Gabriel",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSkNjamRITFBJemNQOG1YY29vZjd4VHVXd3I2WnF4UUFhaXhWeHk4MzJoZ2I5eUg2ajhzb2dPcy1EVFBUTDZEQzdSdGUtZThDNl9WMjRoQV9kQVZMMUZUaFBjaDhNOVRSQUxCYWlqSThDQzE1TUdTT1JrN2IyMThRcDVaV2lselBVckdqWDF1WW12MTVSb1V6bm5TcFNKbHVDVVE?oc=5",
-      "published": "2026-12-02T12:47:00.000Z",
-      "titleZh": "皇家马德里与曼联就加布里埃尔·马丁内利（JJ Gabriel）的转会事宜进行正式谈判"
-    },
-    {
-      "id": "David Ornstein:CBMiZkFVX3lxTE9lZkFUUF91SXJKVTV0V0UyVTl3dk1IS29FRzJPdVFKQi02ajMzbnd6TUptN2FFcFlaOUZjMnZLdVJKTW44SWVPMW1UX2lncVB0N1B4TFhqRzAzRnhKYjF0RFA3Tm1VUQ",
-      "reporter": "David Ornstein",
-      "reporterZh": "大卫·奥恩斯坦",
-      "reporterOutlet": "The Athletic",
-      "source": "The New York Times",
-      "tier": 1,
-      "title": "Video: David Ornstein on Omar Berrada and Man United's remaining executives",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lZkFUUF91SXJKVTV0V0UyVTl3dk1IS29FRzJPdVFKQi02ajMzbnd6TUptN2FFcFlaOUZjMnZLdVJKTW44SWVPMW1UX2lncVB0N1B4TFhqRzAzRnhKYjF0RFA3Tm1VUQ?oc=5",
-      "published": "2026-12-02T10:51:42.000Z",
-      "titleZh": "视频：大卫·奥恩斯坦谈奥马尔·贝拉达和曼联的其余高管"
-    },
-    {
-      "id": "James Ducker:CBMipAFBVV95cUxOMjlHeTlXaGVfdDVkLVF6ZEt0XzJiMnB1ZlFPU2hVMTI2MWJQX29tVC0wRDA2OHg2ekhFTUR2VFBISmhuTGZZRzVCeHZXR29DRk5xa0JNNFZ5WldUUXVWZFZQUXk4YjAtQ3hfa1dxaWpxVU45bVcyVkdGWUFtRUlCNVd6SG12OVRBNHFmVEIxSnZSZnlWSTFDMmg4SnEwTTJoT3Bxcg",
-      "reporter": "James Ducker",
-      "reporterZh": "詹姆斯·达克",
-      "reporterOutlet": "每日电讯报",
-      "source": "The Telegraph",
-      "tier": 1,
-      "title": "Death threats and 24-hour security: How ‘vile’ abuse took its toll on Jason Wilcox",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMjlHeTlXaGVfdDVkLVF6ZEt0XzJiMnB1ZlFPU2hVMTI2MWJQX29tVC0wRDA2OHg2ekhFTUR2VFBISmhuTGZZRzVCeHZXR29DRk5xa0JNNFZ5WldUUXVWZFZQUXk4YjAtQ3hfa1dxaWpxVU45bVcyVkdGWUFtRUlCNVd6SG12OVRBNHFmVEIxSnZSZnlWSTFDMmg4SnEwTTJoT3Bxcg?oc=5",
-      "published": "2026-12-02T06:00:00.000Z",
-      "titleZh": "死亡威胁和24小时安保：杰森·威尔科克斯如何受到“卑劣”虐待的荼毒"
     }
   ],
-  "journalistsUpdatedAt": "2026-12-08T13:40:15.033Z",
+  "journalistsUpdatedAt": "2026-12-09T00:22:58.120Z",
   "predictions": {
     "league": {
       "formation": "4-3-3",

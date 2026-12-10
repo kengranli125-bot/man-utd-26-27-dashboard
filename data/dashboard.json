@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T02:58:36.391Z",
+  "updatedAt": "2026-12-10T22:37:48.734Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -50656,7 +50656,7 @@
             ]
           }
         ],
-        "generatedAt": "2026-12-10T02:58:36.065Z"
+        "generatedAt": "2026-12-10T22:37:47.321Z"
       }
     },
     {
@@ -52120,11 +52120,18 @@
   ],
   "news": [
     {
+      "title": "Man United, Omar Berrada, Mauricio Pochettino must get January transfers right",
+      "published": "2026-12-10T10:22:50Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50715981/man-united-january-transfers-mauricio-pochettino",
+      "image": "https://a.espncdn.com/photo/2026/1109/r1743466_1296x729_16-9.jpg",
+      "titleZh": "曼联、奥马尔·贝拉达、毛里西奥·波切蒂诺必须在 1 月的转会期做出正确决策"
+    },
+    {
       "title": "How teams can qualify for 2026-27 Champions League knockout rounds",
       "published": "2026-12-10T01:26:35Z",
       "url": "https://www.espn.com/soccer/story/_/id/50722930/2026-27-champions-league-knockout-rounds-qualifying-teams",
       "image": "https://a.espncdn.com/photo/2026/1209/r1757918_1296x729_16-9.jpg",
-      "titleZh": "How teams can qualify for 2026-27 Champions League knockout rounds"
+      "titleZh": "各球队如何晋级 2026-27 赛季欧冠淘汰赛"
     },
     {
       "title": "Transfer rumors, news: Ollie Watkins to make Premier League return?",
@@ -52138,14 +52145,14 @@
       "published": "2026-12-09T12:24:55Z",
       "url": "https://www.espn.com/video/clip/_/id/50731019/every-game-step-closer-pochettino-manchester-united",
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_Klinsmann_Every_game_is_a_step_closer_for_Pochettino_at_Manchester_United/dm_261209_Klinsmann_Every_game_is_a_step_closer_for_Pochettino_at_Manchester_United.jpg",
-      "titleZh": "Klinsmann: Every game is a step closer for Pochettino at Manchester United"
+      "titleZh": "克林斯曼：对于波切蒂诺来说，每场比赛都让他离曼联更近一步"
     },
     {
       "title": "Matthijs de Ligt: Mauricio Pochettino 'not a magician,' needs time",
       "published": "2026-12-09T12:00:35Z",
       "url": "https://www.espn.com/soccer/story/_/id/50730579/matthijs-de-ligt-mauricio-pochettino-manchester-united",
       "image": "https://a.espncdn.com/photo/2026/1209/r1757631_1296x729_16-9.jpg",
-      "titleZh": "Matthijs de Ligt: Mauricio Pochettino 'not a magician,' needs time"
+      "titleZh": "马泰斯·德利赫特：毛里西奥·波切蒂诺“不是魔术师”，需要时间"
     },
     {
       "title": "Man United warned by Leipzig's Antonio Nusa: 'Crazy it ended 1-1' after 28 shots",
@@ -52195,16 +52202,19 @@
       "url": "https://www.espn.com/soccer/story/_/id/50720518/transfer-rumors-news-vinicius-junior-real-madrid-arsenal",
       "image": "https://a.espncdn.com/photo/2026/1208/r1757474_1296x729_16-9.jpg",
       "titleZh": "转会传闻、新闻：曼联、切尔西对科莫的马丁·巴图里纳（Martin Baturina）很感兴趣"
-    },
-    {
-      "title": "Man United 1-1 RB Leipzig: Heaven miss denies Pochettino second straight win - as it happened",
-      "published": "2026-12-08T22:29:01Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50722967/man-united-rb-leipzig-live-champions-league-updates",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757438_1296x729_16-9.jpg",
-      "titleZh": "曼联 1-1 莱比锡：天降乌龙球让波切蒂诺无缘连胜——赛事回顾"
     }
   ],
   "transfers": [
+    {
+      "title": "Man United, Omar Berrada, Mauricio Pochettino must get January transfers right",
+      "published": "2026-12-10T10:22:50Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50715981/man-united-january-transfers-mauricio-pochettino",
+      "image": "https://a.espncdn.com/photo/2026/1109/r1743466_1296x729_16-9.jpg",
+      "titleZh": "曼联、奥马尔·贝拉达、毛里西奥·波切蒂诺必须在 1 月的转会期做出正确决策",
+      "player": "",
+      "status": "推进中",
+      "statusType": "progress"
+    },
     {
       "title": "Transfer rumors, news: Man United, Chelsea keen on Como's Martin Baturina",
       "published": "2026-12-09T02:11:32Z",

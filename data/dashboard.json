@@ -52830,6 +52830,18 @@
   ],
   "journalists": [
     {
+      "id": "Simon Stone:CBMi6gFBVV95cUxPT2JVOXlnTERKLVNVOFZNMW4wbGt4bGx0MXdYY252OVBJcUVxbC0wWUJsTGNZeFRrVWc5QjA5TVowNXgzeTJGWkt4eXRfdkpsTHNla0RIN2R5OEhuSk4xQnNnOUMxMDc4Y2wyODlGNm5Ca0diSENVOVM1ODNmMnZZZXRoNDhyUVB1cmg1RUpUNFFWM1FOdkpnNlpFMzgwSWlvV1ZDZmdCY2xZcU9fc1VMWWdQT3RkOEljYU1lenFuWkFxM0dORkYzYW15dzBibHhUZGFBcEszSjRoeGtUS0RBTGJTOGYxVHlpNFE",
+      "reporter": "Simon Stone",
+      "reporterZh": "西蒙·斯通",
+      "reporterOutlet": "BBC 体育",
+      "source": "BBC",
+      "tier": 1,
+      "title": "Man Utd news: Manchester United to go to Vietnam for pre-season tour",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPT2JVOXlnTERKLVNVOFZNMW4wbGt4bGx0MXdYY252OVBJcUVxbC0wWUJsTGNZeFRrVWc5QjA5TVowNXgzeTJGWkt4eXRfdkpsTHNla0RIN2R5OEhuSk4xQnNnOUMxMDc4Y2wyODlGNm5Ca0diSENVOVM1ODNmMnZZZXRoNDhyUVB1cmg1RUpUNFFWM1FOdkpnNlpFMzgwSWlvV1ZDZmdCY2xZcU9fc1VMWWdQT3RkOEljYU1lenFuWkFxM0dORkYzYW15dzBibHhUZGFBcEszSjRoeGtUS0RBTGJTOGYxVHlpNFE?oc=5",
+      "published": "2026-12-10T15:54:52.000Z",
+      "titleZh": "Man Utd news: Manchester United to go to Vietnam for pre-season tour"
+    },
+    {
       "id": "Carl Anka:CBMimwFBVV95cUxPSlUxMk5MdkQzeEw5NWhJRjFLNzgwVjJjU3lVRHpra0JPWTRoMTl0dHpBNTRIcThSSFhzVzAwUkgzR0NJOFB1UXRFR0R3Z2tEVS1xNjdJU1c1OEZlYUUzdkZuSXpnYjhEd0NwM0ZVR05WdHF5QUd2RThaWGo5NEthenhZOEc1UENOSGxVM3ZzOFE2WHZiMHdBMDhMMA",
       "reporter": "Carl Anka",
       "reporterZh": "卡尔·安卡",
@@ -52838,7 +52850,7 @@
       "tier": 2,
       "title": "Wood, Rudiger, Toney? Players Man Utd could realistically sign in January to change their season - The Athletic",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSlUxMk5MdkQzeEw5NWhJRjFLNzgwVjJjU3lVRHpra0JPWTRoMTl0dHpBNTRIcThSSFhzVzAwUkgzR0NJOFB1UXRFR0R3Z2tEVS1xNjdJU1c1OEZlYUUzdkZuSXpnYjhEd0NwM0ZVR05WdHF5QUd2RThaWGo5NEthenhZOEc1UENOSGxVM3ZzOFE2WHZiMHdBMDhMMA?oc=5",
-      "published": "2026-12-09T09:34:00.000Z",
+      "published": "2026-12-10T05:15:18.000Z",
       "titleZh": "伍德、吕迪格、托尼？曼联1月份可能真正签下的球员，以改变本赛季的命运——《The Athletic》"
     },
     {
@@ -52888,6 +52900,30 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0hDc3NlekNoYmNkaDZqNnpxX3FWM200bWI3MXI5aXdiWVFtdFlvaEFsRjljbHVGcmFxTmoyQ2JKenprTEpEMldnNnFVa1g1ajdEYUdGQ0xDSXg1SUpyTG5QTDF0SzJsY1RSY2xZN1ZzTFNXMXdybVRaZXdNQ0sySGpWRFM5ckxJcHdhb3llaE9QS0x3YUFnUFJmSW8?oc=5",
       "published": "2026-12-08T21:03:29.000Z",
       "titleZh": "David Ornstein’s The Athletic FC Q&A: Will Man Utd protests affect Glazers? Are clubs circling City players?"
+    },
+    {
+      "id": "David Ornstein:CBMipAFBVV95cUxQLXBMY2VBeWU4NXp3MzdVVl82MDdLWjN2MlVmUzNNYUlHX2VCQ3lWRDZpZ1dLXzVKOUI3dWpqMzhfOXFxaWctdF9QNE95WThVM3NFLUdSa1pOQUhhQ3pIOWhQaV9jYXBkVEMyRURTZXhMV3p1T29UeWpLRkFwekxpNzl3VjAwY1hWTjA1U0xRRkQwTlJNdEh0YVhWT2hteUZQRkx0cw",
+      "reporter": "David Ornstein",
+      "reporterZh": "大卫·奥恩斯坦",
+      "reporterOutlet": "The Athletic",
+      "source": "The New York Times",
+      "tier": 1,
+      "title": "Manchester United activate option to extend Bruno Fernandes contract - The Athletic",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXBMY2VBeWU4NXp3MzdVVl82MDdLWjN2MlVmUzNNYUlHX2VCQ3lWRDZpZ1dLXzVKOUI3dWpqMzhfOXFxaWctdF9QNE95WThVM3NFLUdSa1pOQUhhQ3pIOWhQaV9jYXBkVEMyRURTZXhMV3p1T29UeWpLRkFwekxpNzl3VjAwY1hWTjA1U0xRRkQwTlJNdEh0YVhWT2hteUZQRkx0cw?oc=5",
+      "published": "2026-12-08T08:00:00.000Z",
+      "titleZh": "Manchester United activate option to extend Bruno Fernandes contract - The Athletic"
+    },
+    {
+      "id": "Laurie Whitwell:CBMinAFBVV95cUxOZTdOaGRqRXNUeUxaZGMxa2w1bFp2NGlfaHZHVzNpYXppSnU0eEJ0bWU5TEJ0dmRhbUtjcEp1Q09TME1ISGxsNVpqaUt5U2g2Q0w3UkI2cmR1dC0zU0g4S2F6UnlFUjNyWkpOeERvOEp0bi1kWGNuTmZWUmFqME8zQWU4T3h4YjI4Tk1EZkxZUkhjLWFqYlZWWnJrd2g",
+      "reporter": "Laurie Whitwell",
+      "reporterZh": "劳里·惠特韦尔",
+      "reporterOutlet": "The Athletic 曼联跟队",
+      "source": "The New York Times",
+      "tier": 1,
+      "title": "How Man Utd hired Pochettino: Glazers’ role, £15m Hurzeler price tag, Fabregas on shortlist - The Athletic",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZTdOaGRqRXNUeUxaZGMxa2w1bFp2NGlfaHZHVzNpYXppSnU0eEJ0bWU5TEJ0dmRhbUtjcEp1Q09TME1ISGxsNVpqaUt5U2g2Q0w3UkI2cmR1dC0zU0g4S2F6UnlFUjNyWkpOeERvOEp0bi1kWGNuTmZWUmFqME8zQWU4T3h4YjI4Tk1EZkxZUkhjLWFqYlZWWnJrd2g?oc=5",
+      "published": "2026-12-08T08:00:00.000Z",
+      "titleZh": "How Man Utd hired Pochettino: Glazers’ role, £15m Hurzeler price tag, Fabregas on shortlist - The Athletic"
     },
     {
       "id": "Rob Dawson:CBMirAFBVV95cUxOdkJBdUtuR29nZTdoQTM1b3hrQ3JOeWx1UE42NnYwam16QlNqMkNuRF94LVhrUXdhQndZY1c5aWsxZWZUdTJHWDBRRDJWLUJKQXBYSi1icFlmM0g3MmNMb0ZCRlZiNk05NERJaVhLdENEbW5TZ2Vzb2RmX0lQaUxFQnVDODFsRjRfejZHRU94cFpkQ0pZLUtFbVR3c2pkaEotdzdQT0JwcGZaYWVF",
@@ -52950,28 +52986,16 @@
       "titleZh": "曼联球迷誓言将发起更多抗议活动，卡灵顿基地被围攻令阿夫拉姆·格雷泽“感到失望”"
     },
     {
-      "id": "Chris Wheeler:CBMixAJBVV95cUxNa1pzOUwwc1dYUmFiVDQzdFBHODNuUHZ1Qm9lN2tLNVJ4ZU9qQ250NTAwQThLM2lEZ0VTZHlQMExfT2FFdDgybXU3Z0FnV0lWMDUyVUxPTEt4WEhqRGtobnlzaHFneHFISW9PNWhyNDhsbnlNU0ZseEMxQ0FWbVRZSUpsT1pzbUREZmx6Q2pmeUpTUDVEblE1d1otbjdCZGsyMjB4dnFkY0h1ZWFjcnVzajFBcDAtU2FCZHphU20yckprUXdUa21BMTd6VTdqWHU2OEVJYzlyOUxDSXg3TmxJajBiak9WSTV3ZGluUUJ2V2JKUW1ISmNEU0duRFdHQXRlbXJKMTJqVWRDb1RFVjc2MHl3NnkyT1ZQeUxKV2dzNGlnM1pmVlliMWVaM1h2d2xKYmFYclhFU3I1NWxha1Q0Ty00T3g",
+      "id": "Chris Wheeler:CBMi3wJBVV95cUxOZi1FYkcyRHppTXA5VC1ud0pvN0hHWkpYcDdtVXFWeE5RdGpkQ2tYRDA1UHZwLU1rVkJqM0RhN1FSYlA3QXk0dWVaYXhxakNzSFdTNndYb2puc2p2QUwtZVQ5N2ttTUVraU9SYWtUVXdMSFVIRzZ2d2xCQUJ6YXFtMG1tckhOX0RudC1PRURwZ3pDUGlsaTZQekwxNFpPcDFJY2NqY1RreGdPemJwazFhZnljNTlkb0xzY0FITUVYTjAzYVZHZVRkcGF6akhoTk9CNWVLUGN6bWVxNGh2VENUM1paNVMxdllfVm1vRGFEd1BjY3h5cFFxejBfeWpoUnplNzBTZnRvV0FROFNrQm1Ua2pNZXB1eGhqZHJNMXdLeHZnZlRORXhFSFBJbmRPSWl3YllkUG50ZVNDUHcyS3FTVnd6TGtnMHdVTU9iZldJbG02SlVVNGVjNEJ5LUpTbjA",
       "reporter": "Chris Wheeler",
       "reporterZh": "克里斯·惠勒",
       "reporterOutlet": "每日邮报曼联跟队",
       "source": "Daily Mail",
       "tier": 2,
-      "title": "Protestors will continue to wage war on Man Utd after Carrington siege",
-      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNa1pzOUwwc1dYUmFiVDQzdFBHODNuUHZ1Qm9lN2tLNVJ4ZU9qQ250NTAwQThLM2lEZ0VTZHlQMExfT2FFdDgybXU3Z0FnV0lWMDUyVUxPTEt4WEhqRGtobnlzaHFneHFISW9PNWhyNDhsbnlNU0ZseEMxQ0FWbVRZSUpsT1pzbUREZmx6Q2pmeUpTUDVEblE1d1otbjdCZGsyMjB4dnFkY0h1ZWFjcnVzajFBcDAtU2FCZHphU20yckprUXdUa21BMTd6VTdqWHU2OEVJYzlyOUxDSXg3TmxJajBiak9WSTV3ZGluUUJ2V2JKUW1ISmNEU0duRFdHQXRlbXJKMTJqVWRDb1RFVjc2MHl3NnkyT1ZQeUxKV2dzNGlnM1pmVlliMWVaM1h2d2xKYmFYclhFU3I1NWxha1Q0Ty00T3g?oc=5",
-      "published": "2026-12-06T14:55:42.000Z",
-      "titleZh": "Protestors will continue to wage war on Man Utd after Carrington siege"
-    },
-    {
-      "id": "Simon Stone:CBMiaEFVX3lxTE9Ra2xuZ3RYOGVGTnE0bTkyUDl4ZmM1Q0xoVFZ6Y2M0SzAtM0FRdk1yMmhQOEptck9zU0JBVHRQSlFuSWg5c0lfVzBOME1JcnhHb1V5ckNrMTM2TDZrMWR3UkJWMDRta3p5",
-      "reporter": "Simon Stone",
-      "reporterZh": "西蒙·斯通",
-      "reporterOutlet": "BBC 体育",
-      "source": "BBC",
-      "tier": 1,
-      "title": "Manchester United protests: Co-chair Avi Glazer says he 'doesn't blame' fans for frustration",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ra2xuZ3RYOGVGTnE0bTkyUDl4ZmM1Q0xoVFZ6Y2M0SzAtM0FRdk1yMmhQOEptck9zU0JBVHRQSlFuSWg5c0lfVzBOME1JcnhHb1V5ckNrMTM2TDZrMWR3UkJWMDRta3p5?oc=5",
-      "published": "2026-12-06T11:59:19.000Z",
-      "titleZh": "Manchester United protests: Co-chair Avi Glazer says he 'doesn't blame' fans for frustration"
+      "title": "Man United stars show the strain after Carrington chaos",
+      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOZi1FYkcyRHppTXA5VC1ud0pvN0hHWkpYcDdtVXFWeE5RdGpkQ2tYRDA1UHZwLU1rVkJqM0RhN1FSYlA3QXk0dWVaYXhxakNzSFdTNndYb2puc2p2QUwtZVQ5N2ttTUVraU9SYWtUVXdMSFVIRzZ2d2xCQUJ6YXFtMG1tckhOX0RudC1PRURwZ3pDUGlsaTZQekwxNFpPcDFJY2NqY1RreGdPemJwazFhZnljNTlkb0xzY0FITUVYTjAzYVZHZVRkcGF6akhoTk9CNWVLUGN6bWVxNGh2VENUM1paNVMxdllfVm1vRGFEd1BjY3h5cFFxejBfeWpoUnplNzBTZnRvV0FROFNrQm1Ua2pNZXB1eGhqZHJNMXdLeHZnZlRORXhFSFBJbmRPSWl3YllkUG50ZVNDUHcyS3FTVnd6TGtnMHdVTU9iZldJbG02SlVVNGVjNEJ5LUpTbjA?oc=5",
+      "published": "2026-12-06T15:38:10.000Z",
+      "titleZh": "Man United stars show the strain after Carrington chaos"
     },
     {
       "id": "Laurie Whitwell:CBMioAFBVV95cUxPOE53ODVtY1RqMndpZkJFOHBVMnE5dFJWdEFJSGhJQkpra1B4SDlMN1ZFU0gxcGVpaUJodDMzMklTbkdOVC16V3pBOW1sLUFiVkZMSElPbFhtbDl5eE42UTlKT1NfcUYwSFlaTHBZb1g0cmhkaXJBUEtvOUJUUXNzeWlrbUs1Xzk0RnFERDhId0dkbUNPc3l1N0F5ZW1vV2p6",
@@ -53082,43 +53106,19 @@
       "titleZh": "罗马诺确认巴洛贡报价，曼联签约获批"
     },
     {
-      "id": "David Ornstein:CBMitgFBVV95cUxOZGRqZC1EQXFhRzJDbnlSbElEMmtZS1cwcFdlZmEzN3NnYVJFRkJ1a2otUEIzTU1PM3J4c0FPRk15aENaak1DRkgxMjBaSkE3ZzU4ZTRtV19nYkxWWnBMSGNmTV9PdU5LUnBhR1hYaVdGekIxcTBSSUdoQmtHWUlYaFk5YWc1ZVIydkNZdXBQX3AwTlRoajZmUkNJMVF4RnVBQ3ZWVDFWYUZTdEprNVEzRDVuSmRlZw",
-      "reporter": "David Ornstein",
-      "reporterZh": "大卫·奥恩斯坦",
-      "reporterOutlet": "The Athletic",
-      "source": "Football365",
+      "id": "James Ducker:CBMipgFBVV95cUxNZEhtWkM5cHZael9ONlUybUNyd0RKZWxVY0xEdTkzdjNrQk5EeGNVTmhwUWpNVFY5bTQyMlo5SmtOaTJFMHVnc3FOcjlNd2xwLTZBUmVUWVFzY1ZsU0ZaZ1I2dFZ1aHMxOW5MVEVCbjljQ2xrdFhPc21MXzV4eWZMRmhtV2hMcngxUXRQVmFrUWtwM3N2MkJSekhaejI0ZzR6MmhLVVZn",
+      "reporter": "James Ducker",
+      "reporterZh": "詹姆斯·达克",
+      "reporterOutlet": "每日电讯报",
+      "source": "The Telegraph",
       "tier": 1,
-      "title": "Bruno Fernandes reaches verdict on 'quitting' Man Utd after David Ornstein reveals bombshell update",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZGRqZC1EQXFhRzJDbnlSbElEMmtZS1cwcFdlZmEzN3NnYVJFRkJ1a2otUEIzTU1PM3J4c0FPRk15aENaak1DRkgxMjBaSkE3ZzU4ZTRtV19nYkxWWnBMSGNmTV9PdU5LUnBhR1hYaVdGekIxcTBSSUdoQmtHWUlYaFk5YWc1ZVIydkNZdXBQX3AwTlRoajZmUkNJMVF4RnVBQ3ZWVDFWYUZTdEprNVEzRDVuSmRlZw?oc=5",
-      "published": "2026-12-04T16:26:11.000Z",
-      "titleZh": "大卫·奥恩斯坦爆出重磅消息后，布鲁诺·费尔南德斯对“离开”曼联一事做出决定"
-    },
-    {
-      "id": "Fabrizio Romano:CBMilwFBVV95cUxPclhTTjBfdTNzamJ3cFV0bUxORDRodTBRT1hRRmllZGZKeW1oaUNvV201dk03bmVsWW10WXpKbERsU0JRTUl0d2ZHa2RtMG13YjUycVRHdy1iWDR3cXZhb1NSdy1UX1dSZmRscFNQYVppM1A1V21xRzZWeE5UN2hKRlFmS2NCNTR0N003NHM4LUM5RklveERR",
-      "reporter": "Fabrizio Romano",
-      "reporterZh": "法布里齐奥·罗马诺",
-      "reporterOutlet": "国际转会记者",
-      "source": "Yahoo Sports",
-      "tier": 1,
-      "title": "Fabrizio Romano reveals Roberto Fernández’s stance on Manchester United transfer",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPclhTTjBfdTNzamJ3cFV0bUxORDRodTBRT1hRRmllZGZKeW1oaUNvV201dk03bmVsWW10WXpKbERsU0JRTUl0d2ZHa2RtMG13YjUycVRHdy1iWDR3cXZhb1NSdy1UX1dSZmRscFNQYVppM1A1V21xRzZWeE5UN2hKRlFmS2NCNTR0N003NHM4LUM5RklveERR?oc=5",
-      "published": "2026-12-04T15:30:00.000Z",
-      "titleZh": "法布里齐奥·罗马诺透露罗伯托·费尔南德斯对曼联转会的立场"
-    },
-    {
-      "id": "Fabrizio Romano:CBMivwFBVV95cUxNd2VIV2NfWG1IRFNWeEVIb0U4VEdJMTdiQkg3WVUxUlRvTGZTdlBzeUZ1cjZaMTFIXzRfVkRUSHpvbGtDUG91Qnc0TjJrTDFZRjY4alNaWF9Ec002TjBLejJMaEp5bUJmMmlOV1JQUmkxVFFSSGtlZ2hPSG5QN3VwVk94Rm56dHk4b0pueEE2VDU2QjhkVFd2Y3VRTFhkS0E3ODVGckFMVWo3d0laYXhRNDFCcEttLV9EbVl0a2ZlRQ",
-      "reporter": "Fabrizio Romano",
-      "reporterZh": "法布里齐奥·罗马诺",
-      "reporterOutlet": "国际转会记者",
-      "source": "TEAMtalk",
-      "tier": 1,
-      "title": "Man Utd: Spain star reaches decision on joining Red Devils as Romano reveals INEOS 'offered' three strikers",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2VIV2NfWG1IRFNWeEVIb0U4VEdJMTdiQkg3WVUxUlRvTGZTdlBzeUZ1cjZaMTFIXzRfVkRUSHpvbGtDUG91Qnc0TjJrTDFZRjY4alNaWF9Ec002TjBLejJMaEp5bUJmMmlOV1JQUmkxVFFSSGtlZ2hPSG5QN3VwVk94Rm56dHk4b0pueEE2VDU2QjhkVFd2Y3VRTFhkS0E3ODVGckFMVWo3d0laYXhRNDFCcEttLV9EbVl0a2ZlRQ?oc=5",
-      "published": "2026-12-04T14:24:39.000Z",
-      "titleZh": "曼联：据罗马诺透露，INEOS“开价”三名前锋，西班牙球星已决定加盟红魔"
+      "title": "Pochettino: My players are in a poor mental state",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZEhtWkM5cHZael9ONlUybUNyd0RKZWxVY0xEdTkzdjNrQk5EeGNVTmhwUWpNVFY5bTQyMlo5SmtOaTJFMHVnc3FOcjlNd2xwLTZBUmVUWVFzY1ZsU0ZaZ1I2dFZ1aHMxOW5MVEVCbjljQ2xrdFhPc21MXzV4eWZMRmhtV2hMcngxUXRQVmFrUWtwM3N2MkJSekhaejI0ZzR6MmhLVVZn?oc=5",
+      "published": "2026-12-04T15:56:00.000Z",
+      "titleZh": "Pochettino: My players are in a poor mental state"
     }
   ],
-  "journalistsUpdatedAt": "2026-12-10T02:53:32.743Z",
+  "journalistsUpdatedAt": "2026-12-10T17:58:18.243Z",
   "predictions": {
     "league": {
       "formation": "4-3-3",

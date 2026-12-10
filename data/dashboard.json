@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:16:54.254Z",
+  "updatedAt": "2026-12-10T02:58:36.391Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -50656,7 +50656,7 @@
             ]
           }
         ],
-        "generatedAt": "2026-12-09T11:16:51.964Z"
+        "generatedAt": "2026-12-10T02:58:36.065Z"
       }
     },
     {
@@ -51548,29 +51548,29 @@
   ],
   "championsStandings": [
     {
+      "id": "86",
+      "name": "Real Madrid",
+      "nameZh": "Real Madrid",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+      "position": 1,
+      "played": 6,
+      "wins": 6,
+      "draws": 0,
+      "losses": 0,
+      "goalDifference": 12,
+      "points": 18
+    },
+    {
       "id": "83",
       "name": "Barcelona",
       "nameZh": "Barcelona",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-      "position": 1,
+      "position": 2,
       "played": 6,
       "wins": 5,
       "draws": 0,
       "losses": 1,
       "goalDifference": 12,
-      "points": 15
-    },
-    {
-      "id": "86",
-      "name": "Real Madrid",
-      "nameZh": "Real Madrid",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-      "position": 2,
-      "played": 5,
-      "wins": 5,
-      "draws": 0,
-      "losses": 0,
-      "goalDifference": 10,
       "points": 15
     },
     {
@@ -51592,51 +51592,51 @@
       "nameZh": "Como",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
       "position": 4,
-      "played": 5,
+      "played": 6,
       "wins": 4,
-      "draws": 0,
+      "draws": 1,
       "losses": 1,
       "goalDifference": 14,
-      "points": 12
-    },
-    {
-      "id": "364",
-      "name": "Liverpool",
-      "nameZh": "利物浦",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-      "position": 5,
-      "played": 5,
-      "wins": 4,
-      "draws": 0,
-      "losses": 1,
-      "goalDifference": 7,
-      "points": 12
+      "points": 13
     },
     {
       "id": "244",
       "name": "Real Betis",
       "nameZh": "Real Betis",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-      "position": 6,
-      "played": 5,
+      "position": 5,
+      "played": 6,
       "wins": 4,
-      "draws": 0,
+      "draws": 1,
       "losses": 1,
       "goalDifference": 4,
-      "points": 12
+      "points": 13
     },
     {
-      "id": "359",
-      "name": "Arsenal",
-      "nameZh": "阿森纳",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "id": "124",
+      "name": "Borussia Dortmund",
+      "nameZh": "Borussia Dortmund",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+      "position": 6,
+      "played": 6,
+      "wins": 4,
+      "draws": 1,
+      "losses": 1,
+      "goalDifference": 3,
+      "points": 13
+    },
+    {
+      "id": "364",
+      "name": "Liverpool",
+      "nameZh": "利物浦",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
       "position": 7,
-      "played": 5,
-      "wins": 3,
-      "draws": 2,
-      "losses": 0,
-      "goalDifference": 5,
-      "points": 11
+      "played": 6,
+      "wins": 4,
+      "draws": 0,
+      "losses": 2,
+      "goalDifference": 6,
+      "points": 12
     },
     {
       "id": "2250",
@@ -51652,11 +51652,24 @@
       "points": 11
     },
     {
+      "id": "359",
+      "name": "Arsenal",
+      "nameZh": "阿森纳",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "position": 9,
+      "played": 6,
+      "wins": 3,
+      "draws": 2,
+      "losses": 1,
+      "goalDifference": 3,
+      "points": 11
+    },
+    {
       "id": "362",
       "name": "Aston Villa",
       "nameZh": "阿斯顿维拉",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-      "position": 9,
+      "position": 10,
       "played": 6,
       "wins": 3,
       "draws": 1,
@@ -51669,25 +51682,12 @@
       "name": "Manchester City",
       "nameZh": "曼城",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-      "position": 10,
+      "position": 11,
       "played": 6,
       "wins": 3,
       "draws": 1,
       "losses": 2,
       "goalDifference": 4,
-      "points": 10
-    },
-    {
-      "id": "124",
-      "name": "Borussia Dortmund",
-      "nameZh": "Borussia Dortmund",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-      "position": 11,
-      "played": 5,
-      "wins": 3,
-      "draws": 1,
-      "losses": 1,
-      "goalDifference": 2,
       "points": 10
     },
     {
@@ -51709,11 +51709,24 @@
       "nameZh": "Internazionale",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
       "position": 13,
-      "played": 5,
+      "played": 6,
       "wins": 3,
       "draws": 0,
-      "losses": 2,
-      "goalDifference": 4,
+      "losses": 3,
+      "goalDifference": 3,
+      "points": 9
+    },
+    {
+      "id": "437",
+      "name": "FC Porto",
+      "nameZh": "FC Porto",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+      "position": 14,
+      "played": 6,
+      "wins": 3,
+      "draws": 0,
+      "losses": 3,
+      "goalDifference": 1,
       "points": 9
     },
     {
@@ -51721,7 +51734,7 @@
       "name": "Club Brugge",
       "nameZh": "Club Brugge",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
-      "position": 14,
+      "position": 15,
       "played": 6,
       "wins": 3,
       "draws": 0,
@@ -51734,7 +51747,7 @@
       "name": "Villarreal",
       "nameZh": "Villarreal",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-      "position": 15,
+      "position": 16,
       "played": 6,
       "wins": 3,
       "draws": 0,
@@ -51743,11 +51756,24 @@
       "points": 9
     },
     {
+      "id": "436",
+      "name": "Fenerbahce",
+      "nameZh": "Fenerbahce",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+      "position": 17,
+      "played": 6,
+      "wins": 2,
+      "draws": 3,
+      "losses": 1,
+      "goalDifference": -4,
+      "points": 9
+    },
+    {
       "id": "132",
       "name": "Bayern Munich",
       "nameZh": "Bayern Munich",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-      "position": 16,
+      "position": 18,
       "played": 6,
       "wins": 2,
       "draws": 2,
@@ -51756,11 +51782,24 @@
       "points": 8
     },
     {
+      "id": "1068",
+      "name": "Atlético Madrid",
+      "nameZh": "马德里竞技",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+      "position": 19,
+      "played": 6,
+      "wins": 2,
+      "draws": 2,
+      "losses": 2,
+      "goalDifference": 1,
+      "points": 8
+    },
+    {
       "id": "360",
       "name": "Manchester United",
       "nameZh": "曼联",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-      "position": 17,
+      "position": 20,
       "played": 6,
       "wins": 2,
       "draws": 2,
@@ -51769,42 +51808,42 @@
       "points": 8
     },
     {
-      "id": "436",
-      "name": "Fenerbahce",
-      "nameZh": "Fenerbahce",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-      "position": 18,
-      "played": 5,
+      "id": "493",
+      "name": "Shakhtar Donetsk",
+      "nameZh": "Shakhtar Donetsk",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
+      "position": 21,
+      "played": 6,
       "wins": 2,
-      "draws": 2,
-      "losses": 1,
-      "goalDifference": -4,
-      "points": 8
+      "draws": 1,
+      "losses": 3,
+      "goalDifference": 2,
+      "points": 7
+    },
+    {
+      "id": "4411",
+      "name": "LASK Linz",
+      "nameZh": "LASK Linz",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
+      "position": 22,
+      "played": 6,
+      "wins": 2,
+      "draws": 1,
+      "losses": 3,
+      "goalDifference": 0,
+      "points": 7
     },
     {
       "id": "134",
       "name": "VfB Stuttgart",
       "nameZh": "VfB Stuttgart",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-      "position": 19,
-      "played": 5,
+      "position": 23,
+      "played": 6,
       "wins": 2,
       "draws": 1,
-      "losses": 2,
-      "goalDifference": 1,
-      "points": 7
-    },
-    {
-      "id": "1068",
-      "name": "Atlético Madrid",
-      "nameZh": "马德里竞技",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-      "position": 20,
-      "played": 5,
-      "wins": 2,
-      "draws": 1,
-      "losses": 2,
-      "goalDifference": 1,
+      "losses": 3,
+      "goalDifference": 0,
       "points": 7
     },
     {
@@ -51812,7 +51851,7 @@
       "name": "Viking FK",
       "nameZh": "Viking FK",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
-      "position": 21,
+      "position": 24,
       "played": 6,
       "wins": 2,
       "draws": 1,
@@ -51825,7 +51864,7 @@
       "name": "Napoli",
       "nameZh": "Napoli",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-      "position": 22,
+      "position": 25,
       "played": 6,
       "wins": 2,
       "draws": 1,
@@ -51838,7 +51877,20 @@
       "name": "RB Leipzig",
       "nameZh": "RB Leipzig",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-      "position": 23,
+      "position": 26,
+      "played": 6,
+      "wins": 2,
+      "draws": 1,
+      "losses": 3,
+      "goalDifference": -4,
+      "points": 7
+    },
+    {
+      "id": "166",
+      "name": "Lille",
+      "nameZh": "Lille",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+      "position": 27,
       "played": 6,
       "wins": 2,
       "draws": 1,
@@ -51851,12 +51903,12 @@
       "name": "Bodo/Glimt",
       "nameZh": "Bodo/Glimt",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
-      "position": 24,
-      "played": 5,
+      "position": 28,
+      "played": 6,
       "wins": 2,
       "draws": 1,
-      "losses": 2,
-      "goalDifference": -4,
+      "losses": 3,
+      "goalDifference": -8,
       "points": 7
     },
     {
@@ -51864,7 +51916,7 @@
       "name": "AS Roma",
       "nameZh": "AS Roma",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-      "position": 25,
+      "position": 29,
       "played": 6,
       "wins": 1,
       "draws": 3,
@@ -51873,50 +51925,37 @@
       "points": 6
     },
     {
-      "id": "4411",
-      "name": "LASK Linz",
-      "nameZh": "LASK Linz",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
-      "position": 26,
-      "played": 5,
+      "id": "175",
+      "name": "Lens",
+      "nameZh": "Lens",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+      "position": 30,
+      "played": 6,
       "wins": 2,
       "draws": 0,
-      "losses": 3,
-      "goalDifference": 0,
+      "losses": 4,
+      "goalDifference": -10,
       "points": 6
     },
     {
-      "id": "437",
-      "name": "FC Porto",
-      "nameZh": "FC Porto",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
-      "position": 27,
-      "played": 5,
-      "wins": 2,
-      "draws": 0,
-      "losses": 3,
-      "goalDifference": 0,
-      "points": 6
-    },
-    {
-      "id": "493",
-      "name": "Shakhtar Donetsk",
-      "nameZh": "Shakhtar Donetsk",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
-      "position": 28,
-      "played": 5,
+      "id": "148",
+      "name": "PSV Eindhoven",
+      "nameZh": "PSV Eindhoven",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+      "position": 31,
+      "played": 6,
       "wins": 1,
-      "draws": 1,
+      "draws": 2,
       "losses": 3,
-      "goalDifference": -1,
-      "points": 4
+      "goalDifference": -5,
+      "points": 5
     },
     {
       "id": "494",
       "name": "Slavia Prague",
       "nameZh": "Slavia Prague",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
-      "position": 29,
+      "position": 32,
       "played": 6,
       "wins": 1,
       "draws": 1,
@@ -51925,37 +51964,11 @@
       "points": 4
     },
     {
-      "id": "166",
-      "name": "Lille",
-      "nameZh": "Lille",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
-      "position": 30,
-      "played": 5,
-      "wins": 1,
-      "draws": 1,
-      "losses": 3,
-      "goalDifference": -5,
-      "points": 4
-    },
-    {
-      "id": "148",
-      "name": "PSV Eindhoven",
-      "nameZh": "PSV Eindhoven",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
-      "position": 31,
-      "played": 5,
-      "wins": 1,
-      "draws": 1,
-      "losses": 3,
-      "goalDifference": -5,
-      "points": 4
-    },
-    {
       "id": "887",
       "name": "AEK Athens",
       "nameZh": "AEK Athens",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
-      "position": 32,
+      "position": 33,
       "played": 6,
       "wins": 1,
       "draws": 1,
@@ -51968,7 +51981,7 @@
       "name": "Feyenoord Rotterdam",
       "nameZh": "Feyenoord Rotterdam",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-      "position": 33,
+      "position": 34,
       "played": 6,
       "wins": 1,
       "draws": 0,
@@ -51981,7 +51994,7 @@
       "name": "Sabah FK",
       "nameZh": "Sabah FK",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
-      "position": 34,
+      "position": 35,
       "played": 6,
       "wins": 1,
       "draws": 0,
@@ -51990,29 +52003,16 @@
       "points": 3
     },
     {
-      "id": "175",
-      "name": "Lens",
-      "nameZh": "Lens",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
-      "position": 35,
-      "played": 5,
-      "wins": 1,
-      "draws": 0,
-      "losses": 4,
-      "goalDifference": -14,
-      "points": 3
-    },
-    {
       "id": "521",
       "name": "Slovan Bratislava",
       "nameZh": "Slovan Bratislava",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
       "position": 36,
-      "played": 5,
+      "played": 6,
       "wins": 0,
       "draws": 0,
-      "losses": 5,
-      "goalDifference": -18,
+      "losses": 6,
+      "goalDifference": -21,
       "points": 0
     }
   ],
@@ -52120,6 +52120,34 @@
   ],
   "news": [
     {
+      "title": "How teams can qualify for 2026-27 Champions League knockout rounds",
+      "published": "2026-12-10T01:26:35Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50722930/2026-27-champions-league-knockout-rounds-qualifying-teams",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757918_1296x729_16-9.jpg",
+      "titleZh": "How teams can qualify for 2026-27 Champions League knockout rounds"
+    },
+    {
+      "title": "Transfer rumors, news: Ollie Watkins to make Premier League return?",
+      "published": "2026-12-09T22:26:35Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50729877/transfer-rumors-news-man-united-liverpool-spurs-udogie",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757907_1296x729_16-9.jpg",
+      "titleZh": "转会传闻、新闻：曼联、利物浦盯上热刺左后卫德斯蒂尼·乌多吉"
+    },
+    {
+      "title": "Klinsmann: Every game is a step closer for Pochettino at Manchester United",
+      "published": "2026-12-09T12:24:55Z",
+      "url": "https://www.espn.com/video/clip/_/id/50731019/every-game-step-closer-pochettino-manchester-united",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_Klinsmann_Every_game_is_a_step_closer_for_Pochettino_at_Manchester_United/dm_261209_Klinsmann_Every_game_is_a_step_closer_for_Pochettino_at_Manchester_United.jpg",
+      "titleZh": "Klinsmann: Every game is a step closer for Pochettino at Manchester United"
+    },
+    {
+      "title": "Matthijs de Ligt: Mauricio Pochettino 'not a magician,' needs time",
+      "published": "2026-12-09T12:00:35Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50730579/matthijs-de-ligt-mauricio-pochettino-manchester-united",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757631_1296x729_16-9.jpg",
+      "titleZh": "Matthijs de Ligt: Mauricio Pochettino 'not a magician,' needs time"
+    },
+    {
       "title": "Man United warned by Leipzig's Antonio Nusa: 'Crazy it ended 1-1' after 28 shots",
       "published": "2026-12-09T10:44:51Z",
       "url": "https://www.espn.com/soccer/story/_/id/50730554/man-united-leipzig-antonio-nusa-28-shots",
@@ -52128,17 +52156,10 @@
     },
     {
       "title": "Man United said Harry Kane, Declan Rice 'too old, too much' - Steve McClaren",
-      "published": "2026-12-09T10:12:48Z",
+      "published": "2026-12-09T10:48:25Z",
       "url": "https://www.espn.com/soccer/story/_/id/50730499/man-united-harry-kane-declan-rice-steve-mcclaren",
       "image": "https://a.espncdn.com/photo/2026/0618/r1675359_1296x729_16-9.jpg",
       "titleZh": "曼联曾表示哈里·凯恩和德克兰·赖斯“年纪太大，身价太高”——史蒂夫·麦克拉伦"
-    },
-    {
-      "title": "Transfer rumors, news: Man United, Liverpool eye Spurs left back Destiny Udogie",
-      "published": "2026-12-09T08:36:03Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50729877/transfer-rumors-news-man-united-liverpool-spurs-udogie",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757612_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：曼联、利物浦盯上热刺左后卫德斯蒂尼·乌多吉"
     },
     {
       "title": "Man United new 100,000-seat stadium unaffected by relegation - Lord Coe",
@@ -52149,7 +52170,7 @@
     },
     {
       "title": "Ranking 10 of Europe's top teams by depth: Who is No. 1 for each position?",
-      "published": "2026-12-09T07:49:16Z",
+      "published": "2026-12-09T12:59:53Z",
       "url": "https://www.espn.com/soccer/story/_/id/50683796/ranking-european-team-squad-depth-transfers",
       "image": "https://a.espncdn.com/photo/2026/1208/r1757174_1296x729_16-9.jpg",
       "titleZh": "欧洲顶级球队阵容深度排名：每个位置的头号球员是谁？"
@@ -52181,40 +52202,9 @@
       "url": "https://www.espn.com/soccer/story/_/id/50722967/man-united-rb-leipzig-live-champions-league-updates",
       "image": "https://a.espncdn.com/photo/2026/1208/r1757438_1296x729_16-9.jpg",
       "titleZh": "曼联 1-1 莱比锡：天降乌龙球让波切蒂诺无缘连胜——赛事回顾"
-    },
-    {
-      "title": "Man United arrive early for RB Leipzig match in response to fan protests",
-      "published": "2026-12-09T01:05:53Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50724003/man-united-rb-leipzig-champions-league-fan-protests-delay",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757362_1296x729_16-9.jpg",
-      "titleZh": "曼联为应对球迷抗议，提前抵达莱比锡红牛的比赛场地"
-    },
-    {
-      "title": "Man United's leaky defense strikes again in home draw with Leipzig",
-      "published": "2026-12-08T22:13:55Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401915371",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757453_1296x729_16-9.jpg",
-      "titleZh": "曼联防守漏洞再次显现，主场与莱比锡战平"
-    },
-    {
-      "title": "Man United fan group: No protest before Leipzig game",
-      "published": "2026-12-08T12:43:15Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50721399/man-united-fan-group-protest-leipzig",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756781_1296x729_16-9.jpg",
-      "titleZh": "曼联球迷团体：莱比锡比赛前不会抗议"
     }
   ],
   "transfers": [
-    {
-      "title": "Transfer rumors, news: Man United, Liverpool eye Spurs left back Destiny Udogie",
-      "published": "2026-12-09T08:36:03Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50729877/transfer-rumors-news-man-united-liverpool-spurs-udogie",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757612_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：曼联、利物浦盯上热刺左后卫德斯蒂尼·乌多吉",
-      "player": "",
-      "status": "推进中",
-      "statusType": "progress"
-    },
     {
       "title": "Transfer rumors, news: Man United, Chelsea keen on Como's Martin Baturina",
       "published": "2026-12-09T02:11:32Z",

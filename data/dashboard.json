@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:37:48.734Z",
+  "updatedAt": "2026-12-11T15:01:33.429Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -50656,7 +50656,7 @@
             ]
           }
         ],
-        "generatedAt": "2026-12-10T22:37:47.321Z"
+        "generatedAt": "2026-12-11T15:01:32.062Z"
       }
     },
     {
@@ -52120,6 +52120,13 @@
   ],
   "news": [
     {
+      "title": "Transfer rumors, news: Could Man United stop Rüdiger returning to Chelsea?",
+      "published": "2026-12-11T09:27:43Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger",
+      "image": "https://a.espncdn.com/photo/2026/1211/r1758582_1296x729_16-9.jpg",
+      "titleZh": "转会传闻、新闻：曼联能否阻止吕迪格重返切尔西？"
+    },
+    {
       "title": "Man United, Omar Berrada, Mauricio Pochettino must get January transfers right",
       "published": "2026-12-10T10:22:50Z",
       "url": "https://www.espn.com/soccer/story/_/id/50715981/man-united-january-transfers-mauricio-pochettino",
@@ -52195,32 +52202,25 @@
       "url": "https://www.espn.com/video/clip/_/id/50726144/man-united-draw-vs-rb-leipzig-very-positive-given-circumstances",
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/dm_261208_Pochettino_Man_United_draw_vs_RB_Leipzig_very_positive_given_the_circumstances/dm_261208_Pochettino_Man_United_draw_vs_RB_Leipzig_very_positive_given_the_circumstances.jpg",
       "titleZh": "波切蒂诺：考虑到各种情况，曼联与RB莱比锡的平局“非常积极”"
-    },
-    {
-      "title": "Transfer rumors, news: Man United, Chelsea keen on Como's Martin Baturina",
-      "published": "2026-12-09T02:11:32Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50720518/transfer-rumors-news-vinicius-junior-real-madrid-arsenal",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757474_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：曼联、切尔西对科莫的马丁·巴图里纳（Martin Baturina）很感兴趣"
     }
   ],
   "transfers": [
+    {
+      "title": "Transfer rumors, news: Could Man United stop Rüdiger returning to Chelsea?",
+      "published": "2026-12-11T09:27:43Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger",
+      "image": "https://a.espncdn.com/photo/2026/1211/r1758582_1296x729_16-9.jpg",
+      "titleZh": "转会传闻、新闻：曼联能否阻止吕迪格重返切尔西？",
+      "player": "",
+      "status": "推进中",
+      "statusType": "progress"
+    },
     {
       "title": "Man United, Omar Berrada, Mauricio Pochettino must get January transfers right",
       "published": "2026-12-10T10:22:50Z",
       "url": "https://www.espn.com/soccer/story/_/id/50715981/man-united-january-transfers-mauricio-pochettino",
       "image": "https://a.espncdn.com/photo/2026/1109/r1743466_1296x729_16-9.jpg",
       "titleZh": "曼联、奥马尔·贝拉达、毛里西奥·波切蒂诺必须在 1 月的转会期做出正确决策",
-      "player": "",
-      "status": "推进中",
-      "statusType": "progress"
-    },
-    {
-      "title": "Transfer rumors, news: Man United, Chelsea keen on Como's Martin Baturina",
-      "published": "2026-12-09T02:11:32Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50720518/transfer-rumors-news-vinicius-junior-real-madrid-arsenal",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757474_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：曼联、切尔西对科莫的马丁·巴图里纳（Martin Baturina）很感兴趣",
       "player": "",
       "status": "推进中",
       "statusType": "progress"

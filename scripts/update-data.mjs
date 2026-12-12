@@ -1,4 +1,5 @@
 import { readFile, writeFile } from 'node:fs/promises';
+import { preserveLeagueResults, reconcileLeagueSummary } from './league-summary.mjs';
 import { applyMatchDetails, matchSummaryUrl } from './match-details.mjs';
 import { applyAvailabilityOverrides, isPredictionEligible } from './player-availability.mjs';
 
@@ -14,7 +15,8 @@ const COMPETITIONS = [
   { key: 'club.friendly', name: '季前赛', group: 'friendly' }
 ];
 const endpoints = {
-  standings: `${base}/standings?season=${SEASON}`,
+  standings: `https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings?season=${SEASON}`,
+  leagueResults: `${base}/teams/${TEAM_ID}/schedule?season=${SEASON}`,
   championsStandings: 'https://site.api.espn.com/apis/v2/sports/soccer/uefa.champions/standings?season=2026',
   news: `${base}/news?team=${TEAM_ID}&limit=12`,
   roster: `${base}/teams/${TEAM_ID}/roster?season=${SEASON}`,
@@ -71,6 +73,13 @@ const SUPPLEMENTAL_PLAYERS = [
   { id:'fotmob-1372921', name:'Andrey Santos', jersey:'', position:'Midfielder', age:22, nationality:'Brazil', countryCode:'bra', statusType:'available', statusLabel:'新援可用', availabilityScore:88 },
   { id:'fotmob-163604', name:'Karl Darlow', jersey:'', position:'Goalkeeper', age:35, nationality:'Wales', countryCode:'wal', statusType:'available', statusLabel:'新援可用', availabilityScore:88 }
 ];
+function parseScore(value) {
+  if (value == null || (typeof value !== 'number' && typeof value !== 'string') ||
+      (typeof value === 'string' && value.trim() === '')) return null;
+  const score = Number(value);
+  return Number.isInteger(score) && score >= 0 ? score : null;
+}
+
 function parseFixtures(payload, competition) {
   return (payload.events || []).filter(event => event.competitions?.[0]?.competitors?.some(item => String(item.team?.id) === TEAM_ID)).map(event => {
     const comp = event.competitions?.[0] || {};
@@ -78,7 +87,7 @@ function parseFixtures(payload, competition) {
     const away = comp.competitors?.find(c => c.homeAway === 'away');
     if (!home || !away) return null;
     const status = comp.status?.type?.completed ? 'completed' : 'upcoming';
-    const team = c => { const name = c.team?.displayName || c.team?.name || '待定'; return { id: String(c.team?.id || ''), name, nameZh: TEAM_NAMES_ZH[name] || name, logo: c.team?.logo || logo(c.team?.id), score: status === 'completed' ? Number(c.score?.value ?? c.score ?? 0) : null }; };
+    const team = c => { const name = c.team?.displayName || c.team?.name || '待定'; return { id: String(c.team?.id || ''), name, nameZh: TEAM_NAMES_ZH[name] || name, logo: c.team?.logo || logo(c.team?.id), score: status === 'completed' ? parseScore(c.score?.value ?? c.score) : null }; };
     return { id: event.id, date: event.date, status, venue: comp.venue?.fullName || '', competition: competition.name, competitionKey: competition.key, competitionGroup: competition.group, home: team(home), away: team(away) };
   }).filter(Boolean).sort((a,b) => new Date(a.date) - new Date(b.date));
 }
@@ -90,46 +99,6 @@ function parseStandings(payload) {
     id: String(entry.team?.id || ''), name: entry.team?.displayName || entry.team?.name || '', nameZh: TEAM_NAMES_ZH[entry.team?.displayName || entry.team?.name] || entry.team?.displayName || entry.team?.name || '', logo: entry.team?.logos?.[0]?.href || logo(entry.team?.id),
     position: statValue(entry.stats, 'rank'), played: statValue(entry.stats, 'gamesPlayed'), wins: statValue(entry.stats, 'wins'), draws: statValue(entry.stats, 'ties'), losses: statValue(entry.stats, 'losses'), goalDifference: statValue(entry.stats, 'pointDifferential'), points: statValue(entry.stats, 'points')
   })).filter(t => t.name).sort((a,b) => a.position - b.position);
-}
-
-function buildStandingsFromScoreboard(payload) {
-  const table = new Map();
-  const rowFor = competitor => {
-    const id = String(competitor.team?.id || '');
-    if (!id) return null;
-    if (!table.has(id)) {
-      const name = competitor.team?.displayName || competitor.team?.name || '';
-      table.set(id, {
-        id, name, nameZh: TEAM_NAMES_ZH[name] || name,
-        logo: competitor.team?.logo || logo(id), played: 0, wins: 0, draws: 0,
-        losses: 0, goalsFor: 0, goalsAgainst: 0, goalDifference: 0, points: 0
-      });
-    }
-    return table.get(id);
-  };
-
-  for (const event of payload.events || []) {
-    const competition = event.competitions?.[0];
-    if (!competition?.status?.type?.completed) continue;
-    const home = competition.competitors?.find(item => item.homeAway === 'home');
-    const away = competition.competitors?.find(item => item.homeAway === 'away');
-    if (!home || !away) continue;
-    const homeRow = rowFor(home); const awayRow = rowFor(away);
-    if (!homeRow || !awayRow) continue;
-    const homeGoals = Number(home.score?.value ?? home.score ?? 0);
-    const awayGoals = Number(away.score?.value ?? away.score ?? 0);
-    homeRow.played += 1; awayRow.played += 1;
-    homeRow.goalsFor += homeGoals; homeRow.goalsAgainst += awayGoals;
-    awayRow.goalsFor += awayGoals; awayRow.goalsAgainst += homeGoals;
-    if (homeGoals > awayGoals) { homeRow.wins += 1; homeRow.points += 3; awayRow.losses += 1; }
-    else if (homeGoals < awayGoals) { awayRow.wins += 1; awayRow.points += 3; homeRow.losses += 1; }
-    else { homeRow.draws += 1; awayRow.draws += 1; homeRow.points += 1; awayRow.points += 1; }
-  }
-
-  return [...table.values()]
-    .map(row => ({ ...row, goalDifference: row.goalsFor - row.goalsAgainst }))
-    .sort((a, b) => b.points - a.points || b.goalDifference - a.goalDifference || b.goalsFor - a.goalsFor || a.name.localeCompare(b.name))
-    .map((row, index) => ({ ...row, position: index + 1 }));
 }
 
 function parseScorers(payload) {
@@ -370,19 +339,37 @@ function buildPredictions(roster, fixtures = []) {
 const previous = JSON.parse(await readFile(OUTPUT, 'utf8'));
 const range = '20260701-20270630';
 const competitionResults = await Promise.allSettled(COMPETITIONS.map(competition => get(`https://site.api.espn.com/apis/site/v2/sports/soccer/${competition.key}/scoreboard?dates=${range}&limit=1000`)));
-const results = await Promise.allSettled([get(endpoints.standings), get(endpoints.championsStandings), get(endpoints.news), get(endpoints.roster), get(endpoints.playerStats)]);
-const nextFixtures = competitionResults.flatMap((result, index) => result.status === 'fulfilled' ? parseFixtures(result.value, COMPETITIONS[index]) : []);
-const uniqueFixtures = [...new Map(nextFixtures.map(fixture => [fixture.id, fixture])).values()].sort((a,b) => new Date(a.date) - new Date(b.date));
+const results = await Promise.allSettled([get(endpoints.standings), get(endpoints.championsStandings), get(endpoints.news), get(endpoints.roster), get(endpoints.playerStats), get(endpoints.leagueResults)]);
+const nextFixtures = COMPETITIONS.flatMap((competition, index) => {
+  const result = competitionResults[index];
+  const parsed = result.status === 'fulfilled' ? parseFixtures(result.value, competition) : [];
+  return parsed.length ? parsed : (previous.fixtures || []).filter(fixture => fixture.competitionKey === competition.key);
+});
+const supplemental = results[5].status === 'fulfilled' ? results[5].value : null;
+const supplementalResults = Number(supplemental?.season?.year) === Number(SEASON)
+  ? parseFixtures(supplemental, COMPETITIONS[0]).filter(fixture => fixture.status === 'completed' &&
+    fixture.home.score !== null && fixture.away.score !== null)
+  : [];
+// The team endpoint can be results-only. Never let it replace the future schedule.
+const fixturesById = new Map(nextFixtures.map(fixture => [fixture.id, fixture]));
+for (const fixture of supplementalResults) {
+  const existing = fixturesById.get(fixture.id);
+  if (existing?.status === 'completed' && existing.home.score !== null && existing.away.score !== null) continue;
+  fixturesById.set(fixture.id, fixture);
+}
+const uniqueFixtures = [...fixturesById.values()].sort((a,b) => new Date(a.date) - new Date(b.date));
 const fixturesWithRecaps = await attachMatchDetails(uniqueFixtures, previous.fixtures || []);
 const nextStandings = results[0].status === 'fulfilled' ? parseStandings(results[0].value) : [];
-const computedLeagueStandings = competitionResults[0].status === 'fulfilled' ? buildStandingsFromScoreboard(competitionResults[0].value) : [];
 const nextChampionsStandings = results[1].status === 'fulfilled' ? parseStandings(results[1].value) : [];
 const nextNews = results[2].status === 'fulfilled' ? await parseNews(results[2].value, previous.news) : [];
 const rawNews = results[2].status === 'fulfilled' ? results[2].value.articles || [] : [];
 const nextRoster = results[3].status === 'fulfilled' ? parseRoster(results[3].value, rawNews) : [];
 const nextScorers = results[4].status === 'fulfilled' ? parseScorers(results[4].value) : [];
-const fixtures = fixturesWithRecaps.length ? fixturesWithRecaps : previous.fixtures;
-const standings = nextStandings.length ? nextStandings : (computedLeagueStandings.length ? computedLeagueStandings : previous.standings);
+const fixtures = preserveLeagueResults(fixturesWithRecaps.length ? fixturesWithRecaps : previous.fixtures, previous.fixtures);
+const { standings, standingsStatus, summary } = reconcileLeagueSummary(nextStandings, fixtures);
+if (standingsStatus === 'unverified') {
+  console.warn('Premier League standings not verified against completed Manchester United matches; omitting ranking.');
+}
 const championsStandings = nextChampionsStandings.length ? nextChampionsStandings : (previous.championsStandings || []);
 const news = nextNews.length ? nextNews : previous.news;
 const roster = applyAvailabilityOverrides(nextRoster.length ? nextRoster : (previous.roster || []));
@@ -390,14 +377,13 @@ const transfers = buildTransfers(news);
 const recapScorers = aggregateScorersFromFixtures(fixtures);
 const scorers = nextScorers.length ? nextScorers : (recapScorers.length ? recapScorers : (previous.scorers || []));
 const staff = [{
-  id: '13044', name: 'Michael Carrick', nameZh: '迈克尔·卡里克', role: '主教练', status: '已确认',
-  source: 'ESPN · 2026年6月', headshot: 'https://images.fotmob.com/image_resources/playerimages/34944.png'
+  id: 'mauricio-pochettino', name: 'Mauricio Pochettino', nameZh: '毛里西奥·波切蒂诺', role: '主教练', status: '已确认',
+  source: '曼联官网 · 2026年11月'
 }];
-const united = standings.find(team => team.id === TEAM_ID);
 const data = {
   updatedAt: new Date().toISOString(), season: '2026/27',
   statusMessage: fixtures.length ? `已同步 ${fixtures.length} 场全赛事赛程 · 含季前赛` : '26/27 赛程尚待数据源发布 · 每日自动检查更新',
-  summary: united ? { position: united.position, played: united.played, points: united.points, goalDifference: united.goalDifference } : previous.summary,
+  standingsStatus, summary,
   fixtures, standings, championsStandings, scorers, news, transfers, roster, staff,
   journalists: previous.journalists || [], journalistsUpdatedAt: previous.journalistsUpdatedAt || null,
   predictions: buildPredictions(roster, fixtures)

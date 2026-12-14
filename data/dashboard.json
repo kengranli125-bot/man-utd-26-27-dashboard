@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:30:13.830Z",
+  "updatedAt": "2026-12-14T13:59:44.099Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -52413,7 +52413,7 @@
             ]
           }
         ],
-        "generatedAt": "2026-12-13T21:30:12.585Z"
+        "generatedAt": "2026-12-14T13:59:42.380Z"
       }
     },
     {
@@ -53853,107 +53853,97 @@
   ],
   "news": [
     {
-      "title": "Man United relegation fears grow after disastrous loss to bottom club Crystal Palace",
-      "published": "2026-12-13T20:56:57Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50772220/man-united-crystal-palace-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1213/r1759552_1296x729_16-9.jpg",
-      "titleZh": "曼联在惨败垫底球队水晶宫后，保级压力与日俱增"
+      "title": "Thomas Frank warns Man United's Mauricio Pochettino 'it can take time' for things to improve",
+      "published": "2026-12-14T12:29:10Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50779132/thomas-frank-mauricio-pochettino-crystal-palace-manchester-united",
+      "image": "https://a.espncdn.com/photo/2026/1214/r1759861_1296x729_16-9.jpg",
+      "titleZh": "托马斯·弗兰克警告曼联的毛里西奥·波切蒂诺：“情况好转可能需要时间。”"
     },
     {
-      "title": "Crystal Palace vs. Man United LIVE: Premier League updates, score and commentary",
-      "published": "2026-12-13T20:56:09Z",
+      "title": "January transfers to watch: Foden, Cherki due Man City exit? Balogun to Man United?",
+      "published": "2026-12-14T11:17:38Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee",
+      "image": "https://a.espncdn.com/photo/2026/1214/r1759848_1296x729_16-9.jpg",
+      "titleZh": "值得关注的1月转会：福登、切尔基将离开曼城？巴洛贡将加盟曼联？"
+    },
+    {
+      "title": "How bad are Man United? The damning stats after Crystal Palace defeat",
+      "published": "2026-12-14T07:22:36Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50772793/man-united-stats-crystal-palace-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1213/r1759653_594x334_16-9.jpg",
+      "titleZh": "曼联到底有多糟糕？输给水晶宫后的惨淡数据"
+    },
+    {
+      "title": "Man United's Pochettino defends Heaven decision: Doctors said 'no concussion'",
+      "published": "2026-12-14T00:05:43Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50775042/pochettino-man-united-heaven-concussion",
+      "image": "https://a.espncdn.com/photo/2026/1213/r1759673_594x334_16-9.jpg",
+      "titleZh": "曼联的波切蒂诺为埃文的决定辩护：医生说“没有脑震荡”"
+    },
+    {
+      "title": "Ogden rips into Joshua Zirkzee after another blank for Man United",
+      "published": "2026-12-14T09:11:40Z",
+      "url": "https://www.espn.com/video/clip/_/id/50774709/ogden-rips-joshua-zirkzee-another-blank-man-united",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_Ogden_rips_into_Joshua_Zirkzee_after_another_blank_for_Man_United/dm_261213_Ogden_rips_into_Joshua_Zirkzee_after_another_blank_for_Man_United.jpg",
+      "titleZh": "奥格登在曼联再次颗粒无收后痛批约书亚·齐尔克泽"
+    },
+    {
+      "title": "Man United's crisis deepens in 2-1 loss to Crystal Palace",
+      "published": "2026-12-13T23:12:52Z",
+      "url": "https://www.espn.com/video/clip/_/id/50774461/man-united-crisis-deepens-2-1-loss-crystal-palace",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_EPL_Highlight_Man_Uniteds_crisis_deepens_in_21_loss_to_Crystal_Palace_20261214_AUS_ONLY/dm_261213_EPL_Highlight_Man_Uniteds_crisis_deepens_in_21_loss_to_Crystal_Palace_20261214_AUS_ONLY.jpg",
+      "titleZh": "曼联在以 1:2 输给水晶宫后，危机加深"
+    },
+    {
+      "title": "Pochettino: Something needs to change when you are 19th in the table",
+      "published": "2026-12-13T23:04:39Z",
+      "url": "https://www.espn.com/video/clip/_/id/50774352/needs-change-19th-table",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_Pochettino_Something_needs_to_change_when_you_are_19th_in_the_table/dm_261213_Pochettino_Something_needs_to_change_when_you_are_19th_in_the_table.jpg",
+      "titleZh": "波切蒂诺：当球队排名联赛第19时，就必须做出改变"
+    },
+    {
+      "title": "If Man United keep defending this way, relegation from Premier League is certain",
+      "published": "2026-12-13T22:50:38Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50771893/man-united-defense-relegation-premier-league-stats-analysis",
+      "image": "https://a.espncdn.com/photo/2026/1213/r1759565_1296x729_16-9.jpg",
+      "titleZh": "如果曼联继续这样防守，降级出英超是板上钉钉的事。"
+    },
+    {
+      "title": "Leboeuf: Manchester United made Crystal Palace look like Barcelona",
+      "published": "2026-12-13T22:31:54Z",
+      "url": "https://www.espn.com/video/clip/_/id/50773904/manchester-united-made-crystal-palace-look-barcelona",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_Leboeuf_Manchester_United_made_Crystal_Palace_look_like_Barcelona/dm_261213_Leboeuf_Manchester_United_made_Crystal_Palace_look_like_Barcelona.jpg",
+      "titleZh": "勒伯夫：曼联让水晶宫看起来像巴塞罗那"
+    },
+    {
+      "title": "Crystal Palace 2-1 Man United: Wasteful visitors fail to climb out of drop zone - as it happened",
+      "published": "2026-12-13T21:48:27Z",
       "url": "https://www.espn.com/soccer/story/_/id/50770677/crystal-palace-man-united-premier-league-updates-score-result-commentary",
-      "image": "https://a.espncdn.com/photo/2026/1213/r1759553_1296x729_16-9.jpg",
+      "image": "https://a.espncdn.com/photo/2026/1213/r1759580_1296x729_16-9.jpg",
       "titleZh": "水晶宫对曼联直播：英超联赛最新消息、比分和解说"
     },
     {
-      "title": "Crystal Palace vs. Man United team news, injury updates",
-      "published": "2026-12-13T16:36:03Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50751629/crystal-palace-vs-manchester-united-team-news-injury-updates",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757411_608x342_16-9.jpg",
-      "titleZh": "水晶宫对曼联球队消息、伤病情况更新"
+      "title": "Man United crisis deepens further after loss to bottom club Crystal Palace",
+      "published": "2026-12-13T21:13:39Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879207",
+      "image": "https://a.espncdn.com/photo/2026/1213/r1759506_1296x729_16-9.jpg",
+      "titleZh": "曼联在输给垫底球队水晶宫后，危机进一步加深"
     },
     {
-      "title": "Mauricio Pochettino 'open' to helping Man United appoint new director of football",
-      "published": "2026-12-12T13:19:36Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50759917/mauricio-pochettino-man-united-director-football",
-      "image": "https://a.espncdn.com/photo/2026/1122/r1749616_1296x729_16-9.jpg",
-      "titleZh": "毛里西奥·波切蒂诺“愿意”帮助曼联任命新任足球总监"
-    },
-    {
-      "title": "Luke Littler plays Keep or Transfer with Man United's squad",
-      "published": "2026-12-11T19:17:35Z",
-      "url": "https://www.espn.com/video/clip/_/id/50753841/luke-littler-plays-keep-transfer-man-united-squad",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/dm_261211_COM_MISC_Feature_Luke_Littler_plays_Keep_or_Transfer_with_Man_Uniteds_squad_20261211_GLOBAL/dm_261211_COM_MISC_Feature_Luke_Littler_plays_Keep_or_Transfer_with_Man_Uniteds_squad_20261211_GLOBAL.jpg",
-      "titleZh": "卢克·利特勒玩曼联阵容的“留队或转会”游戏"
-    },
-    {
-      "title": "Coventry to submit dossier to Premier League over Man United kickoff delay",
-      "published": "2026-12-11T17:13:50Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50752710/frank-lampard-coventry-manchester-united-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1119/r1748005_1296x729_16-9.jpg",
-      "titleZh": "考文垂将就曼联开球延迟一事向英超联赛提交材料"
-    },
-    {
-      "title": "Mauricio Pochettino warns injured Man United player: Miss a meeting, buy me dinner",
-      "published": "2026-12-11T15:10:33Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50751964/mauricio-pochettino-man-united-dinner-meeting",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755972_1296x729_16-9.jpg",
-      "titleZh": "毛里西奥·波切蒂诺警告受伤的曼联球员：错过一次会议，就请我吃晚饭"
-    },
-    {
-      "title": "Man United, Omar Berrada, Mauricio Pochettino must get January transfers right",
-      "published": "2026-12-10T10:22:50Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50715981/man-united-january-transfers-mauricio-pochettino",
-      "image": "https://a.espncdn.com/photo/2026/1109/r1743466_1296x729_16-9.jpg",
-      "titleZh": "曼联、奥马尔·贝拉达、毛里西奥·波切蒂诺必须在 1 月的转会期做出正确决策"
-    },
-    {
-      "title": "How teams can qualify for 2026-27 Champions League knockout rounds",
-      "published": "2026-12-10T01:26:35Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50722930/2026-27-champions-league-knockout-rounds-qualifying-teams",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757918_1296x729_16-9.jpg",
-      "titleZh": "各球队如何晋级 2026-27 赛季欧冠淘汰赛"
-    },
-    {
-      "title": "Transfer rumors, news: Ollie Watkins to make Premier League return?",
-      "published": "2026-12-09T22:26:35Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50729877/transfer-rumors-news-man-united-liverpool-spurs-udogie",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757907_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：曼联、利物浦盯上热刺左后卫德斯蒂尼·乌多吉"
-    },
-    {
-      "title": "Klinsmann: Every game is a step closer for Pochettino at Manchester United",
-      "published": "2026-12-09T12:24:55Z",
-      "url": "https://www.espn.com/video/clip/_/id/50731019/every-game-step-closer-pochettino-manchester-united",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_Klinsmann_Every_game_is_a_step_closer_for_Pochettino_at_Manchester_United/dm_261209_Klinsmann_Every_game_is_a_step_closer_for_Pochettino_at_Manchester_United.jpg",
-      "titleZh": "克林斯曼：对于波切蒂诺来说，每场比赛都让他离曼联更近一步"
-    },
-    {
-      "title": "Matthijs de Ligt: Mauricio Pochettino 'not a magician,' needs time",
-      "published": "2026-12-09T12:00:35Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50730579/matthijs-de-ligt-mauricio-pochettino-manchester-united",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757631_1296x729_16-9.jpg",
-      "titleZh": "马泰斯·德利赫特：毛里西奥·波切蒂诺“不是魔术师”，需要时间"
+      "title": "Man United relegation fears grow after disastrous loss to bottom club Crystal Palace",
+      "published": "2026-12-13T21:45:54Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50772220/man-united-crystal-palace-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1213/r1759552_1296x729_16-9.jpg",
+      "titleZh": "曼联在惨败垫底球队水晶宫后，保级压力与日俱增"
     }
   ],
   "transfers": [
     {
-      "title": "Luke Littler plays Keep or Transfer with Man United's squad",
-      "published": "2026-12-11T19:17:35Z",
-      "url": "https://www.espn.com/video/clip/_/id/50753841/luke-littler-plays-keep-transfer-man-united-squad",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/dm_261211_COM_MISC_Feature_Luke_Littler_plays_Keep_or_Transfer_with_Man_Uniteds_squad_20261211_GLOBAL/dm_261211_COM_MISC_Feature_Luke_Littler_plays_Keep_or_Transfer_with_Man_Uniteds_squad_20261211_GLOBAL.jpg",
-      "titleZh": "卢克·利特勒玩曼联阵容的“留队或转会”游戏",
-      "player": "",
-      "status": "推进中",
-      "statusType": "progress"
-    },
-    {
-      "title": "Man United, Omar Berrada, Mauricio Pochettino must get January transfers right",
-      "published": "2026-12-10T10:22:50Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50715981/man-united-january-transfers-mauricio-pochettino",
-      "image": "https://a.espncdn.com/photo/2026/1109/r1743466_1296x729_16-9.jpg",
-      "titleZh": "曼联、奥马尔·贝拉达、毛里西奥·波切蒂诺必须在 1 月的转会期做出正确决策",
+      "title": "January transfers to watch: Foden, Cherki due Man City exit? Balogun to Man United?",
+      "published": "2026-12-14T11:17:38Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee",
+      "image": "https://a.espncdn.com/photo/2026/1214/r1759848_1296x729_16-9.jpg",
+      "titleZh": "值得关注的1月转会：福登、切尔基将离开曼城？巴洛贡将加盟曼联？",
       "player": "",
       "status": "推进中",
       "statusType": "progress"
@@ -54024,9 +54014,9 @@
       "nationalityZh": "北爱尔兰",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/nir.png",
       "headshot": "",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
     },
     {
       "id": "238902",

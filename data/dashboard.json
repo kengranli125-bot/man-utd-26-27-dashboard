@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T13:59:44.099Z",
+  "updatedAt": "2026-12-15T13:54:08.672Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -52413,7 +52413,7 @@
             ]
           }
         ],
-        "generatedAt": "2026-12-14T13:59:42.380Z"
+        "generatedAt": "2026-12-15T13:54:06.929Z"
       }
     },
     {
@@ -53084,11 +53084,24 @@
       "points": 25
     },
     {
+      "id": "306",
+      "name": "Hull City",
+      "nameZh": "赫尔城",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+      "position": 6,
+      "played": 15,
+      "wins": 6,
+      "draws": 6,
+      "losses": 3,
+      "goalDifference": 7,
+      "points": 24
+    },
+    {
       "id": "357",
       "name": "Leeds United",
       "nameZh": "利兹联",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-      "position": 6,
+      "position": 7,
       "played": 15,
       "wins": 6,
       "draws": 6,
@@ -53101,7 +53114,7 @@
       "name": "Chelsea",
       "nameZh": "切尔西",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-      "position": 7,
+      "position": 8,
       "played": 15,
       "wins": 7,
       "draws": 2,
@@ -53114,7 +53127,7 @@
       "name": "Aston Villa",
       "nameZh": "阿斯顿维拉",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-      "position": 8,
+      "position": 9,
       "played": 15,
       "wins": 5,
       "draws": 7,
@@ -53127,7 +53140,7 @@
       "name": "Newcastle United",
       "nameZh": "纽卡斯尔联",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-      "position": 9,
+      "position": 10,
       "played": 15,
       "wins": 6,
       "draws": 4,
@@ -53140,7 +53153,7 @@
       "name": "AFC Bournemouth",
       "nameZh": "伯恩茅斯",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-      "position": 10,
+      "position": 11,
       "played": 15,
       "wins": 6,
       "draws": 4,
@@ -53149,29 +53162,16 @@
       "points": 22
     },
     {
-      "id": "306",
-      "name": "Hull City",
-      "nameZh": "赫尔城",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-      "position": 11,
-      "played": 14,
-      "wins": 5,
-      "draws": 6,
-      "losses": 3,
-      "goalDifference": 5,
-      "points": 21
-    },
-    {
       "id": "367",
       "name": "Tottenham Hotspur",
       "nameZh": "托特纳姆热刺",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
       "position": 12,
-      "played": 14,
+      "played": 15,
       "wins": 5,
       "draws": 5,
-      "losses": 4,
-      "goalDifference": 3,
+      "losses": 5,
+      "goalDifference": 1,
       "points": 20
     },
     {
@@ -53853,15 +53853,57 @@
   ],
   "news": [
     {
+      "title": "'An embarrassment': Wayne Rooney rips into Man United, Bruno Fernandes a 'liability'",
+      "published": "2026-12-15T11:28:31Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50788015/wayne-rooney-man-united-bruno-fernandes",
+      "image": "https://a.espncdn.com/photo/2026/1215/r1760251_1296x729_16-9.jpg",
+      "titleZh": "“令人尴尬”：韦恩·鲁尼痛批曼联，布鲁诺·费尔南德斯是“累赘”"
+    },
+    {
+      "title": "Are Man United's players mentally prepared for a relegation battle?",
+      "published": "2026-12-14T23:29:28Z",
+      "url": "https://www.espn.com/video/clip/_/id/50783884/are-man-united-players-mentally-prepared-relegation-battle",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/dm_261214_COM_SOC_ANALYSIS_Are_Man_Uniteds_players_mentally_prepared_for_a_relegation_battle_2026_12_14/dm_261214_COM_SOC_ANALYSIS_Are_Man_Uniteds_players_mentally_prepared_for_a_relegation_battle_2026_12_14.jpg",
+      "titleZh": "曼联的球员在心理上是否已做好准备迎接保级大战？"
+    },
+    {
+      "title": "Ogden: Man United risk relegation without January signings",
+      "published": "2026-12-14T23:28:32Z",
+      "url": "https://www.espn.com/video/clip/_/id/50783860/man-united-risk-relegation-january-signings",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/dm_261214_COM_SOC_ANALYSIS_Ogden_Man_United_risk_relegation_without_January_signings_2026_12_14/dm_261214_COM_SOC_ANALYSIS_Ogden_Man_United_risk_relegation_without_January_signings_2026_12_14.jpg",
+      "titleZh": "奥格登：曼联若在1月转会窗不签新援，将面临降级风险"
+    },
+    {
+      "title": "Man United fan group wants halt on new stadium plans amid 'breakdown in trust'",
+      "published": "2026-12-14T19:52:31Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50780463/man-united-fan-group-halt-new-plans",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757607_1296x729_16-9.jpg",
+      "titleZh": "曼联球迷团体希望在“信任破裂”之际暂停新球场计划"
+    },
+    {
+      "title": "Manchester United's relegation isn't certain ... yet. Plus: Lazio win Rome derby",
+      "published": "2026-12-14T14:20:58Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50776692/man-united-relegation-premier-league-chelsea-man-city",
+      "image": "https://a.espncdn.com/photo/2026/1214/r1759784_1296x729_16-9.jpg",
+      "titleZh": "曼联的降级还不是板上钉钉……至少目前还不是。此外：拉齐奥赢得罗马德比"
+    },
+    {
+      "title": "Mauricio Pochettino considering double training sessions for Man United",
+      "published": "2026-12-14T14:30:59Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50779420/mauricio-pochettino-double-training-sessions-manchester-united",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757438_1296x729_16-9.jpg",
+      "titleZh": "毛里西奥·波切蒂诺正在考虑为曼联安排双重训练课"
+    },
+    {
       "title": "Thomas Frank warns Man United's Mauricio Pochettino 'it can take time' for things to improve",
-      "published": "2026-12-14T12:29:10Z",
+      "published": "2026-12-14T13:22:25Z",
       "url": "https://www.espn.com/soccer/story/_/id/50779132/thomas-frank-mauricio-pochettino-crystal-palace-manchester-united",
       "image": "https://a.espncdn.com/photo/2026/1214/r1759861_1296x729_16-9.jpg",
       "titleZh": "托马斯·弗兰克警告曼联的毛里西奥·波切蒂诺：“情况好转可能需要时间。”"
     },
     {
-      "title": "January transfers to watch: Foden, Cherki due Man City exit? Balogun to Man United?",
-      "published": "2026-12-14T11:17:38Z",
+      "title": "January transfers to watch: Foden, Cherki due for Man City exit? Balogun to Man United?",
+      "published": "2026-12-14T13:55:36Z",
       "url": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee",
       "image": "https://a.espncdn.com/photo/2026/1214/r1759848_1296x729_16-9.jpg",
       "titleZh": "值得关注的1月转会：福登、切尔基将离开曼城？巴洛贡将加盟曼联？"
@@ -53893,54 +53935,22 @@
       "url": "https://www.espn.com/video/clip/_/id/50774461/man-united-crisis-deepens-2-1-loss-crystal-palace",
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_EPL_Highlight_Man_Uniteds_crisis_deepens_in_21_loss_to_Crystal_Palace_20261214_AUS_ONLY/dm_261213_EPL_Highlight_Man_Uniteds_crisis_deepens_in_21_loss_to_Crystal_Palace_20261214_AUS_ONLY.jpg",
       "titleZh": "曼联在以 1:2 输给水晶宫后，危机加深"
-    },
-    {
-      "title": "Pochettino: Something needs to change when you are 19th in the table",
-      "published": "2026-12-13T23:04:39Z",
-      "url": "https://www.espn.com/video/clip/_/id/50774352/needs-change-19th-table",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_Pochettino_Something_needs_to_change_when_you_are_19th_in_the_table/dm_261213_Pochettino_Something_needs_to_change_when_you_are_19th_in_the_table.jpg",
-      "titleZh": "波切蒂诺：当球队排名联赛第19时，就必须做出改变"
-    },
-    {
-      "title": "If Man United keep defending this way, relegation from Premier League is certain",
-      "published": "2026-12-13T22:50:38Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50771893/man-united-defense-relegation-premier-league-stats-analysis",
-      "image": "https://a.espncdn.com/photo/2026/1213/r1759565_1296x729_16-9.jpg",
-      "titleZh": "如果曼联继续这样防守，降级出英超是板上钉钉的事。"
-    },
-    {
-      "title": "Leboeuf: Manchester United made Crystal Palace look like Barcelona",
-      "published": "2026-12-13T22:31:54Z",
-      "url": "https://www.espn.com/video/clip/_/id/50773904/manchester-united-made-crystal-palace-look-barcelona",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_Leboeuf_Manchester_United_made_Crystal_Palace_look_like_Barcelona/dm_261213_Leboeuf_Manchester_United_made_Crystal_Palace_look_like_Barcelona.jpg",
-      "titleZh": "勒伯夫：曼联让水晶宫看起来像巴塞罗那"
-    },
-    {
-      "title": "Crystal Palace 2-1 Man United: Wasteful visitors fail to climb out of drop zone - as it happened",
-      "published": "2026-12-13T21:48:27Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50770677/crystal-palace-man-united-premier-league-updates-score-result-commentary",
-      "image": "https://a.espncdn.com/photo/2026/1213/r1759580_1296x729_16-9.jpg",
-      "titleZh": "水晶宫对曼联直播：英超联赛最新消息、比分和解说"
-    },
-    {
-      "title": "Man United crisis deepens further after loss to bottom club Crystal Palace",
-      "published": "2026-12-13T21:13:39Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879207",
-      "image": "https://a.espncdn.com/photo/2026/1213/r1759506_1296x729_16-9.jpg",
-      "titleZh": "曼联在输给垫底球队水晶宫后，危机进一步加深"
-    },
-    {
-      "title": "Man United relegation fears grow after disastrous loss to bottom club Crystal Palace",
-      "published": "2026-12-13T21:45:54Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50772220/man-united-crystal-palace-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1213/r1759552_1296x729_16-9.jpg",
-      "titleZh": "曼联在惨败垫底球队水晶宫后，保级压力与日俱增"
     }
   ],
   "transfers": [
     {
-      "title": "January transfers to watch: Foden, Cherki due Man City exit? Balogun to Man United?",
-      "published": "2026-12-14T11:17:38Z",
+      "title": "Ogden: Man United risk relegation without January signings",
+      "published": "2026-12-14T23:28:32Z",
+      "url": "https://www.espn.com/video/clip/_/id/50783860/man-united-risk-relegation-january-signings",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/dm_261214_COM_SOC_ANALYSIS_Ogden_Man_United_risk_relegation_without_January_signings_2026_12_14/dm_261214_COM_SOC_ANALYSIS_Ogden_Man_United_risk_relegation_without_January_signings_2026_12_14.jpg",
+      "titleZh": "奥格登：曼联若在1月转会窗不签新援，将面临降级风险",
+      "player": "",
+      "status": "已完成",
+      "statusType": "done"
+    },
+    {
+      "title": "January transfers to watch: Foden, Cherki due for Man City exit? Balogun to Man United?",
+      "published": "2026-12-14T13:55:36Z",
       "url": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee",
       "image": "https://a.espncdn.com/photo/2026/1214/r1759848_1296x729_16-9.jpg",
       "titleZh": "值得关注的1月转会：福登、切尔基将离开曼城？巴洛贡将加盟曼联？",

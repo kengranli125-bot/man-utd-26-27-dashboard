@@ -54583,6 +54583,54 @@
   ],
   "journalists": [
     {
+      "id": "Laurie Whitwell:CBMirAFBVV95cUxPMk5iamZYakQ4bWxBR2RrenNkMHZITlFsNWtsVTNBaEFMbi1kRDA2SElhMVVHRW4wa242WHpjRjI1S2NLRzFQNVZoc1d5TXQyMkdFb2gyUW9xRVJzdjZQUy1WZmxpRGFZWDIwdnNyYUIxMncxTVlURWpQWGFFZzRQN016VU80c3lfTUZFTEJsOHZyTjVuc3l1VFhNWUZ6dzdGOEozaUNVTnBIOTFR",
+      "reporter": "Laurie Whitwell",
+      "reporterZh": "劳里·惠特韦尔",
+      "reporterOutlet": "The Athletic 曼联跟队",
+      "source": "The New York Times",
+      "tier": 1,
+      "title": "Inside Man Utd’s annual staff meeting: Berrada channeling Churchill, pin badges and pay concerns",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMk5iamZYakQ4bWxBR2RrenNkMHZITlFsNWtsVTNBaEFMbi1kRDA2SElhMVVHRW4wa242WHpjRjI1S2NLRzFQNVZoc1d5TXQyMkdFb2gyUW9xRVJzdjZQUy1WZmxpRGFZWDIwdnNyYUIxMncxTVlURWpQWGFFZzRQN016VU80c3lfTUZFTEJsOHZyTjVuc3l1VFhNWUZ6dzdGOEozaUNVTnBIOTFR?oc=5",
+      "published": "2026-12-16T13:15:57.000Z",
+      "titleZh": "曼联年度员工大会内幕：贝拉达模仿丘吉尔、徽章和薪酬问题"
+    },
+    {
+      "id": "Carl Anka:CBMimAFBVV95cUxPa0F4WHVQTkhEQjViS2cwZFpqNXV3djZ4Wm5LOTRNYUE0YVFkbkRSaVg3eHZSY3ByTU5WTURFNE55NmNEZVBtWk9LLWs0ZUF6dlAxSXlZaUhRdjl2T3RRNXZxYWVrN19CSERfS3NYT1lwVFRWQjVxWXVpMGl2LXJDSkZfTXJZWWhjaGpOQ0lNNEI0U3VBYkVYTw",
+      "reporter": "Carl Anka",
+      "reporterZh": "卡尔·安卡",
+      "reporterOutlet": "The Athletic",
+      "source": "The New York Times",
+      "tier": 2,
+      "title": "Wayne Rooney is right: Manchester United are asking too much of their full-backs",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa0F4WHVQTkhEQjViS2cwZFpqNXV3djZ4Wm5LOTRNYUE0YVFkbkRSaVg3eHZSY3ByTU5WTURFNE55NmNEZVBtWk9LLWs0ZUF6dlAxSXlZaUhRdjl2T3RRNXZxYWVrN19CSERfS3NYT1lwVFRWQjVxWXVpMGl2LXJDSkZfTXJZWWhjaGpOQ0lNNEI0U3VBYkVYTw?oc=5",
+      "published": "2026-12-16T13:11:14.000Z",
+      "titleZh": "韦恩·鲁尼说得对：曼联对边后卫的要求太高了"
+    },
+    {
+      "id": "David Ornstein:CBMikwFBVV95cUxOSHJLQkdXdFhnSlJQYXEzRzNvOUlpWFg3TFVhY1BJejg4dWlUdnVNTW0tQkk3c3lBc0hhZnlzZURzdkNBRXFvY1huc1JremtYNW5jbEE2NFkyTU0wR3N4aWpFS2lWZXZfd3h6eHJwcS03b29IY3Z3c2hxYXFhRVExenAxY2Q2bF82TTU0Y05JZWR2VWM",
+      "reporter": "David Ornstein",
+      "reporterZh": "大卫·奥恩斯坦",
+      "reporterOutlet": "The Athletic",
+      "source": "TEAMtalk",
+      "tier": 1,
+      "title": "Arsenal: Ornstein reveals what he’s ‘hearing’ on Kai Havertz joining Bayern Munich",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSHJLQkdXdFhnSlJQYXEzRzNvOUlpWFg3TFVhY1BJejg4dWlUdnVNTW0tQkk3c3lBc0hhZnlzZURzdkNBRXFvY1huc1JremtYNW5jbEE2NFkyTU0wR3N4aWpFS2lWZXZfd3h6eHJwcS03b29IY3Z3c2hxYXFhRVExenAxY2Q2bF82TTU0Y05JZWR2VWM?oc=5",
+      "published": "2026-12-16T10:42:13.000Z",
+      "titleZh": "阿森纳：奥恩斯坦透露了他“听闻”的关于凯·哈弗茨加盟拜仁慕尼黑的消息"
+    },
+    {
+      "id": "Fabrizio Romano:CBMiuwFBVV95cUxQWGI0Ymp5MTM3dzZRQWZZd2ZwUXp1S25CdWtYSlBBX3o5QmxKN3hQQnNzQjdEZmY1enlmcDR1OHgzWmtvUXpXTElqdllMYXIybTJnNjI0RTFKX0dOOE5uNjFaUE1GbGRNNXFTZ0lFVVkybmhYTEp6czBia0ZpdVNuQ0dNVnlYUUpXZDZNQlZvd2tXdTFpUEtXeWs3alpDM2N0SlZ6ZnNvN0w2b1BaYVd1Q2Z5TGF5Y1lLaG53",
+      "reporter": "Fabrizio Romano",
+      "reporterZh": "法布里齐奥·罗马诺",
+      "reporterOutlet": "国际转会记者",
+      "source": "TEAMtalk",
+      "tier": 1,
+      "title": "Man Utd: Romano confirms January budget with irrelevant star’s sale now key",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWGI0Ymp5MTM3dzZRQWZZd2ZwUXp1S25CdWtYSlBBX3o5QmxKN3hQQnNzQjdEZmY1enlmcDR1OHgzWmtvUXpXTElqdllMYXIybTJnNjI0RTFKX0dOOE5uNjFaUE1GbGRNNXFTZ0lFVVkybmhYTEp6czBia0ZpdVNuQ0dNVnlYUUpXZDZNQlZvd2tXdTFpUEtXeWs3alpDM2N0SlZ6ZnNvN0w2b1BaYVd1Q2Z5TGF5Y1lLaG53?oc=5",
+      "published": "2026-12-16T08:53:15.000Z",
+      "titleZh": "曼联：罗马诺确认1月预算，目前关键在于出售无关紧要的明星球员"
+    },
+    {
       "id": "David Ornstein:CBMikAFBVV95cUxPUzNyY3VYU1pBajBQem5heGxaMkFvakhxOHJjWHNOUTNVV05WaWhJeExGb2JPVjFrQmZSYmVtT2VVaUlhMFc0YmcwcFNvWk91NzExWnd6VXpQTXRUZmRsN29fX1BZY2g5Z3dxc1N4ZEpxQ2tzX3p4YzBNY2FBR1JOaDNGRnlsWElEV3R6MDBpZjE",
       "reporter": "David Ornstein",
       "reporterZh": "大卫·奥恩斯坦",
@@ -54605,6 +54653,18 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWEzVWVuNkhTWmJfa1B5bEVOOUYxbzVsNloxRjRPVlRGQ00wUDMxYXZvdWk3RDRqWGdERG5FOHpoVzZKVFJ4RjF1R0ZmUWdQTW5QMlNRR0ppOFFIT2dqQmlxaDE5aHlHaVdvWTFtYjJpLXFWUmc5dFlFTnlpdThRZ3lQR3gtdzNKak9fTzc2UjB2M2hKSm50dFF1eTF3WUlTOEZvbnNZVDI?oc=5",
       "published": "2026-12-15T17:00:46.000Z",
       "titleZh": "揭秘：曼联转会峰会以及哈弗茨为何不予理会"
+    },
+    {
+      "id": "David Ornstein:CBMivAFBVV95cUxOV2Z5LUd4M2x0QXg5RHREU2czU3NqXzZMUHE1UEpXektZY3pXVXhMRkZiRTRQeUpBYVBDYUp6cExSWk5scmJIUTQtc0tzUjdwLTg4UWVMWDFTMEl0NGRreEJvQjEzVnlOYndhc0ctamVjNmhEN1J1bnJ5M0doVXZBNGpab3VRaklrYm1BZkpYZ3JfQ0JXZVFlcnBOWUJOa241bjNESFFIRlVodS1STlFrSmVmb3lOTURneGhncg",
+      "reporter": "David Ornstein",
+      "reporterZh": "大卫·奥恩斯坦",
+      "reporterOutlet": "The Athletic",
+      "source": "The New York Times",
+      "tier": 1,
+      "title": "Does the new-manager bounce still exist or is it becoming harder to take over a team mid-season? - The Athletic",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV2Z5LUd4M2x0QXg5RHREU2czU3NqXzZMUHE1UEpXektZY3pXVXhMRkZiRTRQeUpBYVBDYUp6cExSWk5scmJIUTQtc0tzUjdwLTg4UWVMWDFTMEl0NGRreEJvQjEzVnlOYndhc0ctamVjNmhEN1J1bnJ5M0doVXZBNGpab3VRaklrYm1BZkpYZ3JfQ0JXZVFlcnBOWUJOa241bjNESFFIRlVodS1STlFrSmVmb3lOTURneGhncg?oc=5",
+      "published": "2026-12-15T05:08:00.000Z",
+      "titleZh": "新任主教练的“蜜月期”是否仍然存在，还是说在中赛季接手一支球队变得更加困难了？- The Athletic"
     },
     {
       "id": "Carl Anka:CBMirAFBVV95cUxPOW1WV29oYmNJNG1CN1FyVk5tV2VCRzV0aHc5STFKRGRhS1pGNjVhazlGSURqMjlmUWk4MDJkZm5raGtoRTVOQUI1T3B1UDlXeExBY0dQZjN2bUludEQ0VnV4d2x6YVVCcW00WmpSQUptX0NNOXB0dlhvRy1kMmEzS01MTEIyUXlDVXZEVlRWZVVyLVhISHZmaEY1T2ZIZy1jczdrNWpGcURzVVdF",
@@ -54691,6 +54751,18 @@
       "titleZh": "曼联降级的阴影越来越近"
     },
     {
+      "id": "Rob Dawson:CBMiqwFBVV95cUxNTk9maEp5RVZRa3dtLTNvLWp5TTR4cENMY1lxYzIxVFptU09La0FDai1tR1Q2TnNHa2R4SDZSNUdMakR1alBVTjJkLTcwR3N4Sm93cURsWXRqNWF2cnRfemxuS0xkTmZKSldCZG5aVTlEUzdVb1NncWRMZjZDRmZVVjU3aEpJZnV3MGEyWFBTWUNScngzeG9nMWZGMGJ6T2RiX0NKQW5IMXRzdEU",
+      "reporter": "Rob Dawson",
+      "reporterZh": "罗布·道森",
+      "reporterOutlet": "ESPN 曼联跟队",
+      "source": "ESPN",
+      "tier": 1,
+      "title": "If Man United keep defending this way, relegation from Premier League is certain",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTk9maEp5RVZRa3dtLTNvLWp5TTR4cENMY1lxYzIxVFptU09La0FDai1tR1Q2TnNHa2R4SDZSNUdMakR1alBVTjJkLTcwR3N4Sm93cURsWXRqNWF2cnRfemxuS0xkTmZKSldCZG5aVTlEUzdVb1NncWRMZjZDRmZVVjU3aEpJZnV3MGEyWFBTWUNScngzeG9nMWZGMGJ6T2RiX0NKQW5IMXRzdEU?oc=5",
+      "published": "2026-12-13T22:45:00.000Z",
+      "titleZh": "如果曼联继续这样防守，降级出英超是板上钉钉的事。"
+    },
+    {
       "id": "Carl Anka:CBMivwFBVV95cUxNR2dYN0Fqb3NjSm55RU1PMjE1dWoweTF3amR4akVfbUh4UmNvYzJhU0JoS0FwYkhPWmU2aE5yS0lhZTJDbGxZYTVFcC1GN0ZPa3BHMmcxOWlXWk1iMlNsSUUtaGVIR1RmSnRNTy1mSWRPdE1pT3F0djlrYlgtMEhnU1ZhdW9wZ084dHg2akdLZjZnODYzdkhKbUV1VXlmTzMzMTVXelF6YTlYekZfLV9UUDZ0T3g4TjQwZTMyXzc4cw",
       "reporter": "Carl Anka",
       "reporterZh": "卡尔·安卡",
@@ -54701,6 +54773,18 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR2dYN0Fqb3NjSm55RU1PMjE1dWoweTF3amR4akVfbUh4UmNvYzJhU0JoS0FwYkhPWmU2aE5yS0lhZTJDbGxZYTVFcC1GN0ZPa3BHMmcxOWlXWk1iMlNsSUUtaGVIR1RmSnRNTy1mSWRPdE1pT3F0djlrYlgtMEhnU1ZhdW9wZ084dHg2akdLZjZnODYzdkhKbUV1VXlmTzMzMTVXelF6YTlYekZfLV9UUDZ0T3g4TjQwZTMyXzc4cw?oc=5",
       "published": "2026-12-13T22:11:57.000Z",
       "titleZh": "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?"
+    },
+    {
+      "id": "Fabrizio Romano:CBMiwwFBVV95cUxPTkV0RXdUWHczaW9IMkNxSndUaHJyTDJGMGc2N0Vweks5anRsakJjQ0x3UVdjbDFVSnN6MUI3OExGaU8wUDY4OTZBeUFncmpCc1MtWFlwMVJyZ0xibFNVLXRFWWZBMVN5Q3JQblE1ak8yU1g4V1V1LTEwQnVYZHk5a3BMTnJtVVNlcFV6SEJfWWJOQmUxcU92YWF2UEJKTEFFa2F6YkZwVUFWeW45X2RDV1dqQW9wY0dvSENTV3pnazFrY1E",
+      "reporter": "Fabrizio Romano",
+      "reporterZh": "法布里齐奥·罗马诺",
+      "reporterOutlet": "国际转会记者",
+      "source": "Football365",
+      "tier": 1,
+      "title": "Romano reveals Man Utd decision reached on signing Fernandez, Raum in £33m January double deal",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTkV0RXdUWHczaW9IMkNxSndUaHJyTDJGMGc2N0Vweks5anRsakJjQ0x3UVdjbDFVSnN6MUI3OExGaU8wUDY4OTZBeUFncmpCc1MtWFlwMVJyZ0xibFNVLXRFWWZBMVN5Q3JQblE1ak8yU1g4V1V1LTEwQnVYZHk5a3BMTnJtVVNlcFV6SEJfWWJOQmUxcU92YWF2UEJKTEFFa2F6YkZwVUFWeW45X2RDV1dqQW9wY0dvSENTV3pnazFrY1E?oc=5",
+      "published": "2026-12-13T09:22:27.000Z",
+      "titleZh": "罗马诺透露，曼联已就1月以3300万英镑的双重交易签下费尔南德斯和劳姆做出决定"
     },
     {
       "id": "Laurie Whitwell:CBMisgFBVV95cUxNWmRYYndOS2tNTWJ0OGdCUG1zTGlCYnFDTXVKMGtfRTgxSFhtN3ZFVXNOMm9uN1JidkJfZ25hX3FuUy1SRzdpY2dhMHVPSmdyT1cxS0FvUFNKcXYyYkFYRk1FcXI1RnM1bkdiMnRCb0UtZWFpTUppVU9UeFpDRjU0dTM2a1BCeG1UM2xaSEtMZGJpSVQ1OGJ1TWVBSlFRNGRST1BRYjc2RjJtRHhaSjZEZkx3",
@@ -54785,93 +54869,9 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XczNhOFRMSi1Hbkw2NENHb3E1WTNfWkV6Y1RNaVU5amtqODM2Ry1PcU8wNHBGQ2JrellHUmZ1NU5td0NHQUdMMUFIVnN1bUdqYVdNeUNDM3c5MDRsNHMzLWRCS0JxTU5J?oc=5",
       "published": "2026-12-11T14:49:35.000Z",
       "titleZh": "毛里西奥·波切蒂诺：曼联主帅表示俱乐部正在努力相信他的执教方法"
-    },
-    {
-      "id": "David Ornstein:CBMikwFBVV95cUxOQ2o5QVhKdFhGUV9CbEpjdGtsTWc5WnlOSUoyeEM2bnRNZ2R1M01aRWdJNGhCTWtPek45Y2VDY01JelMxYTA3cVZpTU10NkE2SUt0MnVHc2xwd01UcDREb1hMbC1Ncl9HZnRIa1hqTU5zNkhFTXhLRE4tdUJBbUwzeDlFUkdGY1h0bVpvVE95VjloZ2M",
-      "reporter": "David Ornstein",
-      "reporterZh": "大卫·奥恩斯坦",
-      "reporterOutlet": "The Athletic",
-      "source": "Football365",
-      "tier": 1,
-      "title": "Liverpool or Chelsea? Ornstein reveals latest on possibility of Camara winter transfer",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ2o5QVhKdFhGUV9CbEpjdGtsTWc5WnlOSUoyeEM2bnRNZ2R1M01aRWdJNGhCTWtPek45Y2VDY01JelMxYTA3cVZpTU10NkE2SUt0MnVHc2xwd01UcDREb1hMbC1Ncl9HZnRIa1hqTU5zNkhFTXhLRE4tdUJBbUwzeDlFUkdGY1h0bVpvVE95VjloZ2M?oc=5",
-      "published": "2026-12-11T14:35:35.000Z",
-      "titleZh": "利物浦还是切尔西？奥恩斯坦透露卡马拉冬季转会的最新可能性"
-    },
-    {
-      "id": "Fabrizio Romano:CBMiT0FVX3lxTE5Sbkh0RnhqRVhZTWJSZkhRcFg0VGpya1FQVUJkT2N2Y1FobllldnR0dUl5LVMwcWJoYXgyRDUyT2JYYkIwX1dLSTR0RWdEdGc",
-      "reporter": "Fabrizio Romano",
-      "reporterZh": "法布里齐奥·罗马诺",
-      "reporterOutlet": "国际转会记者",
-      "source": "懂球帝",
-      "tier": 1,
-      "title": "Man Utd cool on Rayan Ait-Nouri as Romano says left-back no longer a January priority",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Sbkh0RnhqRVhZTWJSZkhRcFg0VGpya1FQVUJkT2N2Y1FobllldnR0dUl5LVMwcWJoYXgyRDUyT2JYYkIwX1dLSTR0RWdEdGc?oc=5",
-      "published": "2026-12-11T12:21:00.000Z",
-      "titleZh": "据罗马诺透露，曼联对拉扬·艾特-努里兴趣不大，左后卫已不再是1月份的引援重点。"
-    },
-    {
-      "id": "Fabrizio Romano:CBMiqwFBVV95cUxPVWxKVF9vWnI3bjlqWTNuX1dMbTZGdTIydGk4T0JYTC1OMW1udU9pV1M1NkNjcHg5SVdJQTNscjhqQ0ZLZ0ExZXJWVWc1dmYtVU9NZmhZZWY3MFNyVUVjUzJzcl85cUdhdS02emFyQlRGVHlQTDNhM2ZiYXo3aXRaZkEwUkhHdVl1dTZUMmV0VDJObE9SNTJmVFBkUHhnMHNwcDM2NkpHdG1LSm8",
-      "reporter": "Fabrizio Romano",
-      "reporterZh": "法布里齐奥·罗马诺",
-      "reporterOutlet": "国际转会记者",
-      "source": "TEAMtalk",
-      "tier": 1,
-      "title": "Romano reveals striker ‘dreams’ of Man Utd move as far superior option shortlisted",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVWxKVF9vWnI3bjlqWTNuX1dMbTZGdTIydGk4T0JYTC1OMW1udU9pV1M1NkNjcHg5SVdJQTNscjhqQ0ZLZ0ExZXJWVWc1dmYtVU9NZmhZZWY3MFNyVUVjUzJzcl85cUdhdS02emFyQlRGVHlQTDNhM2ZiYXo3aXRaZkEwUkhHdVl1dTZUMmV0VDJObE9SNTJmVFBkUHhnMHNwcDM2NkpHdG1LSm8?oc=5",
-      "published": "2026-12-10T21:27:37.000Z",
-      "titleZh": "罗马诺透露，这位前锋“梦想”转会曼联，因为曼联是入围球队中远为优越的选择"
-    },
-    {
-      "id": "Simon Stone:CBMiaEFVX3lxTE1vcVE3Qm5STDZFdTNrU0Q1cFZFSlBiN2JaTjN1ZXlHdEVFc3Z6ZUg4V3hpeTgwLXEtc3VmZW5feDA1OXlZTEpRZy1vR2hubGlZb0xMcDUteWNnMFcxaUNSWGFLd1BRWVot",
-      "reporter": "Simon Stone",
-      "reporterZh": "西蒙·斯通",
-      "reporterOutlet": "BBC 体育",
-      "source": "BBC",
-      "tier": 1,
-      "title": "Man Utd news: Manchester United to go to Vietnam for pre-season tour",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vcVE3Qm5STDZFdTNrU0Q1cFZFSlBiN2JaTjN1ZXlHdEVFc3Z6ZUg4V3hpeTgwLXEtc3VmZW5feDA1OXlZTEpRZy1vR2hubGlZb0xMcDUteWNnMFcxaUNSWGFLd1BRWVot?oc=5",
-      "published": "2026-12-10T15:54:52.000Z",
-      "titleZh": "曼联新闻：曼联将前往越南进行季前巡回赛"
-    },
-    {
-      "id": "Rob Dawson:CBMinAFBVV95cUxOUXgwWHVCMElRVVZBNnJ2OEdOVGRBc2NJSGpNand6M0h2RFM5WkRaTi11dVF0ZDhBNlM0bkM2QWNlWEFkSmZUang5VzRLSkZQeVN6Z3F6WXE5NjA1Zl9xOTdVTHEyTGVHU0RNemUzemlpUDl0c0NHR2JvVDRSYmdsQXNMV3JfUFE0MnlfN1VCcXJzS1JsUVBna3NiY3c",
-      "reporter": "Rob Dawson",
-      "reporterZh": "罗布·道森",
-      "reporterOutlet": "ESPN 曼联跟队",
-      "source": "ESPN",
-      "tier": 1,
-      "title": "Man United, Omar Berrada, Mauricio Pochettino must get January transfers right",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUXgwWHVCMElRVVZBNnJ2OEdOVGRBc2NJSGpNand6M0h2RFM5WkRaTi11dVF0ZDhBNlM0bkM2QWNlWEFkSmZUang5VzRLSkZQeVN6Z3F6WXE5NjA1Zl9xOTdVTHEyTGVHU0RNemUzemlpUDl0c0NHR2JvVDRSYmdsQXNMV3JfUFE0MnlfN1VCcXJzS1JsUVBna3NiY3c?oc=5",
-      "published": "2026-12-10T07:59:00.000Z",
-      "titleZh": "曼联、奥马尔·贝拉达、毛里西奥·波切蒂诺必须在 1 月的转会期做出正确选择"
-    },
-    {
-      "id": "Carl Anka:CBMimwFBVV95cUxPSlUxMk5MdkQzeEw5NWhJRjFLNzgwVjJjU3lVRHpra0JPWTRoMTl0dHpBNTRIcThSSFhzVzAwUkgzR0NJOFB1UXRFR0R3Z2tEVS1xNjdJU1c1OEZlYUUzdkZuSXpnYjhEd0NwM0ZVR05WdHF5QUd2RThaWGo5NEthenhZOEc1UENOSGxVM3ZzOFE2WHZiMHdBMDhMMA",
-      "reporter": "Carl Anka",
-      "reporterZh": "卡尔·安卡",
-      "reporterOutlet": "The Athletic",
-      "source": "The New York Times",
-      "tier": 2,
-      "title": "Wood, Rudiger, Toney? Players Man Utd could realistically sign in January to change their season - The Athletic",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSlUxMk5MdkQzeEw5NWhJRjFLNzgwVjJjU3lVRHpra0JPWTRoMTl0dHpBNTRIcThSSFhzVzAwUkgzR0NJOFB1UXRFR0R3Z2tEVS1xNjdJU1c1OEZlYUUzdkZuSXpnYjhEd0NwM0ZVR05WdHF5QUd2RThaWGo5NEthenhZOEc1UENOSGxVM3ZzOFE2WHZiMHdBMDhMMA?oc=5",
-      "published": "2026-12-10T05:15:18.000Z",
-      "titleZh": "伍德、吕迪格、托尼？曼联1月份可能真正签下的球员，以改变本赛季的命运——《The Athletic》"
-    },
-    {
-      "id": "Fabrizio Romano:CBMi5wFBVV95cUxOUlRoMG5UeFctd1pSSUp6NUMzQzdGQlNrQUkxYU5XWWVRaWVvTXFLQzA4T2hQTFlpSlM0dmlNTXo1WVMybkRuWmdjeUxhUVFyOEl3Yy1kOTc1bTVEUng4allNVlJSZEJUc3M5TGNfNTlGUVhpcDFDZUU4elZoc0FwYW9aMi16UkpfY2Ruc0ZuZUlxYUFQeFE0R05UTVNWdWt6Zno3TXQ0WXl0ZWZCaXhuNk5VTDJyVU54RUVySGQ5ZEdQTUZiZm9YYVJQTk5uWXVDQ0NoQVl1dThmVmdsdnZkRjl6bUlwY1E",
-      "reporter": "Fabrizio Romano",
-      "reporterZh": "法布里齐奥·罗马诺",
-      "reporterOutlet": "国际转会记者",
-      "source": "NewsBreak: Local News & Alerts",
-      "tier": 1,
-      "title": "Fabrizio Romano reveals Man Utd chances of hijacking Arsenal to sign Antonio Nusa in January",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUlRoMG5UeFctd1pSSUp6NUMzQzdGQlNrQUkxYU5XWWVRaWVvTXFLQzA4T2hQTFlpSlM0dmlNTXo1WVMybkRuWmdjeUxhUVFyOEl3Yy1kOTc1bTVEUng4allNVlJSZEJUc3M5TGNfNTlGUVhpcDFDZUU4elZoc0FwYW9aMi16UkpfY2Ruc0ZuZUlxYUFQeFE0R05UTVNWdWt6Zno3TXQ0WXl0ZWZCaXhuNk5VTDJyVU54RUVySGQ5ZEdQTUZiZm9YYVJQTk5uWXVDQ0NoQVl1dThmVmdsdnZkRjl6bUlwY1E?oc=5",
-      "published": "2026-12-09T23:58:37.000Z",
-      "titleZh": "法布里齐奥·罗马诺透露，曼联有机会在 1 月份截胡阿森纳，签下安东尼奥·努萨。"
     }
   ],
-  "journalistsUpdatedAt": "2026-12-16T03:14:39.886Z",
+  "journalistsUpdatedAt": "2026-12-16T14:37:59.532Z",
   "predictions": {
     "league": {
       "formation": "4-3-3",

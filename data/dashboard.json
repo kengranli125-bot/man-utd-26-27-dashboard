@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:31:01.375Z",
+  "updatedAt": "2026-12-16T21:01:30.385Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -53853,6 +53853,27 @@
   ],
   "news": [
     {
+      "title": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
+      "published": "2026-12-16T14:42:17Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
+      "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
+      "titleZh": "转会传闻、新闻：利物浦将与曼联争夺巴塞罗那的亚历杭德罗·巴尔德"
+    },
+    {
+      "title": "Barcelona's Balde on links to a Premier League move: 'Whatever happens, happens'",
+      "published": "2026-12-16T13:47:32Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50798237/barcelona-alejandro-balde-transfer-rumours-news",
+      "image": "https://a.espncdn.com/photo/2026/1216/r1760669_1296x729_16-9.jpg",
+      "titleZh": "巴塞罗那的巴尔德谈及与英超球队的转会传闻：“随缘吧。”"
+    },
+    {
+      "title": "Onuoha hits back at Evra claim, denies QPR threw game that handed City 2012 title",
+      "published": "2026-12-16T19:18:05Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50796556/man-city-man-united-nedum-onuoha-patrice-evra",
+      "image": "https://a.espncdn.com/photo/2026/1216/r1760608_1296x729_16-9.jpg",
+      "titleZh": "奥诺哈回击埃夫拉的说法，否认女王公园巡游者队故意输掉比赛，从而让曼城队在2012年夺得冠军"
+    },
+    {
       "title": "How bad are Man United? The damning stats after Crystal Palace defeat",
       "published": "2026-12-16T07:19:23Z",
       "url": "https://www.espn.com/soccer/story/_/id/50772793/man-united-stats-crystal-palace-premier-league",
@@ -53914,30 +53935,19 @@
       "url": "https://www.espn.com/soccer/story/_/id/50779420/mauricio-pochettino-double-training-sessions-manchester-united",
       "image": "https://a.espncdn.com/photo/2026/1208/r1757438_1296x729_16-9.jpg",
       "titleZh": "毛里西奥·波切蒂诺正在考虑为曼联安排双重训练课"
-    },
-    {
-      "title": "Thomas Frank warns Man United's Mauricio Pochettino 'it can take time' for things to improve",
-      "published": "2026-12-14T13:22:25Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50779132/thomas-frank-mauricio-pochettino-crystal-palace-manchester-united",
-      "image": "https://a.espncdn.com/photo/2026/1214/r1759861_1296x729_16-9.jpg",
-      "titleZh": "托马斯·弗兰克警告曼联的毛里西奥·波切蒂诺：“情况好转可能需要时间。”"
-    },
-    {
-      "title": "January transfers to watch: Foden, Cherki due for Man City exit? Balogun to Man United?",
-      "published": "2026-12-14T13:55:36Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee",
-      "image": "https://a.espncdn.com/photo/2026/1214/r1759848_1296x729_16-9.jpg",
-      "titleZh": "值得关注的1月转会：福登、切尔基将离开曼城？巴洛贡将加盟曼联？"
-    },
-    {
-      "title": "Man United's Pochettino defends Heaven decision: Doctors said 'no concussion'",
-      "published": "2026-12-14T00:05:43Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50775042/pochettino-man-united-heaven-concussion",
-      "image": "https://a.espncdn.com/photo/2026/1213/r1759673_594x334_16-9.jpg",
-      "titleZh": "曼联的波切蒂诺为埃文的决定辩护：医生说“没有脑震荡”"
     }
   ],
   "transfers": [
+    {
+      "title": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
+      "published": "2026-12-16T14:42:17Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
+      "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
+      "titleZh": "转会传闻、新闻：利物浦将与曼联争夺巴塞罗那的亚历杭德罗·巴尔德",
+      "player": "",
+      "status": "推进中",
+      "statusType": "progress"
+    },
     {
       "title": "Transfer rumors, news: Arsenal join Man United in race for USMNT's Freeman",
       "published": "2026-12-15T21:45:22Z",
@@ -53957,16 +53967,6 @@
       "player": "",
       "status": "已完成",
       "statusType": "done"
-    },
-    {
-      "title": "January transfers to watch: Foden, Cherki due for Man City exit? Balogun to Man United?",
-      "published": "2026-12-14T13:55:36Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee",
-      "image": "https://a.espncdn.com/photo/2026/1214/r1759848_1296x729_16-9.jpg",
-      "titleZh": "值得关注的1月转会：福登、切尔基将离开曼城？巴洛贡将加盟曼联？",
-      "player": "",
-      "status": "推进中",
-      "statusType": "progress"
     }
   ],
   "roster": [

@@ -54583,6 +54583,18 @@
   ],
   "journalists": [
     {
+      "id": "Laurie Whitwell:CBMirAFBVV95cUxPMk5iamZYakQ4bWxBR2RrenNkMHZITlFsNWtsVTNBaEFMbi1kRDA2SElhMVVHRW4wa242WHpjRjI1S2NLRzFQNVZoc1d5TXQyMkdFb2gyUW9xRVJzdjZQUy1WZmxpRGFZWDIwdnNyYUIxMncxTVlURWpQWGFFZzRQN016VU80c3lfTUZFTEJsOHZyTjVuc3l1VFhNWUZ6dzdGOEozaUNVTnBIOTFR",
+      "reporter": "Laurie Whitwell",
+      "reporterZh": "劳里·惠特韦尔",
+      "reporterOutlet": "The Athletic 曼联跟队",
+      "source": "The New York Times",
+      "tier": 1,
+      "title": "Inside Man Utd’s annual staff meeting: Berrada channeling Churchill, pin badges and pay concerns - The Athletic",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMk5iamZYakQ4bWxBR2RrenNkMHZITlFsNWtsVTNBaEFMbi1kRDA2SElhMVVHRW4wa242WHpjRjI1S2NLRzFQNVZoc1d5TXQyMkdFb2gyUW9xRVJzdjZQUy1WZmxpRGFZWDIwdnNyYUIxMncxTVlURWpQWGFFZzRQN016VU80c3lfTUZFTEJsOHZyTjVuc3l1VFhNWUZ6dzdGOEozaUNVTnBIOTFR?oc=5",
+      "published": "2026-12-16T13:15:57.000Z",
+      "titleZh": "曼联年度员工大会内幕：贝拉达模仿丘吉尔、徽章和薪酬问题"
+    },
+    {
       "id": "Carl Anka:CBMimAFBVV95cUxPa0F4WHVQTkhEQjViS2cwZFpqNXV3djZ4Wm5LOTRNYUE0YVFkbkRSaVg3eHZSY3ByTU5WTURFNE55NmNEZVBtWk9LLWs0ZUF6dlAxSXlZaUhRdjl2T3RRNXZxYWVrN19CSERfS3NYT1lwVFRWQjVxWXVpMGl2LXJDSkZfTXJZWWhjaGpOQ0lNNEI0U3VBYkVYTw",
       "reporter": "Carl Anka",
       "reporterZh": "卡尔·安卡",
@@ -54631,18 +54643,6 @@
       "titleZh": "法布里齐奥·罗马诺透露曼联对艾登·海文的转会意向"
     },
     {
-      "id": "Laurie Whitwell:CBMirAFBVV95cUxPMk5iamZYakQ4bWxBR2RrenNkMHZITlFsNWtsVTNBaEFMbi1kRDA2SElhMVVHRW4wa242WHpjRjI1S2NLRzFQNVZoc1d5TXQyMkdFb2gyUW9xRVJzdjZQUy1WZmxpRGFZWDIwdnNyYUIxMncxTVlURWpQWGFFZzRQN016VU80c3lfTUZFTEJsOHZyTjVuc3l1VFhNWUZ6dzdGOEozaUNVTnBIOTFR",
-      "reporter": "Laurie Whitwell",
-      "reporterZh": "劳里·惠特韦尔",
-      "reporterOutlet": "The Athletic 曼联跟队",
-      "source": "The New York Times",
-      "tier": 1,
-      "title": "Inside Man Utd’s annual staff meeting: Berrada channeling Churchill, pin badges and pay concerns - The Athletic",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMk5iamZYakQ4bWxBR2RrenNkMHZITlFsNWtsVTNBaEFMbi1kRDA2SElhMVVHRW4wa242WHpjRjI1S2NLRzFQNVZoc1d5TXQyMkdFb2gyUW9xRVJzdjZQUy1WZmxpRGFZWDIwdnNyYUIxMncxTVlURWpQWGFFZzRQN016VU80c3lfTUZFTEJsOHZyTjVuc3l1VFhNWUZ6dzdGOEozaUNVTnBIOTFR?oc=5",
-      "published": "2026-12-16T06:25:41.000Z",
-      "titleZh": "曼联年度员工大会内幕：贝拉达模仿丘吉尔、徽章和薪酬问题"
-    },
-    {
       "id": "David Ornstein:CBMikAFBVV95cUxPUzNyY3VYU1pBajBQem5heGxaMkFvakhxOHJjWHNOUTNVV05WaWhJeExGb2JPVjFrQmZSYmVtT2VVaUlhMFc0YmcwcFNvWk91NzExWnd6VXpQTXRUZmRsN29fX1BZY2g5Z3dxc1N4ZEpxQ2tzX3p4YzBNY2FBR1JOaDNGRnlsWElEV3R6MDBpZjE",
       "reporter": "David Ornstein",
       "reporterZh": "大卫·奥恩斯坦",
@@ -54677,18 +54677,6 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV2Z5LUd4M2x0QXg5RHREU2czU3NqXzZMUHE1UEpXektZY3pXVXhMRkZiRTRQeUpBYVBDYUp6cExSWk5scmJIUTQtc0tzUjdwLTg4UWVMWDFTMEl0NGRreEJvQjEzVnlOYndhc0ctamVjNmhEN1J1bnJ5M0doVXZBNGpab3VRaklrYm1BZkpYZ3JfQ0JXZVFlcnBOWUJOa241bjNESFFIRlVodS1STlFrSmVmb3lOTURneGhncg?oc=5",
       "published": "2026-12-15T05:08:00.000Z",
       "titleZh": "新任主教练的“蜜月期”是否仍然存在，还是说在中赛季接手一支球队变得更加困难了？- The Athletic"
-    },
-    {
-      "id": "Carl Anka:CBMirAFBVV95cUxPOW1WV29oYmNJNG1CN1FyVk5tV2VCRzV0aHc5STFKRGRhS1pGNjVhazlGSURqMjlmUWk4MDJkZm5raGtoRTVOQUI1T3B1UDlXeExBY0dQZjN2bUludEQ0VnV4d2x6YVVCcW00WmpSQUptX0NNOXB0dlhvRy1kMmEzS01MTEIyUXlDVXZEVlRWZVVyLVhISHZmaEY1T2ZIZy1jczdrNWpGcURzVVdF",
-      "reporter": "Carl Anka",
-      "reporterZh": "卡尔·安卡",
-      "reporterOutlet": "The Athletic",
-      "source": "The New York Times",
-      "tier": 2,
-      "title": "Manchester United fans, this is what a relegation six-pointer feels like - The Athletic",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOW1WV29oYmNJNG1CN1FyVk5tV2VCRzV0aHc5STFKRGRhS1pGNjVhazlGSURqMjlmUWk4MDJkZm5raGtoRTVOQUI1T3B1UDlXeExBY0dQZjN2bUludEQ0VnV4d2x6YVVCcW00WmpSQUptX0NNOXB0dlhvRy1kMmEzS01MTEIyUXlDVXZEVlRWZVVyLVhISHZmaEY1T2ZIZy1jczdrNWpGcURzVVdF?oc=5",
-      "published": "2026-12-15T04:20:00.000Z",
-      "titleZh": "曼联球迷，这就是保级关键六分战的感觉"
     },
     {
       "id": "Chris Wheeler:CBMirgFBVV95cUxNaDJjdTRfbWRwWVpDLUhpU2FXTWFndjZHQ2tkRkowVjhuOV9Lb1Vfd3VJZkVHVjFLdi01WUduQ3ZfUHFsZHczaXBranpIYWkxMURQMlNfME83SF9fakM1ckJSYURkcUQ5c0RNeC1zSGNyVTRpUTRFa09faDJCMWVQOGNNVldFNjhQcWNWRk0yaWRFVGlwVlVkQUJPVV9INll3X1FHRVhFLS1JZnVJUlE",
@@ -54737,6 +54725,18 @@
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONUV6UVFaYUttYW0wMHh4a3NVa2VYTFdNMmZ2TEFQZlNDdzd5T05FaGNRbjIxQ3E5emQ3ZGVXclR6ZFBtb3JIYWU5cERBOUtEVXBVVkxTYkJiMlMxQTEtTUp5aVI3dlR6Q3FVaTgyQXJyWndfYjFWNXpsNExVZlFfMThmU0lBMjVXeGRUSTlId2ZvbE5pUW9XYUQ4RTBJN0I3UHhyQ3U5dV9Zdzc2Mi1VZFZWWUFxdk5OY1YwN2JCcFpIaTd4WnhfeFlTRWdnTHR3cUJWVWpiazV2eDIyS0dNRkFseGlaRkJQQlZfVUx0a1NCTlhPYWhIUDZn?oc=5",
       "published": "2026-12-14T10:59:59.000Z",
       "titleZh": "曼联球迷反对斥资20亿英镑新建体育场"
+    },
+    {
+      "id": "Carl Anka:CBMirAFBVV95cUxPOW1WV29oYmNJNG1CN1FyVk5tV2VCRzV0aHc5STFKRGRhS1pGNjVhazlGSURqMjlmUWk4MDJkZm5raGtoRTVOQUI1T3B1UDlXeExBY0dQZjN2bUludEQ0VnV4d2x6YVVCcW00WmpSQUptX0NNOXB0dlhvRy1kMmEzS01MTEIyUXlDVXZEVlRWZVVyLVhISHZmaEY1T2ZIZy1jczdrNWpGcURzVVdF",
+      "reporter": "Carl Anka",
+      "reporterZh": "卡尔·安卡",
+      "reporterOutlet": "The Athletic",
+      "source": "The New York Times",
+      "tier": 2,
+      "title": "Manchester United fans, this is what a relegation six-pointer feels like - The Athletic",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOW1WV29oYmNJNG1CN1FyVk5tV2VCRzV0aHc5STFKRGRhS1pGNjVhazlGSURqMjlmUWk4MDJkZm5raGtoRTVOQUI1T3B1UDlXeExBY0dQZjN2bUludEQ0VnV4d2x6YVVCcW00WmpSQUptX0NNOXB0dlhvRy1kMmEzS01MTEIyUXlDVXZEVlRWZVVyLVhISHZmaEY1T2ZIZy1jczdrNWpGcURzVVdF?oc=5",
+      "published": "2026-12-14T08:00:00.000Z",
+      "titleZh": "曼联球迷，这就是保级关键六分战的感觉"
     },
     {
       "id": "Chris Wheeler:CBMiowFBVV95cUxQVkFzZ3U5RC1RY1lpMHh0Z2NneURETkZJZGFxaDF1SFBWdVJNUHNuTUlqaWg5ZnN5NXF1Z2UyeHE0WTdjTXZHSG5KUG1CZC1CSkxjQWNaY183ZUVfZ2VJRHB6WXZ2bkZjX1NBbzNxTlg2VlNiVkthQjhYOWp1N0kwbndMNWxrOE8tU1dwV2JCVkpLWHJTVWMyN3dFRk56aHhiRXQ0",
@@ -54871,7 +54871,7 @@
       "titleZh": "毛里西奥·波切蒂诺警告受伤的曼联球员：缺席一次会议，就请我吃晚饭"
     }
   ],
-  "journalistsUpdatedAt": "2026-12-17T15:45:43.153Z",
+  "journalistsUpdatedAt": "2026-12-17T20:02:53.805Z",
   "predictions": {
     "league": {
       "formation": "4-3-3",

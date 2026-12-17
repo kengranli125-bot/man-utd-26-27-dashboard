@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:59:26.819Z",
+  "updatedAt": "2026-12-17T22:02:55.516Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -53853,6 +53853,20 @@
   ],
   "news": [
     {
+      "title": "Paul Scholes backs Wayne Rooney on blasting underperforming Man United players",
+      "published": "2026-12-17T14:44:55Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50809148/paul-scholes-rooney-man-united-fernandes-shaw-rashford",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761159_1296x729_16-9.jpg",
+      "titleZh": "Paul Scholes backs Wayne Rooney on blasting underperforming Man United players"
+    },
+    {
+      "title": "Jermain Defoe reflects on failed Man United move: 'I wanted it to happen'",
+      "published": "2026-12-17T13:01:22Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50808567/jermain-defoe-man-united-west-ham-tottenham-england",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761097_4_1296x729_16-9.jpg",
+      "titleZh": "Jermain Defoe reflects on failed Man United move: 'I wanted it to happen'"
+    },
+    {
       "title": "Transfer rumors, news: Man United eye Dortmund defender Nico Schlotterbeck",
       "published": "2026-12-17T11:06:18Z",
       "url": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
@@ -53868,7 +53882,7 @@
     },
     {
       "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-      "published": "2026-12-17T09:19:21Z",
+      "published": "2026-12-17T13:19:44Z",
       "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
       "image": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
       "titleZh": "评选最丑的足球队圣诞毛衣：阿森纳、利物浦、曼联等"
@@ -53921,20 +53935,6 @@
       "url": "https://www.espn.com/video/clip/_/id/50783884/are-man-united-players-mentally-prepared-relegation-battle",
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/dm_261214_COM_SOC_ANALYSIS_Are_Man_Uniteds_players_mentally_prepared_for_a_relegation_battle_2026_12_14/dm_261214_COM_SOC_ANALYSIS_Are_Man_Uniteds_players_mentally_prepared_for_a_relegation_battle_2026_12_14.jpg",
       "titleZh": "曼联的球员在心理上是否已做好准备迎接保级大战？"
-    },
-    {
-      "title": "Ogden: Man United risk relegation without January signings",
-      "published": "2026-12-14T23:28:32Z",
-      "url": "https://www.espn.com/video/clip/_/id/50783860/man-united-risk-relegation-january-signings",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/dm_261214_COM_SOC_ANALYSIS_Ogden_Man_United_risk_relegation_without_January_signings_2026_12_14/dm_261214_COM_SOC_ANALYSIS_Ogden_Man_United_risk_relegation_without_January_signings_2026_12_14.jpg",
-      "titleZh": "奥格登：曼联若在1月转会窗不签新援，将面临降级风险"
-    },
-    {
-      "title": "Man United fan group wants halt on new stadium plans amid 'breakdown in trust'",
-      "published": "2026-12-14T19:52:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50780463/man-united-fan-group-halt-new-plans",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757607_1296x729_16-9.jpg",
-      "titleZh": "曼联球迷团体希望在“信任破裂”之际暂停新球场计划"
     }
   ],
   "transfers": [
@@ -53957,16 +53957,6 @@
       "player": "",
       "status": "推进中",
       "statusType": "progress"
-    },
-    {
-      "title": "Ogden: Man United risk relegation without January signings",
-      "published": "2026-12-14T23:28:32Z",
-      "url": "https://www.espn.com/video/clip/_/id/50783860/man-united-risk-relegation-january-signings",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/dm_261214_COM_SOC_ANALYSIS_Ogden_Man_United_risk_relegation_without_January_signings_2026_12_14/dm_261214_COM_SOC_ANALYSIS_Ogden_Man_United_risk_relegation_without_January_signings_2026_12_14.jpg",
-      "titleZh": "奥格登：曼联若在1月转会窗不签新援，将面临降级风险",
-      "player": "",
-      "status": "已完成",
-      "statusType": "done"
     }
   ],
   "roster": [

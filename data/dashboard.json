@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:49:16.255Z",
+  "updatedAt": "2026-12-17T12:59:26.819Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -53853,6 +53853,27 @@
   ],
   "news": [
     {
+      "title": "Transfer rumors, news: Man United eye Dortmund defender Nico Schlotterbeck",
+      "published": "2026-12-17T11:06:18Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
+      "image": "https://a.espncdn.com/photo/2026/0613/r1672541_1296x729_16-9.jpg",
+      "titleZh": "转会传闻、新闻：曼联盯上多特蒙德后卫尼科·施洛特贝克"
+    },
+    {
+      "title": "Matheus Cunha: Man United 'completely capable' of beating Arsenal at Emirates",
+      "published": "2026-12-17T12:09:13Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50807815/man-united-arsenal-matheus-cunha-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761080_1296x729_16-9.jpg",
+      "titleZh": "马修斯·库尼亚：曼联“完全有能力”在酋长球场击败阿森纳"
+    },
+    {
+      "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "published": "2026-12-17T09:19:21Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "image": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
+      "titleZh": "评选最丑的足球队圣诞毛衣：阿森纳、利物浦、曼联等"
+    },
+    {
       "title": "Barcelona's Balde on links to a Premier League move: 'Whatever happens, happens'",
       "published": "2026-12-16T13:47:32Z",
       "url": "https://www.espn.com/soccer/story/_/id/50798237/barcelona-alejandro-balde-transfer-rumours-news",
@@ -53914,30 +53935,19 @@
       "url": "https://www.espn.com/soccer/story/_/id/50780463/man-united-fan-group-halt-new-plans",
       "image": "https://a.espncdn.com/photo/2026/1209/r1757607_1296x729_16-9.jpg",
       "titleZh": "曼联球迷团体希望在“信任破裂”之际暂停新球场计划"
-    },
-    {
-      "title": "Manchester United's relegation isn't certain ... yet. Plus: Lazio win Rome derby",
-      "published": "2026-12-14T14:20:58Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50776692/man-united-relegation-premier-league-chelsea-man-city",
-      "image": "https://a.espncdn.com/photo/2026/1214/r1759784_1296x729_16-9.jpg",
-      "titleZh": "曼联的降级还不是板上钉钉……至少目前还不是。此外：拉齐奥赢得罗马德比"
-    },
-    {
-      "title": "Mauricio Pochettino considering double training sessions for Man United",
-      "published": "2026-12-14T14:30:59Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50779420/mauricio-pochettino-double-training-sessions-manchester-united",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757438_1296x729_16-9.jpg",
-      "titleZh": "毛里西奥·波切蒂诺正在考虑为曼联安排双重训练课"
-    },
-    {
-      "title": "Thomas Frank warns Man United's Mauricio Pochettino 'it can take time' for things to improve",
-      "published": "2026-12-14T13:22:25Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50779132/thomas-frank-mauricio-pochettino-crystal-palace-manchester-united",
-      "image": "https://a.espncdn.com/photo/2026/1214/r1759861_1296x729_16-9.jpg",
-      "titleZh": "托马斯·弗兰克警告曼联的毛里西奥·波切蒂诺：“情况好转可能需要时间。”"
     }
   ],
   "transfers": [
+    {
+      "title": "Transfer rumors, news: Man United eye Dortmund defender Nico Schlotterbeck",
+      "published": "2026-12-17T11:06:18Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
+      "image": "https://a.espncdn.com/photo/2026/0613/r1672541_1296x729_16-9.jpg",
+      "titleZh": "转会传闻、新闻：曼联盯上多特蒙德后卫尼科·施洛特贝克",
+      "player": "",
+      "status": "推进中",
+      "statusType": "progress"
+    },
     {
       "title": "Transfer rumors, news: Arsenal join Man United in race for USMNT's Freeman",
       "published": "2026-12-15T21:45:22Z",

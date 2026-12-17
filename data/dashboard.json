@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T21:01:30.385Z",
+  "updatedAt": "2026-12-17T05:49:16.255Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -53853,13 +53853,6 @@
   ],
   "news": [
     {
-      "title": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
-      "published": "2026-12-16T14:42:17Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
-      "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：利物浦将与曼联争夺巴塞罗那的亚历杭德罗·巴尔德"
-    },
-    {
       "title": "Barcelona's Balde on links to a Premier League move: 'Whatever happens, happens'",
       "published": "2026-12-16T13:47:32Z",
       "url": "https://www.espn.com/soccer/story/_/id/50798237/barcelona-alejandro-balde-transfer-rumours-news",
@@ -53935,19 +53928,16 @@
       "url": "https://www.espn.com/soccer/story/_/id/50779420/mauricio-pochettino-double-training-sessions-manchester-united",
       "image": "https://a.espncdn.com/photo/2026/1208/r1757438_1296x729_16-9.jpg",
       "titleZh": "毛里西奥·波切蒂诺正在考虑为曼联安排双重训练课"
+    },
+    {
+      "title": "Thomas Frank warns Man United's Mauricio Pochettino 'it can take time' for things to improve",
+      "published": "2026-12-14T13:22:25Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50779132/thomas-frank-mauricio-pochettino-crystal-palace-manchester-united",
+      "image": "https://a.espncdn.com/photo/2026/1214/r1759861_1296x729_16-9.jpg",
+      "titleZh": "托马斯·弗兰克警告曼联的毛里西奥·波切蒂诺：“情况好转可能需要时间。”"
     }
   ],
   "transfers": [
-    {
-      "title": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
-      "published": "2026-12-16T14:42:17Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
-      "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：利物浦将与曼联争夺巴塞罗那的亚历杭德罗·巴尔德",
-      "player": "",
-      "status": "推进中",
-      "statusType": "progress"
-    },
     {
       "title": "Transfer rumors, news: Arsenal join Man United in race for USMNT's Freeman",
       "published": "2026-12-15T21:45:22Z",

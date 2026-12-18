@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:42:00.217Z",
+  "updatedAt": "2026-12-18T21:57:25.501Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -53853,18 +53853,32 @@
   ],
   "news": [
     {
-      "title": "Marcus Rashford talks held by Mauricio Pochettino after striker's night out",
-      "published": "2026-12-18T11:31:04Z",
+      "title": "Mikel Arteta: 'Very dangerous' Man United will avoid Premier League relegation",
+      "published": "2026-12-18T15:39:35Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50818573/mikel-arteta-man-united-arsenal",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761603_1296x729_16-9.jpg",
+      "titleZh": "米克尔·阿尔特塔：“非常危险”的曼联将避免英超降级"
+    },
+    {
+      "title": "Arteta: Manchester United won't be relegated from the Premier League",
+      "published": "2026-12-18T15:32:27Z",
+      "url": "https://www.espn.com/video/clip/_/id/50818665/manchester-united-relegated-premier-league",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Presser_Arteta_Manchester_United_wont_be_relegated_from_the_Premier_League_20261218_GL/dm_261218_COM_SOC_Presser_Arteta_Manchester_United_wont_be_relegated_from_the_Premier_League_20261218_GL.jpg",
+      "titleZh": "阿尔特塔：曼联不会从英超联赛降级"
+    },
+    {
+      "title": "Marcus Rashford talks to Mauricio Pochettino about 'rules' after night out",
+      "published": "2026-12-18T12:03:23Z",
       "url": "https://www.espn.com/soccer/story/_/id/50817132/man-united-marcus-rashford-premier-league",
       "image": "https://a.espncdn.com/photo/2026/0816/r1702464_1296x729_16-9.jpg",
-      "titleZh": "Marcus Rashford talks held by Mauricio Pochettino after striker's night out"
+      "titleZh": "马库斯·拉什福德在夜生活后与毛里西奥·波切蒂诺谈论“规则”"
     },
     {
       "title": "Mauricio Pochettino: Man United transfers not 'the only way to survive'",
-      "published": "2026-12-18T11:29:41Z",
+      "published": "2026-12-18T12:18:51Z",
       "url": "https://www.espn.com/soccer/story/_/id/50817141/man-united-transfers-mauricio-pochettino-premier-league",
       "image": "https://a.espncdn.com/photo/2026/1205/r1755972_1296x729_16-9.jpg",
-      "titleZh": "Mauricio Pochettino: Man United transfers not 'the only way to survive'"
+      "titleZh": "毛里西奥·波切蒂诺：曼联的转会并非“唯一的生存之道”"
     },
     {
       "title": "Are Man United right to target Simakan in January?",
@@ -53921,29 +53935,15 @@
       "url": "https://www.espn.com/soccer/story/_/id/50798237/barcelona-alejandro-balde-transfer-rumours-news",
       "image": "https://a.espncdn.com/photo/2026/1216/r1760669_1296x729_16-9.jpg",
       "titleZh": "巴塞罗那的巴尔德谈及与英超球队的转会传闻：“随缘吧。”"
-    },
-    {
-      "title": "Onuoha hits back at Evra claim, denies QPR threw game that handed City 2012 title",
-      "published": "2026-12-16T19:18:05Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50796556/man-city-man-united-nedum-onuoha-patrice-evra",
-      "image": "https://a.espncdn.com/photo/2026/1216/r1760608_1296x729_16-9.jpg",
-      "titleZh": "奥诺哈回击埃夫拉的说法，否认女王公园巡游者队故意输掉比赛，从而让曼城队在2012年夺得冠军"
-    },
-    {
-      "title": "How bad are Man United? The damning stats after Crystal Palace defeat",
-      "published": "2026-12-16T07:19:23Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50772793/man-united-stats-crystal-palace-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1213/r1759653_594x334_16-9.jpg",
-      "titleZh": "曼联到底有多糟糕？输给水晶宫后的惨淡数据"
     }
   ],
   "transfers": [
     {
       "title": "Mauricio Pochettino: Man United transfers not 'the only way to survive'",
-      "published": "2026-12-18T11:29:41Z",
+      "published": "2026-12-18T12:18:51Z",
       "url": "https://www.espn.com/soccer/story/_/id/50817141/man-united-transfers-mauricio-pochettino-premier-league",
       "image": "https://a.espncdn.com/photo/2026/1205/r1755972_1296x729_16-9.jpg",
-      "titleZh": "Mauricio Pochettino: Man United transfers not 'the only way to survive'",
+      "titleZh": "毛里西奥·波切蒂诺：曼联的转会并非“唯一的生存之道”",
       "player": "",
       "status": "推进中",
       "statusType": "progress"

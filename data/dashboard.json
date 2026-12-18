@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:18:51.227Z",
+  "updatedAt": "2026-12-18T12:42:00.217Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -53853,6 +53853,20 @@
   ],
   "news": [
     {
+      "title": "Marcus Rashford talks held by Mauricio Pochettino after striker's night out",
+      "published": "2026-12-18T11:31:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50817132/man-united-marcus-rashford-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/0816/r1702464_1296x729_16-9.jpg",
+      "titleZh": "Marcus Rashford talks held by Mauricio Pochettino after striker's night out"
+    },
+    {
+      "title": "Mauricio Pochettino: Man United transfers not 'the only way to survive'",
+      "published": "2026-12-18T11:29:41Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50817141/man-united-transfers-mauricio-pochettino-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755972_1296x729_16-9.jpg",
+      "titleZh": "Mauricio Pochettino: Man United transfers not 'the only way to survive'"
+    },
+    {
       "title": "Are Man United right to target Simakan in January?",
       "published": "2026-12-17T23:20:58Z",
       "url": "https://www.espn.com/video/clip/_/id/50813090/are-man-united-right-target-simakan-january",
@@ -53921,39 +53935,25 @@
       "url": "https://www.espn.com/soccer/story/_/id/50772793/man-united-stats-crystal-palace-premier-league",
       "image": "https://a.espncdn.com/photo/2026/1213/r1759653_594x334_16-9.jpg",
       "titleZh": "曼联到底有多糟糕？输给水晶宫后的惨淡数据"
-    },
-    {
-      "title": "Transfer rumors, news: Arsenal join Man United in race for USMNT's Freeman",
-      "published": "2026-12-15T21:45:22Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane",
-      "image": "https://a.espncdn.com/photo/2026/1215/r1760474_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：阿森纳加入曼联争夺美国男足弗里曼的行列"
-    },
-    {
-      "title": "What next for the Glazers at Man United? Will they sell amid relegation battle or wait until February?",
-      "published": "2026-12-15T15:44:02Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50788899/glazers-manchester-united-ratcliffe-sell-relegation",
-      "image": "https://a.espncdn.com/photo/2026/1215/r1760301_1296x729_16-9.jpg",
-      "titleZh": "格雷泽家族在曼联的下一步是什么？他们会在保级大战中出售球队，还是等到2月份？"
     }
   ],
   "transfers": [
+    {
+      "title": "Mauricio Pochettino: Man United transfers not 'the only way to survive'",
+      "published": "2026-12-18T11:29:41Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50817141/man-united-transfers-mauricio-pochettino-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755972_1296x729_16-9.jpg",
+      "titleZh": "Mauricio Pochettino: Man United transfers not 'the only way to survive'",
+      "player": "",
+      "status": "推进中",
+      "statusType": "progress"
+    },
     {
       "title": "Transfer rumors, news: Man United looking to Saudi Arabia for new center back",
       "published": "2026-12-17T21:23:42Z",
       "url": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
       "image": "https://a.espncdn.com/photo/2026/1217/r1761335_1296x729_16-9.jpg",
       "titleZh": "转会传闻、新闻：曼联盯上多特蒙德后卫尼科·施洛特贝克",
-      "player": "",
-      "status": "推进中",
-      "statusType": "progress"
-    },
-    {
-      "title": "Transfer rumors, news: Arsenal join Man United in race for USMNT's Freeman",
-      "published": "2026-12-15T21:45:22Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane",
-      "image": "https://a.espncdn.com/photo/2026/1215/r1760474_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：阿森纳加入曼联争夺美国男足弗里曼的行列",
       "player": "",
       "status": "推进中",
       "statusType": "progress"

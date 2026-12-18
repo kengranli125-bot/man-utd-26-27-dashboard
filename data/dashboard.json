@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:02:55.516Z",
+  "updatedAt": "2026-12-18T05:18:51.227Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -53853,25 +53853,39 @@
   ],
   "news": [
     {
+      "title": "Are Man United right to target Simakan in January?",
+      "published": "2026-12-17T23:20:58Z",
+      "url": "https://www.espn.com/video/clip/_/id/50813090/are-man-united-right-target-simakan-january",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/dm_261217_COM_SOC_Analysis_Are_Man_United_right_to_target_Simakan_in_January3F__GLOBAL_2026-12-17/dm_261217_COM_SOC_Analysis_Are_Man_United_right_to_target_Simakan_in_January3F__GLOBAL_2026-12-17.jpg",
+      "titleZh": "曼联在 1 月份瞄准西马康是否正确？"
+    },
+    {
+      "title": "Transfer rumors, news: Man United looking to Saudi Arabia for new center back",
+      "published": "2026-12-17T21:23:42Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761335_1296x729_16-9.jpg",
+      "titleZh": "转会传闻、新闻：曼联盯上多特蒙德后卫尼科·施洛特贝克"
+    },
+    {
+      "title": "Ex-England captain Paul Ince charged over assaulting police officer, motoring offences",
+      "published": "2026-12-17T19:25:08Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50811182/paul-ince-england-manchester-united-liverpool",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761278_1296x729_16-9.jpg",
+      "titleZh": "英格兰前队长保罗·因斯（Paul Ince）因殴打警察和交通违章行为被起诉"
+    },
+    {
       "title": "Paul Scholes backs Wayne Rooney on blasting underperforming Man United players",
       "published": "2026-12-17T14:44:55Z",
       "url": "https://www.espn.com/soccer/story/_/id/50809148/paul-scholes-rooney-man-united-fernandes-shaw-rashford",
       "image": "https://a.espncdn.com/photo/2026/1217/r1761159_1296x729_16-9.jpg",
-      "titleZh": "Paul Scholes backs Wayne Rooney on blasting underperforming Man United players"
+      "titleZh": "保罗·斯科尔斯支持韦恩·鲁尼批评表现不佳的曼联球员"
     },
     {
       "title": "Jermain Defoe reflects on failed Man United move: 'I wanted it to happen'",
       "published": "2026-12-17T13:01:22Z",
       "url": "https://www.espn.com/soccer/story/_/id/50808567/jermain-defoe-man-united-west-ham-tottenham-england",
       "image": "https://a.espncdn.com/photo/2026/1217/r1761097_4_1296x729_16-9.jpg",
-      "titleZh": "Jermain Defoe reflects on failed Man United move: 'I wanted it to happen'"
-    },
-    {
-      "title": "Transfer rumors, news: Man United eye Dortmund defender Nico Schlotterbeck",
-      "published": "2026-12-17T11:06:18Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
-      "image": "https://a.espncdn.com/photo/2026/0613/r1672541_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：曼联盯上多特蒙德后卫尼科·施洛特贝克"
+      "titleZh": "杰梅因·德福谈论未能成行的曼联转会：“我希望这能成真”"
     },
     {
       "title": "Matheus Cunha: Man United 'completely capable' of beating Arsenal at Emirates",
@@ -53921,28 +53935,14 @@
       "url": "https://www.espn.com/soccer/story/_/id/50788899/glazers-manchester-united-ratcliffe-sell-relegation",
       "image": "https://a.espncdn.com/photo/2026/1215/r1760301_1296x729_16-9.jpg",
       "titleZh": "格雷泽家族在曼联的下一步是什么？他们会在保级大战中出售球队，还是等到2月份？"
-    },
-    {
-      "title": "'An embarrassment': Wayne Rooney rips into Man United, Bruno Fernandes a 'liability'",
-      "published": "2026-12-15T11:28:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50788015/wayne-rooney-man-united-bruno-fernandes",
-      "image": "https://a.espncdn.com/photo/2026/1215/r1760251_1296x729_16-9.jpg",
-      "titleZh": "“令人尴尬”：韦恩·鲁尼痛批曼联，布鲁诺·费尔南德斯是“累赘”"
-    },
-    {
-      "title": "Are Man United's players mentally prepared for a relegation battle?",
-      "published": "2026-12-14T23:29:28Z",
-      "url": "https://www.espn.com/video/clip/_/id/50783884/are-man-united-players-mentally-prepared-relegation-battle",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/dm_261214_COM_SOC_ANALYSIS_Are_Man_Uniteds_players_mentally_prepared_for_a_relegation_battle_2026_12_14/dm_261214_COM_SOC_ANALYSIS_Are_Man_Uniteds_players_mentally_prepared_for_a_relegation_battle_2026_12_14.jpg",
-      "titleZh": "曼联的球员在心理上是否已做好准备迎接保级大战？"
     }
   ],
   "transfers": [
     {
-      "title": "Transfer rumors, news: Man United eye Dortmund defender Nico Schlotterbeck",
-      "published": "2026-12-17T11:06:18Z",
+      "title": "Transfer rumors, news: Man United looking to Saudi Arabia for new center back",
+      "published": "2026-12-17T21:23:42Z",
       "url": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
-      "image": "https://a.espncdn.com/photo/2026/0613/r1672541_1296x729_16-9.jpg",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761335_1296x729_16-9.jpg",
       "titleZh": "转会传闻、新闻：曼联盯上多特蒙德后卫尼科·施洛特贝克",
       "player": "",
       "status": "推进中",

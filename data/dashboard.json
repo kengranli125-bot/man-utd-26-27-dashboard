@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:01:04.835Z",
+  "updatedAt": "2026-12-19T17:01:14.883Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -53076,11 +53076,24 @@
       "nameZh": "布伦特福德",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
       "position": 5,
-      "played": 15,
+      "played": 16,
       "wins": 6,
       "draws": 7,
-      "losses": 2,
-      "goalDifference": 15,
+      "losses": 3,
+      "goalDifference": 12,
+      "points": 25
+    },
+    {
+      "id": "361",
+      "name": "Newcastle United",
+      "nameZh": "纽卡斯尔联",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+      "position": 6,
+      "played": 16,
+      "wins": 7,
+      "draws": 4,
+      "losses": 5,
+      "goalDifference": 4,
       "points": 25
     },
     {
@@ -53088,7 +53101,7 @@
       "name": "Hull City",
       "nameZh": "赫尔城",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-      "position": 6,
+      "position": 7,
       "played": 15,
       "wins": 6,
       "draws": 6,
@@ -53101,7 +53114,7 @@
       "name": "Leeds United",
       "nameZh": "利兹联",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-      "position": 7,
+      "position": 8,
       "played": 15,
       "wins": 6,
       "draws": 6,
@@ -53114,7 +53127,7 @@
       "name": "Chelsea",
       "nameZh": "切尔西",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-      "position": 8,
+      "position": 9,
       "played": 15,
       "wins": 7,
       "draws": 2,
@@ -53123,42 +53136,29 @@
       "points": 23
     },
     {
+      "id": "349",
+      "name": "AFC Bournemouth",
+      "nameZh": "伯恩茅斯",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+      "position": 10,
+      "played": 16,
+      "wins": 6,
+      "draws": 5,
+      "losses": 5,
+      "goalDifference": 0,
+      "points": 23
+    },
+    {
       "id": "362",
       "name": "Aston Villa",
       "nameZh": "阿斯顿维拉",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-      "position": 9,
+      "position": 11,
       "played": 15,
       "wins": 5,
       "draws": 7,
       "losses": 3,
       "goalDifference": 4,
-      "points": 22
-    },
-    {
-      "id": "361",
-      "name": "Newcastle United",
-      "nameZh": "纽卡斯尔联",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-      "position": 10,
-      "played": 15,
-      "wins": 6,
-      "draws": 4,
-      "losses": 5,
-      "goalDifference": 1,
-      "points": 22
-    },
-    {
-      "id": "349",
-      "name": "AFC Bournemouth",
-      "nameZh": "伯恩茅斯",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-      "position": 11,
-      "played": 15,
-      "wins": 6,
-      "draws": 4,
-      "losses": 5,
-      "goalDifference": 0,
       "points": 22
     },
     {
@@ -53188,29 +53188,29 @@
       "points": 18
     },
     {
+      "id": "388",
+      "name": "Coventry City",
+      "nameZh": "考文垂",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+      "position": 14,
+      "played": 16,
+      "wins": 5,
+      "draws": 1,
+      "losses": 10,
+      "goalDifference": -17,
+      "points": 16
+    },
+    {
       "id": "393",
       "name": "Nottingham Forest",
       "nameZh": "诺丁汉森林",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-      "position": 14,
+      "position": 15,
       "played": 15,
       "wins": 3,
       "draws": 6,
       "losses": 6,
       "goalDifference": -5,
-      "points": 15
-    },
-    {
-      "id": "388",
-      "name": "Coventry City",
-      "nameZh": "考文垂",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-      "position": 15,
-      "played": 15,
-      "wins": 5,
-      "draws": 0,
-      "losses": 10,
-      "goalDifference": -17,
       "points": 15
     },
     {
@@ -53853,11 +53853,25 @@
   ],
   "news": [
     {
+      "title": "Mauricio Pochettino vows not to punish Man United players like schoolchildren",
+      "published": "2026-12-19T13:20:18Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50826583/man-united-mauricio-pochettino-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753577_1296x729_16-9.jpg",
+      "titleZh": "毛里西奥·波切蒂诺誓言不会像对待小学生那样惩罚曼联球员"
+    },
+    {
+      "title": "Carlos Tevez farewell match: Who's playing with Messi, how to watch, kickoff time",
+      "published": "2026-12-19T12:46:09Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50780601/carlos-tevez-farewell-match-lionel-messi-disney",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761643_1296x729_16-9.jpg",
+      "titleZh": "卡洛斯·特维斯告别赛：谁将与梅西同场竞技，如何观看，开球时间"
+    },
+    {
       "title": "Transfer rumors, news: Arsenal, Man United eye Ollie Watkins after teammate row",
-      "published": "2026-12-19T09:55:32Z",
+      "published": "2026-12-19T12:48:00Z",
       "url": "https://www.espn.com/soccer/story/_/id/50825533/transfer-rumors-news-arsenal-man-united-watkins",
       "image": "https://a.espncdn.com/photo/2026/1219/r1761886_1296x729_16-9.jpg",
-      "titleZh": "Transfer rumors, news: Arsenal, Man United eye Ollie Watkins after teammate row"
+      "titleZh": "转会传闻、新闻：阿森纳、曼联在队友争吵后盯上奥利·沃特金斯"
     },
     {
       "title": "Mikel Arteta: 'Very dangerous' Man United will avoid Premier League relegation",
@@ -53921,29 +53935,15 @@
       "url": "https://www.espn.com/soccer/story/_/id/50808567/jermain-defoe-man-united-west-ham-tottenham-england",
       "image": "https://a.espncdn.com/photo/2026/1217/r1761097_4_1296x729_16-9.jpg",
       "titleZh": "杰梅因·德福谈论未能成行的曼联转会：“我希望这能成真”"
-    },
-    {
-      "title": "Matheus Cunha: Man United 'completely capable' of beating Arsenal at Emirates",
-      "published": "2026-12-17T12:09:13Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50807815/man-united-arsenal-matheus-cunha-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761080_1296x729_16-9.jpg",
-      "titleZh": "马修斯·库尼亚：曼联“完全有能力”在酋长球场击败阿森纳"
-    },
-    {
-      "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-      "published": "2026-12-17T13:19:44Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "image": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
-      "titleZh": "评选最丑的足球队圣诞毛衣：阿森纳、利物浦、曼联等"
     }
   ],
   "transfers": [
     {
       "title": "Transfer rumors, news: Arsenal, Man United eye Ollie Watkins after teammate row",
-      "published": "2026-12-19T09:55:32Z",
+      "published": "2026-12-19T12:48:00Z",
       "url": "https://www.espn.com/soccer/story/_/id/50825533/transfer-rumors-news-arsenal-man-united-watkins",
       "image": "https://a.espncdn.com/photo/2026/1219/r1761886_1296x729_16-9.jpg",
-      "titleZh": "Transfer rumors, news: Arsenal, Man United eye Ollie Watkins after teammate row",
+      "titleZh": "转会传闻、新闻：阿森纳、曼联在队友争吵后盯上奥利·沃特金斯",
       "player": "",
       "status": "推进中",
       "statusType": "progress"

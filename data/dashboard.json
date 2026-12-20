@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-20T19:07:36.107Z",
+  "updatedAt": "2026-12-20T21:34:46.843Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
   "summary": {
     "position": 20,
-    "played": 15,
+    "played": 16,
     "points": 11,
-    "goalDifference": -13
+    "goalDifference": -14
   },
   "fixtures": [
     {
@@ -54184,7 +54184,7 @@
             ]
           }
         ],
-        "generatedAt": "2026-12-20T19:07:36.106Z"
+        "generatedAt": "2026-12-20T21:34:44.968Z"
       }
     },
     {
@@ -54771,12 +54771,12 @@
       "nameZh": "阿森纳",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
       "position": 1,
-      "played": 15,
-      "wins": 10,
+      "played": 16,
+      "wins": 11,
       "draws": 4,
       "losses": 1,
-      "goalDifference": 13,
-      "points": 34
+      "goalDifference": 14,
+      "points": 37
     },
     {
       "id": "382",
@@ -55018,11 +55018,11 @@
       "nameZh": "曼联",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
       "position": 20,
-      "played": 15,
+      "played": 16,
       "wins": 2,
       "draws": 5,
-      "losses": 8,
-      "goalDifference": -13,
+      "losses": 9,
+      "goalDifference": -14,
       "points": 11
     }
   ],
@@ -55502,10 +55502,10 @@
       "name": "Bruno Fernandes",
       "nameZh": "布鲁诺·费尔南德斯",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/422685.png",
-      "goals": 5,
+      "goals": 7,
       "assists": 4,
-      "appearances": 14,
-      "minutes": 1260
+      "appearances": 15,
+      "minutes": 1350
     },
     {
       "id": "271170",
@@ -55514,8 +55514,8 @@
       "headshot": "https://images.fotmob.com/image_resources/playerimages/923312.png",
       "goals": 5,
       "assists": 1,
-      "appearances": 15,
-      "minutes": 1171
+      "appearances": 16,
+      "minutes": 1249
     },
     {
       "id": "259902",
@@ -55524,8 +55524,8 @@
       "headshot": "https://images.fotmob.com/image_resources/playerimages/863098.png",
       "goals": 3,
       "assists": 2,
-      "appearances": 14,
-      "minutes": 1838
+      "appearances": 15,
+      "minutes": 1917
     },
     {
       "id": "366781",
@@ -55534,8 +55534,8 @@
       "headshot": "https://images.fotmob.com/image_resources/playerimages/1526560.png",
       "goals": 1,
       "assists": 2,
-      "appearances": 11,
-      "minutes": 747
+      "appearances": 12,
+      "minutes": 792
     },
     {
       "id": "193297",
@@ -55544,8 +55544,8 @@
       "headshot": "https://images.fotmob.com/image_resources/playerimages/465960.png",
       "goals": 1,
       "assists": 1,
-      "appearances": 14,
-      "minutes": 1034
+      "appearances": 15,
+      "minutes": 1100
     },
     {
       "id": "167127",
@@ -55554,8 +55554,18 @@
       "headshot": "https://images.fotmob.com/image_resources/playerimages/362694.png",
       "goals": 1,
       "assists": 1,
-      "appearances": 9,
-      "minutes": 2323
+      "appearances": 10,
+      "minutes": 2413
+    },
+    {
+      "id": "276327",
+      "name": "Joshua Zirkzee",
+      "nameZh": "约书亚·齐尔克泽",
+      "headshot": "https://images.fotmob.com/image_resources/playerimages/950830.png",
+      "goals": 1,
+      "assists": 0,
+      "appearances": 12,
+      "minutes": 859
     },
     {
       "id": "233937",
@@ -55568,16 +55578,6 @@
       "minutes": 860
     },
     {
-      "id": "276327",
-      "name": "Joshua Zirkzee",
-      "nameZh": "约书亚·齐尔克泽",
-      "headshot": "https://images.fotmob.com/image_resources/playerimages/950830.png",
-      "goals": 1,
-      "assists": 0,
-      "appearances": 11,
-      "minutes": 770
-    },
-    {
       "id": "289155",
       "name": "Benjamin Sesko",
       "nameZh": "本杰明·谢什科",
@@ -55588,30 +55588,93 @@
       "minutes": 284
     },
     {
-      "id": "238902",
-      "name": "Diogo Dalot",
-      "nameZh": "迪奥戈·达洛特",
-      "headshot": "https://images.fotmob.com/image_resources/playerimages/751550.png",
+      "id": "230945",
+      "name": "Marcus Rashford",
+      "nameZh": "马库斯·拉什福德",
+      "headshot": "https://images.fotmob.com/image_resources/playerimages/696365.png",
       "goals": 0,
-      "assists": 1,
-      "appearances": 15,
-      "minutes": 1245
+      "assists": 2,
+      "appearances": 8,
+      "minutes": 1395
     }
   ],
   "news": [
     {
-      "title": "Premier League live updates: Can Arsenal keep Man United bottom of the table?",
-      "published": "2026-12-20T16:46:16Z",
+      "title": "Mikel Arteta: 'Never a penalty' on Harry Maguire in Arsenal win",
+      "published": "2026-12-20T20:10:55Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50839608/arteta-gabriel-foul-maguire-never-penalty",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762431_2_594x334_16-9.jpg",
+      "titleZh": "米克尔·阿尔特塔：在阿森纳获胜的比赛中，哈里·马奎尔“绝不是犯规”。"
+    },
+    {
+      "title": "Mauricio Pochettino: 20th a 'disaster' but Man United will survive",
+      "published": "2026-12-20T20:01:21Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50839496/mauricio-pochettino-man-united-relegation",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762442_1296x729_16-9.jpg",
+      "titleZh": "毛里西奥·波切蒂诺：排名第20名是“灾难”，但曼联会挺过去"
+    },
+    {
+      "title": "Man United are bottom, but was loss at Arsenal the beginning of a turnaround?",
+      "published": "2026-12-20T20:01:58Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50839437/manchester-united-lose-arsenal-bottom-table",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762433_1296x729_16-9.jpg",
+      "titleZh": "曼联排名垫底，但输给阿森纳是否是扭转局面的开始？"
+    },
+    {
+      "title": "Bruno Fernandes: Relegation 'won't happen' to Man United",
+      "published": "2026-12-20T20:06:56Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50839275/bruno-fernandes-man-united-relegation",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762429_1296x729_16-9.jpg",
+      "titleZh": "布鲁诺·费尔南德斯：曼联“不会”降级"
+    },
+    {
+      "title": "Hislop: Man United will feel 'hard done by' in Arsenal defeat",
+      "published": "2026-12-20T19:17:26Z",
+      "url": "https://www.espn.com/video/clip/_/id/50839234/man-united-feel-hard-done-arsenal-defeat",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Analysis_Hislop_Man_United_will_feel_hard_done_by_in_Arsenal_defeat_20261220_GLOBAL/dm_261220_COM_SOC_Analysis_Hislop_Man_United_will_feel_hard_done_by_in_Arsenal_defeat_20261220_GLOBAL.jpg",
+      "titleZh": "希斯洛普：曼联会觉得在输给阿森纳的比赛中“很冤”"
+    },
+    {
+      "title": "Arsenal hold on to leave Man United bottom at Christmas",
+      "published": "2026-12-20T20:51:24Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879204",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762416_1296x729_16-9.jpg",
+      "titleZh": "阿森纳守住胜果，让曼联在圣诞节时垫底"
+    },
+    {
+      "title": "Carlos Tevez farewell match: Who's playing with Messi, how to watch, kickoff time",
+      "published": "2026-12-20T18:38:24Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50780601/carlos-tevez-farewell-match-lionel-messi-disney",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761643_1296x729_16-9.jpg",
+      "titleZh": "卡洛斯·特维斯告别赛：谁将与梅西同场竞技，如何观看，开球时间"
+    },
+    {
+      "title": "Man United bottom of Premier League at Christmas, relegation fear intensifies",
+      "published": "2026-12-20T20:18:38Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762414_1296x729_16-9.jpg",
+      "titleZh": "曼联在圣诞节时排名英超垫底，保级压力加剧"
+    },
+    {
+      "title": "Arsenal 3-2 Man United: Pochettino's side beaten by leaders to stay rock-bottom - as it happened",
+      "published": "2026-12-20T19:23:13Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50837700/arsenal-man-united-live-premier-league-updates-result",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762385_1296x729_16-9.jpg",
+      "titleZh": "阿森纳对曼联直播：英超最新消息、比分和解说"
+    },
+    {
+      "title": "Premier League recap: Arsenal's win keeps Man United bottom of the table",
+      "published": "2026-12-20T18:26:12Z",
       "url": "https://www.espn.com/soccer/story/_/id/50801001/premier-league-live-updates-arsenal-manchester-united",
       "image": "https://a.espncdn.com/photo/2026/1220/r1762378_2_1296x729_16-9.jpg",
       "titleZh": "英超联赛实时更新：阿森纳能否让曼联继续垫底？"
     },
     {
-      "title": "Arsenal vs. Man United LIVE: Premier League updates, score and commentary",
-      "published": "2026-12-20T16:44:12Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50837700/arsenal-man-united-live-premier-league-updates-result",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762377_1296x729_16-9.jpg",
-      "titleZh": "阿森纳对曼联直播：英超最新消息、比分和解说"
+      "title": "VAR review: Man United fortunate to get penalty decision in defeat at Arsenal",
+      "published": "2026-12-20T19:42:46Z",
+      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762412_1296x729_16-9.jpg",
+      "titleZh": "VAR 回顾：曼联在输给阿森纳的比赛中幸运地获得点球判罚"
     },
     {
       "title": "Arsenal vs. Man United team news, lineups: Marcus Rashford starts",
@@ -55619,93 +55682,9 @@
       "url": "https://www.espn.com/soccer/story/_/id/50837657/marcus-rashford-starts-arsenal-vs-manchester-united-team-news",
       "image": "https://a.espncdn.com/photo/2026/1220/r1762327_1296x729_16-9.jpg",
       "titleZh": "阿森纳对曼联球队消息、阵容：马库斯·拉什福德首发"
-    },
-    {
-      "title": "Carlos Tevez farewell match: Who's playing with Messi, how to watch, kickoff time",
-      "published": "2026-12-20T13:52:21Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50780601/carlos-tevez-farewell-match-lionel-messi-disney",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761643_1296x729_16-9.jpg",
-      "titleZh": "卡洛斯·特维斯告别赛：谁将与梅西同场竞技，如何观看，开球时间"
-    },
-    {
-      "title": "Matheus Cunha: Relegation 'a worry' - we 'forgot what Man United is'",
-      "published": "2026-12-20T08:00:11Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50827274/man-united-matheus-cunha-premier-league-relegation",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757331_1296x729_16-9.jpg",
-      "titleZh": "马特乌斯·库尼亚：降级“令人担忧”——我们“忘记了曼联是什么样的球队”"
-    },
-    {
-      "title": "Mikel Arteta on 7 years at Arsenal, being 'guided' by Man United's Pochettino",
-      "published": "2026-12-19T22:45:39Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50825838/mikel-arteta-arsenal-man-united-pochettino",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761897_1296x729_16-9.jpg",
-      "titleZh": "米克尔·阿尔特塔在阿森纳的7年，受到曼联的波切蒂诺“指导”"
-    },
-    {
-      "title": "Mauricio Pochettino vows not to punish Man United players like schoolchildren",
-      "published": "2026-12-19T13:20:18Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50826583/man-united-mauricio-pochettino-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753577_1296x729_16-9.jpg",
-      "titleZh": "毛里西奥·波切蒂诺誓言不会像对待小学生那样惩罚曼联球员"
-    },
-    {
-      "title": "Transfer rumors, news: Arsenal, Man United eye Ollie Watkins after teammate row",
-      "published": "2026-12-19T12:48:00Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50825533/transfer-rumors-news-arsenal-man-united-watkins",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761886_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：阿森纳、曼联在队友争吵后盯上奥利·沃特金斯"
-    },
-    {
-      "title": "Mikel Arteta: 'Very dangerous' Man United will avoid Premier League relegation",
-      "published": "2026-12-18T15:39:35Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50818573/mikel-arteta-man-united-arsenal",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761603_1296x729_16-9.jpg",
-      "titleZh": "米克尔·阿尔特塔：“非常危险”的曼联将避免英超降级"
-    },
-    {
-      "title": "Arteta: Manchester United won't be relegated from the Premier League",
-      "published": "2026-12-18T15:32:27Z",
-      "url": "https://www.espn.com/video/clip/_/id/50818665/manchester-united-relegated-premier-league",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Presser_Arteta_Manchester_United_wont_be_relegated_from_the_Premier_League_20261218_GL/dm_261218_COM_SOC_Presser_Arteta_Manchester_United_wont_be_relegated_from_the_Premier_League_20261218_GL.jpg",
-      "titleZh": "阿尔特塔：曼联不会从英超联赛降级"
-    },
-    {
-      "title": "Marcus Rashford talks to Mauricio Pochettino about 'rules' after night out",
-      "published": "2026-12-18T12:03:23Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50817132/man-united-marcus-rashford-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/0816/r1702464_1296x729_16-9.jpg",
-      "titleZh": "马库斯·拉什福德在夜生活后与毛里西奥·波切蒂诺谈论“规则”"
-    },
-    {
-      "title": "Mauricio Pochettino: Man United transfers not 'the only way to survive'",
-      "published": "2026-12-18T23:38:55Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50817141/man-united-transfers-mauricio-pochettino-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755972_1296x729_16-9.jpg",
-      "titleZh": "毛里西奥·波切蒂诺：曼联的转会并非“唯一的生存之道”"
     }
   ],
-  "transfers": [
-    {
-      "title": "Transfer rumors, news: Arsenal, Man United eye Ollie Watkins after teammate row",
-      "published": "2026-12-19T12:48:00Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50825533/transfer-rumors-news-arsenal-man-united-watkins",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761886_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：阿森纳、曼联在队友争吵后盯上奥利·沃特金斯",
-      "player": "",
-      "status": "推进中",
-      "statusType": "progress"
-    },
-    {
-      "title": "Mauricio Pochettino: Man United transfers not 'the only way to survive'",
-      "published": "2026-12-18T23:38:55Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50817141/man-united-transfers-mauricio-pochettino-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755972_1296x729_16-9.jpg",
-      "titleZh": "毛里西奥·波切蒂诺：曼联的转会并非“唯一的生存之道”",
-      "player": "",
-      "status": "推进中",
-      "statusType": "progress"
-    }
-  ],
+  "transfers": [],
   "roster": [
     {
       "id": "301425",
@@ -56601,7 +56580,7 @@
     "league": {
       "formation": "4-3-3",
       "title": "英超预测首发",
-      "summary": "以最近一场英超对水晶宫的已确认首发为基线，并优先排除官方伤缺球员。",
+      "summary": "以最近一场英超对阿森纳的已确认首发为基线，并优先排除官方伤缺球员。",
       "players": [
         {
           "id": "301425",
@@ -56623,18 +56602,18 @@
           "role": "门将"
         },
         {
-          "id": "356044",
-          "name": "Ayden Heaven",
-          "nameZh": "艾登·赫文",
-          "shortName": "A. Heaven",
-          "shortNameZh": "赫文",
-          "jersey": "26",
-          "position": "Defender",
-          "age": 20,
+          "id": "167127",
+          "name": "Luke Shaw",
+          "nameZh": "卢克·肖",
+          "shortName": "L. Shaw",
+          "shortNameZh": "卢克·肖",
+          "jersey": "23",
+          "position": "Midfielder",
+          "age": 31,
           "nationality": "England",
           "nationalityZh": "英格兰",
           "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
-          "headshot": "https://images.fotmob.com/image_resources/playerimages/1559639.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/362694.png",
           "statusType": "available",
           "statusLabel": "可用",
           "availabilityScore": 90,
@@ -56661,25 +56640,6 @@
           "role": "中后卫"
         },
         {
-          "id": "167127",
-          "name": "Luke Shaw",
-          "nameZh": "卢克·肖",
-          "shortName": "L. Shaw",
-          "shortNameZh": "卢克·肖",
-          "jersey": "23",
-          "position": "Midfielder",
-          "age": 31,
-          "nationality": "England",
-          "nationalityZh": "英格兰",
-          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
-          "headshot": "https://images.fotmob.com/image_resources/playerimages/362694.png",
-          "statusType": "available",
-          "statusLabel": "可用",
-          "availabilityScore": 90,
-          "line": "D",
-          "role": "左后卫"
-        },
-        {
           "id": "238902",
           "name": "Diogo Dalot",
           "nameZh": "迪奥戈·达洛特",
@@ -56692,6 +56652,25 @@
           "nationalityZh": "葡萄牙",
           "flag": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
           "headshot": "https://images.fotmob.com/image_resources/playerimages/751550.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "D",
+          "role": "左后卫"
+        },
+        {
+          "id": "239350",
+          "name": "Noussair Mazraoui",
+          "nameZh": "努赛尔·马兹拉维",
+          "shortName": "N. Mazraoui",
+          "shortNameZh": "马兹拉维",
+          "jersey": "3",
+          "position": "Defender",
+          "age": 29,
+          "nationality": "Morocco",
+          "nationalityZh": "摩洛哥",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mor.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/775539.png",
           "statusType": "available",
           "statusLabel": "可用",
           "availabilityScore": 90,
@@ -56737,18 +56716,18 @@
           "role": "中场"
         },
         {
-          "id": "193297",
-          "name": "Youri Tielemans",
-          "nameZh": "尤里·蒂勒曼斯",
-          "shortName": "Y. Tielemans",
-          "shortNameZh": "蒂勒曼斯",
-          "jersey": "18",
+          "id": "328466",
+          "name": "Kobbie Mainoo",
+          "nameZh": "科比·梅努",
+          "shortName": "K. Mainoo",
+          "shortNameZh": "梅努",
+          "jersey": "37",
           "position": "Midfielder",
-          "age": 29,
-          "nationality": "Belgium",
-          "nationalityZh": "比利时",
-          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
-          "headshot": "https://images.fotmob.com/image_resources/playerimages/465960.png",
+          "age": 21,
+          "nationality": "England",
+          "nationalityZh": "英格兰",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/1292810.png",
           "statusType": "available",
           "statusLabel": "可用",
           "availabilityScore": 90,
@@ -56756,18 +56735,18 @@
           "role": "中场"
         },
         {
-          "id": "276327",
-          "name": "Joshua Zirkzee",
-          "nameZh": "约书亚·齐尔克泽",
-          "shortName": "J. Zirkzee",
-          "shortNameZh": "齐尔克泽",
-          "jersey": "11",
+          "id": "230945",
+          "name": "Marcus Rashford",
+          "nameZh": "马库斯·拉什福德",
+          "shortName": "M. Rashford",
+          "shortNameZh": "拉什福德",
+          "jersey": "9",
           "position": "Forward",
-          "age": 25,
-          "nationality": "Netherlands",
-          "nationalityZh": "荷兰",
-          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
-          "headshot": "https://images.fotmob.com/image_resources/playerimages/950830.png",
+          "age": 29,
+          "nationality": "England",
+          "nationalityZh": "英格兰",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/696365.png",
           "statusType": "available",
           "statusLabel": "可用",
           "availabilityScore": 90,
@@ -56820,7 +56799,7 @@
         },
         {
           "label": "经验值",
-          "value": 83
+          "value": 84
         },
         {
           "label": "攻守平衡",

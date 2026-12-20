@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:15:24.609Z",
+  "updatedAt": "2026-12-20T04:56:53.672Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -53853,6 +53853,13 @@
   ],
   "news": [
     {
+      "title": "Mikel Arteta on 7 years at Arsenal, being 'guided' by Man United's Pochettino",
+      "published": "2026-12-19T22:45:39Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50825838/mikel-arteta-arsenal-man-united-pochettino",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1761897_1296x729_16-9.jpg",
+      "titleZh": "Mikel Arteta on 7 years at Arsenal, being 'guided' by Man United's Pochettino"
+    },
+    {
       "title": "Mauricio Pochettino vows not to punish Man United players like schoolchildren",
       "published": "2026-12-19T13:20:18Z",
       "url": "https://www.espn.com/soccer/story/_/id/50826583/man-united-mauricio-pochettino-premier-league",
@@ -53928,13 +53935,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50809148/paul-scholes-rooney-man-united-fernandes-shaw-rashford",
       "image": "https://a.espncdn.com/photo/2026/1217/r1761159_1296x729_16-9.jpg",
       "titleZh": "保罗·斯科尔斯支持韦恩·鲁尼批评表现不佳的曼联球员"
-    },
-    {
-      "title": "Jermain Defoe reflects on failed Man United move: 'I wanted it to happen'",
-      "published": "2026-12-17T13:01:22Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50808567/jermain-defoe-man-united-west-ham-tottenham-england",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761097_4_1296x729_16-9.jpg",
-      "titleZh": "杰梅因·德福谈论未能成行的曼联转会：“我希望这能成真”"
     }
   ],
   "transfers": [

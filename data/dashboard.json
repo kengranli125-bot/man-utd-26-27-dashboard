@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:56:53.672Z",
+  "updatedAt": "2026-12-20T12:11:48.269Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -53853,11 +53853,18 @@
   ],
   "news": [
     {
+      "title": "Matheus Cunha: Relegation 'a worry' - we 'forgot what Man United is'",
+      "published": "2026-12-20T08:00:11Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50827274/man-united-matheus-cunha-premier-league-relegation",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757331_1296x729_16-9.jpg",
+      "titleZh": "马特乌斯·库尼亚：降级“令人担忧”——我们“忘记了曼联是什么样的球队”"
+    },
+    {
       "title": "Mikel Arteta on 7 years at Arsenal, being 'guided' by Man United's Pochettino",
       "published": "2026-12-19T22:45:39Z",
       "url": "https://www.espn.com/soccer/story/_/id/50825838/mikel-arteta-arsenal-man-united-pochettino",
       "image": "https://a.espncdn.com/photo/2026/1219/r1761897_1296x729_16-9.jpg",
-      "titleZh": "Mikel Arteta on 7 years at Arsenal, being 'guided' by Man United's Pochettino"
+      "titleZh": "米克尔·阿尔特塔在阿森纳的7年，受到曼联的波切蒂诺“指导”"
     },
     {
       "title": "Mauricio Pochettino vows not to punish Man United players like schoolchildren",
@@ -53928,13 +53935,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50811182/paul-ince-england-manchester-united-liverpool",
       "image": "https://a.espncdn.com/photo/2026/1217/r1761278_1296x729_16-9.jpg",
       "titleZh": "英格兰前队长保罗·因斯（Paul Ince）因殴打警察和交通违章行为被起诉"
-    },
-    {
-      "title": "Paul Scholes backs Wayne Rooney on blasting underperforming Man United players",
-      "published": "2026-12-17T14:44:55Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50809148/paul-scholes-rooney-man-united-fernandes-shaw-rashford",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761159_1296x729_16-9.jpg",
-      "titleZh": "保罗·斯科尔斯支持韦恩·鲁尼批评表现不佳的曼联球员"
     }
   ],
   "transfers": [
@@ -54158,23 +54158,6 @@
       "availabilityScore": 90
     },
     {
-      "id": "167127",
-      "name": "Luke Shaw",
-      "nameZh": "卢克·肖",
-      "shortName": "L. Shaw",
-      "shortNameZh": "卢克·肖",
-      "jersey": "23",
-      "position": "Defender",
-      "age": 31,
-      "nationality": "England",
-      "nationalityZh": "英格兰",
-      "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
-      "headshot": "https://images.fotmob.com/image_resources/playerimages/362694.png",
-      "statusType": "available",
-      "statusLabel": "可用",
-      "availabilityScore": 90
-    },
-    {
       "id": "356044",
       "name": "Ayden Heaven",
       "nameZh": "艾登·赫文",
@@ -54267,7 +54250,7 @@
       "shortNameZh": "Thwaites",
       "jersey": "0",
       "position": "Midfielder",
-      "age": 18,
+      "age": 19,
       "nationality": "England",
       "nationalityZh": "英格兰",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
@@ -54357,6 +54340,23 @@
       "nationalityZh": "喀麦隆",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crm.png",
       "headshot": "",
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
+    },
+    {
+      "id": "167127",
+      "name": "Luke Shaw",
+      "nameZh": "卢克·肖",
+      "shortName": "L. Shaw",
+      "shortNameZh": "卢克·肖",
+      "jersey": "23",
+      "position": "Midfielder",
+      "age": 31,
+      "nationality": "England",
+      "nationalityZh": "英格兰",
+      "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+      "headshot": "https://images.fotmob.com/image_resources/playerimages/362694.png",
       "statusType": "available",
       "statusLabel": "可用",
       "availabilityScore": 90
@@ -54942,7 +54942,7 @@
           "shortName": "L. Shaw",
           "shortNameZh": "卢克·肖",
           "jersey": "23",
-          "position": "Defender",
+          "position": "Midfielder",
           "age": 31,
           "nationality": "England",
           "nationalityZh": "英格兰",

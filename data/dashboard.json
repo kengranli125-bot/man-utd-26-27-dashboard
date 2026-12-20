@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-20T12:11:48.269Z",
+  "updatedAt": "2026-12-20T17:20:21.400Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
   "summary": {
-    "position": 19,
+    "position": 20,
     "played": 15,
     "points": 11,
     "goalDifference": -13
@@ -52438,7 +52438,510 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
         "score": null
       },
-      "lineups": []
+      "lineups": [
+        {
+          "teamId": "359",
+          "teamName": "Arsenal",
+          "logo": "",
+          "formation": "4-2-3-1",
+          "confirmed": true,
+          "starters": [
+            {
+              "id": "196176",
+              "name": "David Raya",
+              "nameZh": "David Raya",
+              "jersey": "1",
+              "position": "G",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "236322",
+              "name": "Gabriel Magalhães",
+              "nameZh": "Gabriel Magalhães",
+              "jersey": "6",
+              "position": "CD-L",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "231859",
+              "name": "Ezri Konsa",
+              "nameZh": "Ezri Konsa",
+              "jersey": "15",
+              "position": "CD-R",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "292062",
+              "name": "Piero Hincapié",
+              "nameZh": "Piero Hincapié",
+              "jersey": "5",
+              "position": "LB",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "241077",
+              "name": "Ben White",
+              "nameZh": "Ben White",
+              "jersey": "4",
+              "position": "RB",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "203669",
+              "name": "Martin Ødegaard",
+              "nameZh": "Martin Ødegaard",
+              "jersey": "8",
+              "position": "AM",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "218522",
+              "name": "Bruno Guimarães",
+              "nameZh": "Bruno Guimarães",
+              "jersey": "39",
+              "position": "LM",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "238262",
+              "name": "Declan Rice",
+              "nameZh": "Declan Rice",
+              "jersey": "41",
+              "position": "RM",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "231182",
+              "name": "Kai Havertz",
+              "nameZh": "Kai Havertz",
+              "jersey": "29",
+              "position": "F",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "303793",
+              "name": "Christos Tzolis",
+              "nameZh": "Christos Tzolis",
+              "jersey": "17",
+              "position": "AM-L",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "293236",
+              "name": "Noni Madueke",
+              "nameZh": "Noni Madueke",
+              "jersey": "20",
+              "position": "AM-R",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            }
+          ],
+          "substitutes": [
+            {
+              "id": "251400",
+              "name": "Eberechi Eze",
+              "nameZh": "Eberechi Eze",
+              "jersey": "10",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "209581",
+              "name": "Mikel Merino",
+              "nameZh": "Mikel Merino",
+              "jersey": "23",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "169532",
+              "name": "Kepa Arrizabalaga",
+              "nameZh": "Kepa Arrizabalaga",
+              "jersey": "13",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "287266",
+              "name": "Martín Zubimendi",
+              "nameZh": "Martín Zubimendi",
+              "jersey": "36",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "282716",
+              "name": "Jurriën Timber",
+              "nameZh": "Jurriën Timber",
+              "jersey": "12",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "277385",
+              "name": "William Saliba",
+              "nameZh": "William Saliba",
+              "jersey": "2",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "258906",
+              "name": "Viktor Gyökeres",
+              "nameZh": "Viktor Gyökeres",
+              "jersey": "14",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "298329",
+              "name": "Riccardo Calafiori",
+              "nameZh": "Riccardo Calafiori",
+              "jersey": "33",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "397263",
+              "name": "Max Dowman",
+              "nameZh": "Max Dowman",
+              "jersey": "56",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            }
+          ]
+        },
+        {
+          "teamId": "360",
+          "teamName": "Manchester United",
+          "logo": "",
+          "formation": "4-2-3-1",
+          "confirmed": true,
+          "starters": [
+            {
+              "id": "301425",
+              "name": "Senne Lammens",
+              "nameZh": "森内·拉门斯",
+              "jersey": "1",
+              "position": "G",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "167127",
+              "name": "Luke Shaw",
+              "nameZh": "卢克·肖",
+              "jersey": "23",
+              "position": "CD-L",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "157073",
+              "name": "Harry Maguire",
+              "nameZh": "哈里·马奎尔",
+              "jersey": "5",
+              "position": "CD-R",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "238902",
+              "name": "Diogo Dalot",
+              "nameZh": "迪奥戈·达洛特",
+              "jersey": "2",
+              "position": "LB",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "239350",
+              "name": "Noussair Mazraoui",
+              "nameZh": "努赛尔·马兹拉维",
+              "jersey": "3",
+              "position": "RB",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "124091",
+              "name": "Bruno Fernandes",
+              "nameZh": "布鲁诺·费尔南德斯",
+              "jersey": "8",
+              "position": "AM",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "314858",
+              "name": "Andrey Santos",
+              "nameZh": "安德烈·桑托斯",
+              "jersey": "17",
+              "position": "LM",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "328466",
+              "name": "Kobbie Mainoo",
+              "nameZh": "科比·梅努",
+              "jersey": "37",
+              "position": "RM",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "230945",
+              "name": "Marcus Rashford",
+              "nameZh": "马库斯·拉什福德",
+              "jersey": "9",
+              "position": "F",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "231167",
+              "name": "Mason Mount",
+              "nameZh": "梅森·芒特",
+              "jersey": "7",
+              "position": "AM-L",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "271170",
+              "name": "Bryan Mbeumo",
+              "nameZh": "布莱恩·姆伯莫",
+              "jersey": "19",
+              "position": "AM-R",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            }
+          ],
+          "substitutes": [
+            {
+              "id": "259902",
+              "name": "Matheus Cunha",
+              "nameZh": "马特乌斯·库尼亚",
+              "jersey": "10",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "366781",
+              "name": "Patrick Dorgu",
+              "nameZh": "帕特里克·多尔古",
+              "jersey": "13",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "356044",
+              "name": "Ayden Heaven",
+              "nameZh": "艾登·赫文",
+              "jersey": "26",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "193297",
+              "name": "Youri Tielemans",
+              "nameZh": "尤里·蒂勒曼斯",
+              "jersey": "18",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "291630",
+              "name": "Amad Diallo",
+              "nameZh": "阿马德·迪亚洛",
+              "jersey": "16",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "397133",
+              "name": "Reece Munro",
+              "nameZh": "Reece Munro",
+              "jersey": "55",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "358180",
+              "name": "Shea Lacey",
+              "nameZh": "Shea Lacey",
+              "jersey": "31",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "276327",
+              "name": "Joshua Zirkzee",
+              "nameZh": "约书亚·齐尔克泽",
+              "jersey": "11",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "130877",
+              "name": "Karl Darlow",
+              "nameZh": "卡尔·达洛",
+              "jersey": "12",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "401879195",
@@ -53045,30 +53548,30 @@
       "points": 31
     },
     {
+      "id": "331",
+      "name": "Brighton & Hove Albion",
+      "nameZh": "布莱顿",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+      "position": 3,
+      "played": 16,
+      "wins": 9,
+      "draws": 3,
+      "losses": 4,
+      "goalDifference": 21,
+      "points": 30
+    },
+    {
       "id": "364",
       "name": "Liverpool",
       "nameZh": "利物浦",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-      "position": 3,
+      "position": 4,
       "played": 16,
       "wins": 8,
       "draws": 5,
       "losses": 3,
       "goalDifference": 7,
       "points": 29
-    },
-    {
-      "id": "331",
-      "name": "Brighton & Hove Albion",
-      "nameZh": "布莱顿",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-      "position": 4,
-      "played": 15,
-      "wins": 8,
-      "draws": 3,
-      "losses": 4,
-      "goalDifference": 17,
-      "points": 27
     },
     {
       "id": "357",
@@ -53175,16 +53678,29 @@
       "points": 20
     },
     {
+      "id": "393",
+      "name": "Nottingham Forest",
+      "nameZh": "诺丁汉森林",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+      "position": 13,
+      "played": 16,
+      "wins": 4,
+      "draws": 6,
+      "losses": 6,
+      "goalDifference": -4,
+      "points": 18
+    },
+    {
       "id": "368",
       "name": "Everton",
       "nameZh": "埃弗顿",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-      "position": 13,
-      "played": 15,
+      "position": 14,
+      "played": 16,
       "wins": 4,
       "draws": 6,
-      "losses": 5,
-      "goalDifference": -4,
+      "losses": 6,
+      "goalDifference": -5,
       "points": 18
     },
     {
@@ -53192,7 +53708,7 @@
       "name": "Coventry City",
       "nameZh": "考文垂",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-      "position": 14,
+      "position": 15,
       "played": 16,
       "wins": 5,
       "draws": 1,
@@ -53201,24 +53717,24 @@
       "points": 16
     },
     {
-      "id": "393",
-      "name": "Nottingham Forest",
-      "nameZh": "诺丁汉森林",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-      "position": 15,
-      "played": 15,
+      "id": "366",
+      "name": "Sunderland",
+      "nameZh": "桑德兰",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+      "position": 16,
+      "played": 16,
       "wins": 3,
-      "draws": 6,
-      "losses": 6,
-      "goalDifference": -5,
-      "points": 15
+      "draws": 5,
+      "losses": 8,
+      "goalDifference": -11,
+      "points": 14
     },
     {
       "id": "370",
       "name": "Fulham",
       "nameZh": "富勒姆",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-      "position": 16,
+      "position": 17,
       "played": 16,
       "wins": 2,
       "draws": 7,
@@ -53227,29 +53743,29 @@
       "points": 13
     },
     {
-      "id": "366",
-      "name": "Sunderland",
-      "nameZh": "桑德兰",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-      "position": 17,
-      "played": 15,
+      "id": "384",
+      "name": "Crystal Palace",
+      "nameZh": "水晶宫",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+      "position": 18,
+      "played": 16,
       "wins": 3,
-      "draws": 4,
-      "losses": 8,
-      "goalDifference": -11,
-      "points": 13
+      "draws": 3,
+      "losses": 10,
+      "goalDifference": -16,
+      "points": 12
     },
     {
       "id": "373",
       "name": "Ipswich Town",
       "nameZh": "伊普斯维奇",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-      "position": 18,
-      "played": 15,
+      "position": 19,
+      "played": 16,
       "wins": 3,
       "draws": 3,
-      "losses": 9,
-      "goalDifference": -13,
+      "losses": 10,
+      "goalDifference": -17,
       "points": 12
     },
     {
@@ -53257,25 +53773,12 @@
       "name": "Manchester United",
       "nameZh": "曼联",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-      "position": 19,
+      "position": 20,
       "played": 15,
       "wins": 2,
       "draws": 5,
       "losses": 8,
       "goalDifference": -13,
-      "points": 11
-    },
-    {
-      "id": "384",
-      "name": "Crystal Palace",
-      "nameZh": "水晶宫",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-      "position": 20,
-      "played": 15,
-      "wins": 3,
-      "draws": 2,
-      "losses": 10,
-      "goalDifference": -16,
       "points": 11
     }
   ],
@@ -53853,6 +54356,34 @@
   ],
   "news": [
     {
+      "title": "Premier League live updates: Can Arsenal keep Man United bottom of the table?",
+      "published": "2026-12-20T16:46:16Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50801001/premier-league-live-updates-arsenal-manchester-united",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762378_2_1296x729_16-9.jpg",
+      "titleZh": "英超联赛实时更新：阿森纳能否让曼联继续垫底？"
+    },
+    {
+      "title": "Arsenal vs. Man United LIVE: Premier League updates, score and commentary",
+      "published": "2026-12-20T16:44:12Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50837700/arsenal-man-united-live-premier-league-updates-result",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762377_1296x729_16-9.jpg",
+      "titleZh": "阿森纳对曼联直播：英超最新消息、比分和解说"
+    },
+    {
+      "title": "Arsenal vs. Man United team news, lineups: Marcus Rashford starts",
+      "published": "2026-12-20T15:31:31Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50837657/marcus-rashford-starts-arsenal-vs-manchester-united-team-news",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762327_1296x729_16-9.jpg",
+      "titleZh": "阿森纳对曼联球队消息、阵容：马库斯·拉什福德首发"
+    },
+    {
+      "title": "Carlos Tevez farewell match: Who's playing with Messi, how to watch, kickoff time",
+      "published": "2026-12-20T13:52:21Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50780601/carlos-tevez-farewell-match-lionel-messi-disney",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761643_1296x729_16-9.jpg",
+      "titleZh": "卡洛斯·特维斯告别赛：谁将与梅西同场竞技，如何观看，开球时间"
+    },
+    {
       "title": "Matheus Cunha: Relegation 'a worry' - we 'forgot what Man United is'",
       "published": "2026-12-20T08:00:11Z",
       "url": "https://www.espn.com/soccer/story/_/id/50827274/man-united-matheus-cunha-premier-league-relegation",
@@ -53872,13 +54403,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50826583/man-united-mauricio-pochettino-premier-league",
       "image": "https://a.espncdn.com/photo/2026/1130/r1753577_1296x729_16-9.jpg",
       "titleZh": "毛里西奥·波切蒂诺誓言不会像对待小学生那样惩罚曼联球员"
-    },
-    {
-      "title": "Carlos Tevez farewell match: Who's playing with Messi, how to watch, kickoff time",
-      "published": "2026-12-19T12:46:09Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50780601/carlos-tevez-farewell-match-lionel-messi-disney",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761643_1296x729_16-9.jpg",
-      "titleZh": "卡洛斯·特维斯告别赛：谁将与梅西同场竞技，如何观看，开球时间"
     },
     {
       "title": "Transfer rumors, news: Arsenal, Man United eye Ollie Watkins after teammate row",
@@ -53914,27 +54438,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50817141/man-united-transfers-mauricio-pochettino-premier-league",
       "image": "https://a.espncdn.com/photo/2026/1205/r1755972_1296x729_16-9.jpg",
       "titleZh": "毛里西奥·波切蒂诺：曼联的转会并非“唯一的生存之道”"
-    },
-    {
-      "title": "Are Man United right to target Simakan in January?",
-      "published": "2026-12-17T23:20:58Z",
-      "url": "https://www.espn.com/video/clip/_/id/50813090/are-man-united-right-target-simakan-january",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/dm_261217_COM_SOC_Analysis_Are_Man_United_right_to_target_Simakan_in_January3F__GLOBAL_2026-12-17/dm_261217_COM_SOC_Analysis_Are_Man_United_right_to_target_Simakan_in_January3F__GLOBAL_2026-12-17.jpg",
-      "titleZh": "曼联在 1 月份瞄准西马康是否正确？"
-    },
-    {
-      "title": "Transfer rumors, news: Man United looking to Saudi Arabia for new center back",
-      "published": "2026-12-17T21:23:42Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761335_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：曼联盯上多特蒙德后卫尼科·施洛特贝克"
-    },
-    {
-      "title": "Ex-England captain Paul Ince charged over assaulting police officer, motoring offences",
-      "published": "2026-12-17T19:25:08Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50811182/paul-ince-england-manchester-united-liverpool",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761278_1296x729_16-9.jpg",
-      "titleZh": "英格兰前队长保罗·因斯（Paul Ince）因殴打警察和交通违章行为被起诉"
     }
   ],
   "transfers": [
@@ -53954,16 +54457,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50817141/man-united-transfers-mauricio-pochettino-premier-league",
       "image": "https://a.espncdn.com/photo/2026/1205/r1755972_1296x729_16-9.jpg",
       "titleZh": "毛里西奥·波切蒂诺：曼联的转会并非“唯一的生存之道”",
-      "player": "",
-      "status": "推进中",
-      "statusType": "progress"
-    },
-    {
-      "title": "Transfer rumors, news: Man United looking to Saudi Arabia for new center back",
-      "published": "2026-12-17T21:23:42Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761335_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：曼联盯上多特蒙德后卫尼科·施洛特贝克",
       "player": "",
       "status": "推进中",
       "statusType": "progress"

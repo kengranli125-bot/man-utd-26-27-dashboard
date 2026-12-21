@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:34:46.843Z",
+  "updatedAt": "2026-12-21T05:36:47.691Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -54184,7 +54184,7 @@
             ]
           }
         ],
-        "generatedAt": "2026-12-20T21:34:44.968Z"
+        "generatedAt": "2026-12-21T05:36:46.646Z"
       }
     },
     {
@@ -55600,6 +55600,20 @@
   ],
   "news": [
     {
+      "title": "Arsenal keep Man United bottom of the table at Christmas",
+      "published": "2026-12-20T22:08:46Z",
+      "url": "https://www.espn.com/video/clip/_/id/50841428/arsenal-keep-man-united-bottom-table-christmas",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_EPL_Highlight_Arsenal_keep_Man_United_bottom_of_the_table_at_Christmas_20261221_AUS_ONLY/dm_261220_EPL_Highlight_Arsenal_keep_Man_United_bottom_of_the_table_at_Christmas_20261221_AUS_ONLY.jpg",
+      "titleZh": "阿森纳让曼联在圣诞节时仍垫底"
+    },
+    {
+      "title": "Pochettino: Bottom at Christmas a 'disaster' for Man United",
+      "published": "2026-12-20T21:22:24Z",
+      "url": "https://www.espn.com/video/clip/_/id/50840730/bottom-christmas-disaster-man-united",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Presser_Pochettino_Bottom_at_Christmas_a_disaster_for_Man_United_20261220_GLOBAL/dm_261220_COM_SOC_Presser_Pochettino_Bottom_at_Christmas_a_disaster_for_Man_United_20261220_GLOBAL.jpg",
+      "titleZh": "波切蒂诺：曼联在圣诞节排名垫底是一场“灾难”"
+    },
+    {
       "title": "Mikel Arteta: 'Never a penalty' on Harry Maguire in Arsenal win",
       "published": "2026-12-20T20:10:55Z",
       "url": "https://www.espn.com/soccer/story/_/id/50839608/arteta-gabriel-foul-maguire-never-penalty",
@@ -55607,8 +55621,8 @@
       "titleZh": "米克尔·阿尔特塔：在阿森纳获胜的比赛中，哈里·马奎尔“绝不是犯规”。"
     },
     {
-      "title": "Mauricio Pochettino: 20th a 'disaster' but Man United will survive",
-      "published": "2026-12-20T20:01:21Z",
+      "title": "Mauricio Pochettino: Bottom three a 'disaster' but Man United will survive",
+      "published": "2026-12-20T22:02:48Z",
       "url": "https://www.espn.com/soccer/story/_/id/50839496/mauricio-pochettino-man-united-relegation",
       "image": "https://a.espncdn.com/photo/2026/1220/r1762442_1296x729_16-9.jpg",
       "titleZh": "毛里西奥·波切蒂诺：排名第20名是“灾难”，但曼联会挺过去"
@@ -55622,7 +55636,7 @@
     },
     {
       "title": "Bruno Fernandes: Relegation 'won't happen' to Man United",
-      "published": "2026-12-20T20:06:56Z",
+      "published": "2026-12-20T21:27:04Z",
       "url": "https://www.espn.com/soccer/story/_/id/50839275/bruno-fernandes-man-united-relegation",
       "image": "https://a.espncdn.com/photo/2026/1220/r1762429_1296x729_16-9.jpg",
       "titleZh": "布鲁诺·费尔南德斯：曼联“不会”降级"
@@ -55650,7 +55664,7 @@
     },
     {
       "title": "Man United bottom of Premier League at Christmas, relegation fear intensifies",
-      "published": "2026-12-20T20:18:38Z",
+      "published": "2026-12-21T02:11:27Z",
       "url": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
       "image": "https://a.espncdn.com/photo/2026/1220/r1762414_1296x729_16-9.jpg",
       "titleZh": "曼联在圣诞节时排名英超垫底，保级压力加剧"
@@ -55668,20 +55682,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50801001/premier-league-live-updates-arsenal-manchester-united",
       "image": "https://a.espncdn.com/photo/2026/1220/r1762378_2_1296x729_16-9.jpg",
       "titleZh": "英超联赛实时更新：阿森纳能否让曼联继续垫底？"
-    },
-    {
-      "title": "VAR review: Man United fortunate to get penalty decision in defeat at Arsenal",
-      "published": "2026-12-20T19:42:46Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762412_1296x729_16-9.jpg",
-      "titleZh": "VAR 回顾：曼联在输给阿森纳的比赛中幸运地获得点球判罚"
-    },
-    {
-      "title": "Arsenal vs. Man United team news, lineups: Marcus Rashford starts",
-      "published": "2026-12-20T15:31:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50837657/marcus-rashford-starts-arsenal-vs-manchester-united-team-news",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762327_1296x729_16-9.jpg",
-      "titleZh": "阿森纳对曼联球队消息、阵容：马库斯·拉什福德首发"
     }
   ],
   "transfers": [],

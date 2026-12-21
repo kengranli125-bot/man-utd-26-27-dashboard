@@ -56299,6 +56299,18 @@
   ],
   "journalists": [
     {
+      "id": "Laurie Whitwell:CBMiwAFBVV95cUxOOWlDalFlWlN1ZldYUFJwWjlRSmxhZmU4MW5fNWE5bVpEM1REb0xBb29iT2hBVjZjTWtYVjF2bTRVQnUwQXAzY0xBSjhnM015VHhVTjRMaWd2bFc5VldRZWpvMW9Rb1BtZG9XVzNqZjgyVS1DWFJQQU40WUNDZlFIWk1nbllWOXBkTTE3WDQtMlJ6QXZuY05zaHJrdXZSMDFuOUhtRzZpYWJXT0tMSF9xLThENlEwNk1TWnp6SGl2eUc",
+      "reporter": "Laurie Whitwell",
+      "reporterZh": "劳里·惠特韦尔",
+      "reporterOutlet": "The Athletic 曼联跟队",
+      "source": "The New York Times",
+      "tier": 1,
+      "title": "Manchester United. Bottom. But better",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOWlDalFlWlN1ZldYUFJwWjlRSmxhZmU4MW5fNWE5bVpEM1REb0xBb29iT2hBVjZjTWtYVjF2bTRVQnUwQXAzY0xBSjhnM015VHhVTjRMaWd2bFc5VldRZWpvMW9Rb1BtZG9XVzNqZjgyVS1DWFJQQU40WUNDZlFIWk1nbllWOXBkTTE3WDQtMlJ6QXZuY05zaHJrdXZSMDFuOUhtRzZpYWJXT0tMSF9xLThENlEwNk1TWnp6SGl2eUc?oc=5",
+      "published": "2026-12-21T07:09:29.000Z",
+      "titleZh": "曼联。垫底。但有所好转。"
+    },
+    {
       "id": "David Ornstein:CBMinAFBVV95cUxOLV9fQzRFR0NpcEQ4Z1g1cFpuaGNFaUE5Rkp4eWQ4ZGxzRTFuQjB1NWxvbWZpZU5zMFlZT0VyNFp5eV9LZ2FtRkZtb3VKM044NTMxV3lZRmpkanYzTXdpQ0Nya01CNk5LT0lqYm9FTmhSZC0weHg2SmNiWEVDQkJoUnpRalhOdVplb2tnWWFELWVPa1N3aXNfNE0zS1k",
       "reporter": "David Ornstein",
       "reporterZh": "大卫·奥恩斯坦",
@@ -56527,12 +56539,24 @@
       "titleZh": "曼联：罗马诺确认1月预算，目前关键在于出售无关紧要的明星球员"
     },
     {
-      "id": "Laurie Whitwell:CBMirAFBVV95cUxPMk5iamZYakQ4bWxBR2RrenNkMHZITlFsNWtsVTNBaEFMbi1kRDA2SElhMVVHRW4wa242WHpjRjI1S2NLRzFQNVZoc1d5TXQyMkdFb2gyUW9xRVJzdjZQUy1WZmxpRGFZWDIwdnNyYUIxMncxTVlURWpQWGFFZzRQN016VU80c3lfTUZFTEJsOHZyTjVuc3l1VFhNWUZ6dzdGOEozaUNVTnBIOTFR",
-      "reporter": "Laurie Whitwell",
-      "reporterZh": "劳里·惠特韦尔",
-      "reporterOutlet": "The Athletic 曼联跟队",
-      "source": "The New York Times",
+      "id": "Fabrizio Romano:CBMipwFBVV95cUxOUDN2enRuajVKNHozMXdUb0dCMGtmbVdfemg2b1dNRWVXbGdwbW1JcjdLb1NEc3lEQmYtX3VicWZIdGI3cG9DVTI3SDR6eDhYUW5tXzFNSExnYWdjQXJfN3o5TzNnX0x1MjZ6c1dvYUZkb1k3T3hjdm5LX2RHU28yRXNHa0F6eW40WUNJeDE5ZmlyU3pxMGl5OVk1VHVBbUlIMUJ5dnAwMA",
+      "reporter": "Fabrizio Romano",
+      "reporterZh": "法布里齐奥·罗马诺",
+      "reporterOutlet": "国际转会记者",
+      "source": "TEAMtalk",
       "tier": 1,
+      "title": "Fabrizio Romano reveals Man Utd transfer call on Ayden Heaven",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUDN2enRuajVKNHozMXdUb0dCMGtmbVdfemg2b1dNRWVXbGdwbW1JcjdLb1NEc3lEQmYtX3VicWZIdGI3cG9DVTI3SDR6eDhYUW5tXzFNSExnYWdjQXJfN3o5TzNnX0x1MjZ6c1dvYUZkb1k3T3hjdm5LX2RHU28yRXNHa0F6eW40WUNJeDE5ZmlyU3pxMGl5OVk1VHVBbUlIMUJ5dnAwMA?oc=5",
+      "published": "2026-12-16T07:05:15.000Z",
+      "titleZh": "法布里齐奥·罗马诺透露曼联对艾登·海文的转会意向"
+    },
+    {
+      "id": "Carl Anka:CBMirAFBVV95cUxPMk5iamZYakQ4bWxBR2RrenNkMHZITlFsNWtsVTNBaEFMbi1kRDA2SElhMVVHRW4wa242WHpjRjI1S2NLRzFQNVZoc1d5TXQyMkdFb2gyUW9xRVJzdjZQUy1WZmxpRGFZWDIwdnNyYUIxMncxTVlURWpQWGFFZzRQN016VU80c3lfTUZFTEJsOHZyTjVuc3l1VFhNWUZ6dzdGOEozaUNVTnBIOTFR",
+      "reporter": "Carl Anka",
+      "reporterZh": "卡尔·安卡",
+      "reporterOutlet": "The Athletic",
+      "source": "The New York Times",
+      "tier": 2,
       "title": "Inside Man Utd’s annual staff meeting: Berrada channeling Churchill, pin badges and pay concerns - The Athletic",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMk5iamZYakQ4bWxBR2RrenNkMHZITlFsNWtsVTNBaEFMbi1kRDA2SElhMVVHRW4wa242WHpjRjI1S2NLRzFQNVZoc1d5TXQyMkdFb2gyUW9xRVJzdjZQUy1WZmxpRGFZWDIwdnNyYUIxMncxTVlURWpQWGFFZzRQN016VU80c3lfTUZFTEJsOHZyTjVuc3l1VFhNWUZ6dzdGOEozaUNVTnBIOTFR?oc=5",
       "published": "2026-12-16T06:25:41.000Z",
@@ -56551,43 +56575,19 @@
       "titleZh": "大卫·奥恩斯坦的《The Athletic FC》问答：安东尼奥·努萨是阿森纳在1月份的目标吗？马库斯·里德是谁？"
     },
     {
-      "id": "Rob Dawson:CBMirwFBVV95cUxPbnQ5WXcyaDVQei0ySzdRSzdLR1V1WTZDN045b2ppMnhFaHE5WmdmMmtCVjJDWEdJNU9BeDgyNDM3N3dGUW1ocFg1QXZ5TExyOFUtb2VpVW1WY3RScXUzZVBMdzdNMkd0U29CYXdnWS1zdFRmU3JGOFdaWGdDVjFSNzRUbG0wRENfdUtTUDRiN1lsZzVyek14NmZ4cHIxMEw4czdJZGFJSkUwTXZNSGhZ",
-      "reporter": "Rob Dawson",
-      "reporterZh": "罗布·道森",
-      "reporterOutlet": "ESPN 曼联跟队",
-      "source": "ESPN",
-      "tier": 1,
-      "title": "Mauricio Pochettino considering double training sessions for Man United",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbnQ5WXcyaDVQei0ySzdRSzdLR1V1WTZDN045b2ppMnhFaHE5WmdmMmtCVjJDWEdJNU9BeDgyNDM3N3dGUW1ocFg1QXZ5TExyOFUtb2VpVW1WY3RScXUzZVBMdzdNMkd0U29CYXdnWS1zdFRmU3JGOFdaWGdDVjFSNzRUbG0wRENfdUtTUDRiN1lsZzVyek14NmZ4cHIxMEw4czdJZGFJSkUwTXZNSGhZ?oc=5",
-      "published": "2026-12-14T13:10:00.000Z",
-      "titleZh": "毛里西奥·波切蒂诺正在考虑为曼联安排双重训练课"
-    },
-    {
-      "id": "Simon Stone:CBMiaEFVX3lxTE12Mk8tVEVGeHdXbm4yTG9UT2tHVnBsRTc4WDJhQVRUQVZHZFB2dF8zcDlNLWw4YXE2dnl2RVBqUUFlNjN6dUpwc2xGX3BPWTJpREVFT2pIOWFGR1p4aXVLeG54Y0lmRWp6",
-      "reporter": "Simon Stone",
-      "reporterZh": "西蒙·斯通",
-      "reporterOutlet": "BBC 体育",
-      "source": "BBC",
-      "tier": 1,
-      "title": "Man Utd risk relegation if they can't find answers to defensive mess",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12Mk8tVEVGeHdXbm4yTG9UT2tHVnBsRTc4WDJhQVRUQVZHZFB2dF8zcDlNLWw4YXE2dnl2RVBqUUFlNjN6dUpwc2xGX3BPWTJpREVFT2pIOWFGR1p4aXVLeG54Y0lmRWp6?oc=5",
-      "published": "2026-12-14T13:07:01.000Z",
-      "titleZh": "如果曼联无法解决防守混乱的问题，他们将面临降级的风险。"
-    },
-    {
-      "id": "Chris Wheeler:CBMi-gFBVV95cUxONUV6UVFaYUttYW0wMHh4a3NVa2VYTFdNMmZ2TEFQZlNDdzd5T05FaGNRbjIxQ3E5emQ3ZGVXclR6ZFBtb3JIYWU5cERBOUtEVXBVVkxTYkJiMlMxQTEtTUp5aVI3dlR6Q3FVaTgyQXJyWndfYjFWNXpsNExVZlFfMThmU0lBMjVXeGRUSTlId2ZvbE5pUW9XYUQ4RTBJN0I3UHhyQ3U5dV9Zdzc2Mi1VZFZWWUFxdk5OY1YwN2JCcFpIaTd4WnhfeFlTRWdnTHR3cUJWVWpiazV2eDIyS0dNRkFseGlaRkJQQlZfVUx0a1NCTlhPYWhIUDZn",
+      "id": "Chris Wheeler:CBMiqAFBVV95cUxQNWEzVWVuNkhTWmJfa1B5bEVOOUYxbzVsNloxRjRPVlRGQ00wUDMxYXZvdWk3RDRqWGdERG5FOHpoVzZKVFJ4RjF1R0ZmUWdQTW5QMlNRR0ppOFFIT2dqQmlxaDE5aHlHaVdvWTFtYjJpLXFWUmc5dFlFTnlpdThRZ3lQR3gtdzNKak9fTzc2UjB2M2hKSm50dFF1eTF3WUlTOEZvbnNZVDI",
       "reporter": "Chris Wheeler",
       "reporterZh": "克里斯·惠勒",
       "reporterOutlet": "每日邮报曼联跟队",
       "source": "Daily Mail",
       "tier": 2,
-      "title": "Man United fans rebel against £2bn new stadium",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONUV6UVFaYUttYW0wMHh4a3NVa2VYTFdNMmZ2TEFQZlNDdzd5T05FaGNRbjIxQ3E5emQ3ZGVXclR6ZFBtb3JIYWU5cERBOUtEVXBVVkxTYkJiMlMxQTEtTUp5aVI3dlR6Q3FVaTgyQXJyWndfYjFWNXpsNExVZlFfMThmU0lBMjVXeGRUSTlId2ZvbE5pUW9XYUQ4RTBJN0I3UHhyQ3U5dV9Zdzc2Mi1VZFZWWUFxdk5OY1YwN2JCcFpIaTd4WnhfeFlTRWdnTHR3cUJWVWpiazV2eDIyS0dNRkFseGlaRkJQQlZfVUx0a1NCTlhPYWhIUDZn?oc=5",
-      "published": "2026-12-14T10:59:59.000Z",
-      "titleZh": "曼联球迷反对斥资20亿英镑新建体育场"
+      "title": "Revealed: Man United transfer summit and why Heaven is staying put",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWEzVWVuNkhTWmJfa1B5bEVOOUYxbzVsNloxRjRPVlRGQ00wUDMxYXZvdWk3RDRqWGdERG5FOHpoVzZKVFJ4RjF1R0ZmUWdQTW5QMlNRR0ppOFFIT2dqQmlxaDE5aHlHaVdvWTFtYjJpLXFWUmc5dFlFTnlpdThRZ3lQR3gtdzNKak9fTzc2UjB2M2hKSm50dFF1eTF3WUlTOEZvbnNZVDI?oc=5",
+      "published": "2026-12-15T17:00:46.000Z",
+      "titleZh": "揭秘：曼联转会峰会以及海顿为何留队"
     }
   ],
-  "journalistsUpdatedAt": "2026-12-21T02:44:43.132Z",
+  "journalistsUpdatedAt": "2026-12-21T09:47:57.221Z",
   "predictions": {
     "league": {
       "formation": "4-3-3",

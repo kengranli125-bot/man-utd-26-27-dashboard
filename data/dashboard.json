@@ -56299,13 +56299,37 @@
   ],
   "journalists": [
     {
+      "id": "Rob Dawson:CBMiqAFBVV95cUxPdTZPZEdBSGlhbV80SUVtOFNtS1FwTDNYdTF2bHQxV29tRWIyMUpjT2dRMkpSRFZtUmdUWjNTX2lWNm5obDNRcWQtbmx1Tlc1LXZCbnlBS2tQMVNrWVJlRTlwVmNHM0NvWDlmNVYwSEl5MXdWWHpWNFJrRUQ2M254LUJYRXYtS2hOWWUxTWRTN0t5UTRrNjM0SExzY1JnbVpXZzNMTHZYRDg",
+      "reporter": "Rob Dawson",
+      "reporterZh": "罗布·道森",
+      "reporterOutlet": "ESPN 曼联跟队",
+      "source": "ESPN",
+      "tier": 1,
+      "title": "Man United fans plan another protest before Forest match",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdTZPZEdBSGlhbV80SUVtOFNtS1FwTDNYdTF2bHQxV29tRWIyMUpjT2dRMkpSRFZtUmdUWjNTX2lWNm5obDNRcWQtbmx1Tlc1LXZCbnlBS2tQMVNrWVJlRTlwVmNHM0NvWDlmNVYwSEl5MXdWWHpWNFJrRUQ2M254LUJYRXYtS2hOWWUxTWRTN0t5UTRrNjM0SExzY1JnbVpXZzNMTHZYRDg?oc=5",
+      "published": "2026-12-22T18:25:00.000Z",
+      "titleZh": "曼联球迷计划在对阵诺丁汉森林的比赛前再次举行抗议活动"
+    },
+    {
+      "id": "David Ornstein:CBMilgFBVV95cUxOdUdOVU9kVmQzOGZ5MDE4VmtFTkNHMW9TUHYwRU5adlM3QUpDdWZkaVZJWE4xVWdPY0xTZ2l4N2pNU2JnUHJxR1RPb18wVWdDU3pXdTN1UXdISEpTVUZheVVMU1FVemZOMGw4VjBUd0dLZXRDUnUyM2JYekRWUWJzVmZDZ2xJQk9Dc0RFNkljRzhXcDBlVkE",
+      "reporter": "David Ornstein",
+      "reporterZh": "大卫·奥恩斯坦",
+      "reporterOutlet": "The Athletic",
+      "source": "The New York Times",
+      "tier": 1,
+      "title": "David Ornstein’s The Athletic FC Q&A: Man Utd relegation clauses? Gibbs-White’s future? Liverpool ownership?",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdUdOVU9kVmQzOGZ5MDE4VmtFTkNHMW9TUHYwRU5adlM3QUpDdWZkaVZJWE4xVWdPY0xTZ2l4N2pNU2JnUHJxR1RPb18wVWdDU3pXdTN1UXdISEpTVUZheVVMU1FVemZOMGw4VjBUd0dLZXRDUnUyM2JYekRWUWJzVmZDZ2xJQk9Dc0RFNkljRzhXcDBlVkE?oc=5",
+      "published": "2026-12-22T16:20:09.000Z",
+      "titleZh": "大卫·奥恩斯坦的《The Athletic FC》问答：曼联的降级条款？吉布斯-怀特的未来？利物浦的所有权？"
+    },
+    {
       "id": "Carl Anka:CBMisAFBVV95cUxPRTVhdl9SUUc2WWhuNldJYmcxcVZCcUpaazgzcjAyeGQyZnBQQXllbUQtSjc1b3ZzSzlEWGJSeTRKLV9FRkhqd1J4dnlNcjVwNGU2bFdxNGFQS1pmS2F5Y0lmbVNYbXF3RDd5a3A0MXA0aDZtT09wYk8tMVRXcnNQcnk2dGVtY0RROWYyODFCaXcwWWwyZTloNzlHYk1ua2hld0luRmN1UGY3U2ozYmNNWA",
       "reporter": "Carl Anka",
       "reporterZh": "卡尔·安卡",
       "reporterOutlet": "The Athletic",
       "source": "The New York Times",
       "tier": 2,
-      "title": "Manchester United’s defence: Too quiet, too nervous",
+      "title": "Manchester United’s defence: Too quiet, too nervous - The Athletic",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRTVhdl9SUUc2WWhuNldJYmcxcVZCcUpaazgzcjAyeGQyZnBQQXllbUQtSjc1b3ZzSzlEWGJSeTRKLV9FRkhqd1J4dnlNcjVwNGU2bFdxNGFQS1pmS2F5Y0lmbVNYbXF3RDd5a3A0MXA0aDZtT09wYk8tMVRXcnNQcnk2dGVtY0RROWYyODFCaXcwWWwyZTloNzlHYk1ua2hld0luRmN1UGY3U2ozYmNNWA?oc=5",
       "published": "2026-12-22T13:00:04.000Z",
       "titleZh": "曼联的防守：过于安静，过于紧张"
@@ -56347,18 +56371,6 @@
       "titleZh": "前锋、中后卫和左后卫——曼联在低谷期的1月转会计划"
     },
     {
-      "id": "Laurie Whitwell:CBMiogFBVV95cUxPZ0dyRDJUQ0Z6ekJZQU05Zk1idjVfS0c4OHJlX3FjSXNnT0dBVEI5UVpiYkduaUhON2pRX2kyeHlrMUwwYlhzcm1ENjBHeFE3R05za1ZvanJGT2xrOTgtaDVwbzUwakJ1aEdBVHNtOWZxVWRCYkFxM01ubzhNVUtfcjNQM2pCYjFBWHI5akpjeUpIc09HLTctTm5yTV9iUHhMY3c",
-      "reporter": "Laurie Whitwell",
-      "reporterZh": "劳里·惠特韦尔",
-      "reporterOutlet": "The Athletic 曼联跟队",
-      "source": "The New York Times",
-      "tier": 1,
-      "title": "Manchester United ‘always attractive’ for potential transfers, says Mauricio Pochettino - The Athletic",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ0dyRDJUQ0Z6ekJZQU05Zk1idjVfS0c4OHJlX3FjSXNnT0dBVEI5UVpiYkduaUhON2pRX2kyeHlrMUwwYlhzcm1ENjBHeFE3R05za1ZvanJGT2xrOTgtaDVwbzUwakJ1aEdBVHNtOWZxVWRCYkFxM01ubzhNVUtfcjNQM2pCYjFBWHI5akpjeUpIc09HLTctTm5yTV9iUHhMY3c?oc=5",
-      "published": "2026-12-20T21:41:00.000Z",
-      "titleZh": "毛里西奥·波切蒂诺表示，曼联对潜在转会球员“始终具有吸引力”"
-    },
-    {
       "id": "David Ornstein:CBMinAFBVV95cUxOLV9fQzRFR0NpcEQ4Z1g1cFpuaGNFaUE5Rkp4eWQ4ZGxzRTFuQjB1NWxvbWZpZU5zMFlZT0VyNFp5eV9LZ2FtRkZtb3VKM044NTMxV3lZRmpkanYzTXdpQ0Nya01CNk5LT0lqYm9FTmhSZC0weHg2SmNiWEVDQkJoUnpRalhOdVplb2tnWWFELWVPa1N3aXNfNE0zS1k",
       "reporter": "David Ornstein",
       "reporterZh": "大卫·奥恩斯坦",
@@ -56377,7 +56389,7 @@
       "reporterOutlet": "BBC 体育",
       "source": "BBC",
       "tier": 1,
-      "title": "Man Utd news: Club hit rock bottom but Mauricio Pochettino sure 'disaster' only temporary",
+      "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qN2l5YWYyUnpTR19MSU5uUkFwbi1wTS1veEp4RHpwdzZkQ3RHY01QYmJjTmFjN2NpM0hNYlNhUk1yX2loRkxoakw4Yno0cmJ3TTNUNzZHNXotWGpuUVc2ZEdvRl9Rb3ht?oc=5",
       "published": "2026-12-20T21:04:39.000Z",
       "titleZh": "曼联跌至谷底，但波切蒂诺确信“灾难”只是暂时的"
@@ -56431,6 +56443,18 @@
       "titleZh": "曼联预计将从皇家马德里获得七位数的转会费，用于引进J.J.加布里埃尔——《The Athletic》"
     },
     {
+      "id": "Laurie Whitwell:CBMiogFBVV95cUxPZ0dyRDJUQ0Z6ekJZQU05Zk1idjVfS0c4OHJlX3FjSXNnT0dBVEI5UVpiYkduaUhON2pRX2kyeHlrMUwwYlhzcm1ENjBHeFE3R05za1ZvanJGT2xrOTgtaDVwbzUwakJ1aEdBVHNtOWZxVWRCYkFxM01ubzhNVUtfcjNQM2pCYjFBWHI5akpjeUpIc09HLTctTm5yTV9iUHhMY3c",
+      "reporter": "Laurie Whitwell",
+      "reporterZh": "劳里·惠特韦尔",
+      "reporterOutlet": "The Athletic 曼联跟队",
+      "source": "The New York Times",
+      "tier": 1,
+      "title": "Manchester United ‘always attractive’ for potential transfers, says Mauricio Pochettino - The Athletic",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ0dyRDJUQ0Z6ekJZQU05Zk1idjVfS0c4OHJlX3FjSXNnT0dBVEI5UVpiYkduaUhON2pRX2kyeHlrMUwwYlhzcm1ENjBHeFE3R05za1ZvanJGT2xrOTgtaDVwbzUwakJ1aEdBVHNtOWZxVWRCYkFxM01ubzhNVUtfcjNQM2pCYjFBWHI5akpjeUpIc09HLTctTm5yTV9iUHhMY3c?oc=5",
+      "published": "2026-12-20T08:00:00.000Z",
+      "titleZh": "毛里西奥·波切蒂诺表示，曼联对潜在转会球员“始终具有吸引力”"
+    },
+    {
       "id": "Carl Anka:CBMimAFBVV95cUxQRGVuRWFpaXhUbnVEdmdhQjd2Y0tJR1lPbGp0dW81ZFBfMV96NElSajVSU3FrLVFOd2dBQ2tsRnZfUG40Nks3S0hrY1V5Y3JhRExscVlxU205LTh2czFFakhJM21Gem1qU1JxenQxSVZFSFBSRGdhV0s4VF9PVWl4dlRTTzUyVllpNXRsQzBLc3N3bERYSEtwYw",
       "reporter": "Carl Anka",
       "reporterZh": "卡尔·安卡",
@@ -56453,6 +56477,18 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQzZmWUVMeUlpV1c3eVdLOFdRV0ZjWmpQMkVvSF9QdXR3a19rYXI4bkdmTEpnbHJjZE16eWdIMF9sOVQ3eWFyeXl2ZTc3VDJvRUwxM21PU2twMHRSaF9GMWZHMVVYQUxBQXNXUlBxVEtBUGh1Vk5GeVNCaXBFcE1QWlBIN1YzZkgxMms2bFpXTWo1Wnd1NWl3MktsZk14QQ?oc=5",
       "published": "2026-12-20T07:00:49.000Z",
       "titleZh": "曼联跌入保级泥潭的幕后故事"
+    },
+    {
+      "id": "Chris Wheeler:CBMiugFBVV95cUxQZXRYaExEV0hGSzdIbGx0bDFzYzlicWwzWTdTMnQtRnNzNWFDVVZ3Rm90YXVBOWxtMUh3dU1lVWtnMzRSTHpwR2IwQlFDUWc0VnhwUzhpUEd1X25VYlFOQnNHRmlTeUJIQXR2ZWFvTWFPMDVvaTk0NWU4OVIzemNhNXUxaDIxOHBJQTFHdFhFOVVZck5XeHB5TldCa3ctSXFtakJKR0FaaFBIQi1UUTU1RzAxcERwdWgtM3c",
+      "reporter": "Chris Wheeler",
+      "reporterZh": "克里斯·惠勒",
+      "reporterOutlet": "每日邮报曼联跟队",
+      "source": "Daily Mail",
+      "tier": 2,
+      "title": "Pochettino enforces double training sessions ahead of Arsenal showdown",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZXRYaExEV0hGSzdIbGx0bDFzYzlicWwzWTdTMnQtRnNzNWFDVVZ3Rm90YXVBOWxtMUh3dU1lVWtnMzRSTHpwR2IwQlFDUWc0VnhwUzhpUEd1X25VYlFOQnNHRmlTeUJIQXR2ZWFvTWFPMDVvaTk0NWU4OVIzemNhNXUxaDIxOHBJQTFHdFhFOVVZck5XeHB5TldCa3ctSXFtakJKR0FaaFBIQi1UUTU1RzAxcERwdWgtM3c?oc=5",
+      "published": "2026-12-19T12:00:46.000Z",
+      "titleZh": "波切蒂诺在与阿森纳的对决前安排了双重训练"
     },
     {
       "id": "Chris Wheeler:CBMipwFBVV95cUxPbTdxNFk5QVBhdHR2UE1aUC0teUtjWkdJMkkybG9jLU12cFlDS0haVklwVWk5eGdjOHRsblVDdnZ1OHYwT2x1WFZsOGV4LWlHY3dNTEtORk50c2ZvNFNtVHE5d1ZlRVNJU08ybHlMY0tjVC1YbWNVa1Y1QU9ETXh0VkNYbjJEV0d2cWxWZFRUZ0ZXcE1YNjRVYWJaZnZPdFZuNGtKMFR2MA",
@@ -56549,45 +56585,9 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa0F4WHVQTkhEQjViS2cwZFpqNXV3djZ4Wm5LOTRNYUE0YVFkbkRSaVg3eHZSY3ByTU5WTURFNE55NmNEZVBtWk9LLWs0ZUF6dlAxSXlZaUhRdjl2T3RRNXZxYWVrN19CSERfS3NYT1lwVFRWQjVxWXVpMGl2LXJDSkZfTXJZWWhjaGpOQ0lNNEI0U3VBYkVYTw?oc=5",
       "published": "2026-12-16T13:11:14.000Z",
       "titleZh": "韦恩·鲁尼说得对：曼联对边后卫的要求太高了"
-    },
-    {
-      "id": "Rob Dawson:CBMigwFBVV95cUxOY0FXSmNpSk5LS2l0WDRYSlV3THQteGRHLVNma1NMSUxBTDJnX0J5cWNnYkpZWjJxN08tcEJ3S0VwZ2RIQTY3RG9FS1JRYTJ5cmJYcVhuN0NZRzdtY3hfVDNyNElOcXZjT1JTYmIwTG5kM1BZSklEemVfcXpVUE5IMkphSQ",
-      "reporter": "Rob Dawson",
-      "reporterZh": "罗布·道森",
-      "reporterOutlet": "ESPN 曼联跟队",
-      "source": "ESPN",
-      "tier": 1,
-      "title": "Enzo Maresca: Rayan Aït-Nouri may seek January exit but hasn't asked to leave yet",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY0FXSmNpSk5LS2l0WDRYSlV3THQteGRHLVNma1NMSUxBTDJnX0J5cWNnYkpZWjJxN08tcEJ3S0VwZ2RIQTY3RG9FS1JRYTJ5cmJYcVhuN0NZRzdtY3hfVDNyNElOcXZjT1JTYmIwTG5kM1BZSklEemVfcXpVUE5IMkphSQ?oc=5",
-      "published": "2026-12-16T08:54:00.000Z",
-      "titleZh": "恩佐·马雷斯卡：拉扬·艾特-努里可能寻求在 1 月离队，但尚未提出离队请求"
-    },
-    {
-      "id": "Fabrizio Romano:CBMiuwFBVV95cUxQWGI0Ymp5MTM3dzZRQWZZd2ZwUXp1S25CdWtYSlBBX3o5QmxKN3hQQnNzQjdEZmY1enlmcDR1OHgzWmtvUXpXTElqdllMYXIybTJnNjI0RTFKX0dOOE5uNjFaUE1GbGRNNXFTZ0lFVVkybmhYTEp6czBia0ZpdVNuQ0dNVnlYUUpXZDZNQlZvd2tXdTFpUEtXeWs3alpDM2N0SlZ6ZnNvN0w2b1BaYVd1Q2Z5TGF5Y1lLaG53",
-      "reporter": "Fabrizio Romano",
-      "reporterZh": "法布里齐奥·罗马诺",
-      "reporterOutlet": "国际转会记者",
-      "source": "TEAMtalk",
-      "tier": 1,
-      "title": "Man Utd: Romano confirms January budget with irrelevant star’s sale now key",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWGI0Ymp5MTM3dzZRQWZZd2ZwUXp1S25CdWtYSlBBX3o5QmxKN3hQQnNzQjdEZmY1enlmcDR1OHgzWmtvUXpXTElqdllMYXIybTJnNjI0RTFKX0dOOE5uNjFaUE1GbGRNNXFTZ0lFVVkybmhYTEp6czBia0ZpdVNuQ0dNVnlYUUpXZDZNQlZvd2tXdTFpUEtXeWs3alpDM2N0SlZ6ZnNvN0w2b1BaYVd1Q2Z5TGF5Y1lLaG53?oc=5",
-      "published": "2026-12-16T08:53:15.000Z",
-      "titleZh": "曼联：罗马诺确认1月预算，目前关键在于出售无关紧要的明星球员"
-    },
-    {
-      "id": "Simon Stone:CBMiaEFVX3lxTE9mMUhoUUd5Z2ZZdGYwVFN2MkkyZ3laUFlwS25oOVN0NGJMcFIzemFNTWRjSFlmYWRYU1VCemQ5QzZwMkFfeWJPUGcwdDdoRkJXZTVDbEdpWFNSdVZQejRwVVVyUVg4aTRC",
-      "reporter": "Simon Stone",
-      "reporterZh": "西蒙·斯通",
-      "reporterOutlet": "BBC 体育",
-      "source": "BBC",
-      "tier": 1,
-      "title": "Man Utd: Young players need to push first-team door open",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mMUhoUUd5Z2ZZdGYwVFN2MkkyZ3laUFlwS25oOVN0NGJMcFIzemFNTWRjSFlmYWRYU1VCemQ5QzZwMkFfeWJPUGcwdDdoRkJXZTVDbEdpWFNSdVZQejRwVVVyUVg4aTRC?oc=5",
-      "published": "2026-12-16T07:52:48.000Z",
-      "titleZh": "曼联：年轻球员需要努力争取进入一线队的机会"
     }
   ],
-  "journalistsUpdatedAt": "2026-12-22T15:58:15.632Z",
+  "journalistsUpdatedAt": "2026-12-22T21:24:35.085Z",
   "predictions": {
     "league": {
       "formation": "4-3-3",

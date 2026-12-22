@@ -56305,9 +56305,9 @@
       "reporterOutlet": "The Athletic 曼联跟队",
       "source": "The New York Times",
       "tier": 1,
-      "title": "Manchester United. Bottom. But better",
+      "title": "Manchester United. Bottom. But better - The Athletic",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOWlDalFlWlN1ZldYUFJwWjlRSmxhZmU4MW5fNWE5bVpEM1REb0xBb29iT2hBVjZjTWtYVjF2bTRVQnUwQXAzY0xBSjhnM015VHhVTjRMaWd2bFc5VldRZWpvMW9Rb1BtZG9XVzNqZjgyVS1DWFJQQU40WUNDZlFIWk1nbllWOXBkTTE3WDQtMlJ6QXZuY05zaHJrdXZSMDFuOUhtRzZpYWJXT0tMSF9xLThENlEwNk1TWnp6SGl2eUc?oc=5",
-      "published": "2026-12-21T15:19:57.000Z",
+      "published": "2026-12-21T15:19:00.000Z",
       "titleZh": "曼联。垫底。但有所好转。"
     },
     {
@@ -56431,6 +56431,18 @@
       "titleZh": "曼联跌入保级泥潭的幕后故事"
     },
     {
+      "id": "Chris Wheeler:CBMiugFBVV95cUxQZXRYaExEV0hGSzdIbGx0bDFzYzlicWwzWTdTMnQtRnNzNWFDVVZ3Rm90YXVBOWxtMUh3dU1lVWtnMzRSTHpwR2IwQlFDUWc0VnhwUzhpUEd1X25VYlFOQnNHRmlTeUJIQXR2ZWFvTWFPMDVvaTk0NWU4OVIzemNhNXUxaDIxOHBJQTFHdFhFOVVZck5XeHB5TldCa3ctSXFtakJKR0FaaFBIQi1UUTU1RzAxcERwdWgtM3c",
+      "reporter": "Chris Wheeler",
+      "reporterZh": "克里斯·惠勒",
+      "reporterOutlet": "每日邮报曼联跟队",
+      "source": "Daily Mail",
+      "tier": 2,
+      "title": "Pochettino enforces double training sessions ahead of Arsenal showdown",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZXRYaExEV0hGSzdIbGx0bDFzYzlicWwzWTdTMnQtRnNzNWFDVVZ3Rm90YXVBOWxtMUh3dU1lVWtnMzRSTHpwR2IwQlFDUWc0VnhwUzhpUEd1X25VYlFOQnNHRmlTeUJIQXR2ZWFvTWFPMDVvaTk0NWU4OVIzemNhNXUxaDIxOHBJQTFHdFhFOVVZck5XeHB5TldCa3ctSXFtakJKR0FaaFBIQi1UUTU1RzAxcERwdWgtM3c?oc=5",
+      "published": "2026-12-19T12:00:46.000Z",
+      "titleZh": "Pochettino enforces double training sessions ahead of Arsenal showdown"
+    },
+    {
       "id": "Chris Wheeler:CBMipwFBVV95cUxPbTdxNFk5QVBhdHR2UE1aUC0teUtjWkdJMkkybG9jLU12cFlDS0haVklwVWk5eGdjOHRsblVDdnZ1OHYwT2x1WFZsOGV4LWlHY3dNTEtORk50c2ZvNFNtVHE5d1ZlRVNJU08ybHlMY0tjVC1YbWNVa1Y1QU9ETXh0VkNYbjJEV0d2cWxWZFRUZ0ZXcE1YNjRVYWJaZnZPdFZuNGtKMFR2MA",
       "reporter": "Chris Wheeler",
       "reporterZh": "克里斯·惠勒",
@@ -56455,18 +56467,6 @@
       "titleZh": "曼联转会新闻：实时更新、传闻和交易"
     },
     {
-      "id": "Simon Stone:CBMiaEFVX3lxTE5rWnVWSmRJWWV6WmRWSEN2ODRteGQ5UGVtVFhJVFlyM1R3aS1Ga1E3LWZkVFJxWk1kbW1qTnVoVkFRLUxOWXk1VHA1eEV1S0ZMcWZTZURDQzh5UnJiLUdVd3pFaW5PdkpC",
-      "reporter": "Simon Stone",
-      "reporterZh": "西蒙·斯通",
-      "reporterOutlet": "BBC 体育",
-      "source": "BBC",
-      "tier": 1,
-      "title": "Marcus Rashford: Man Utd boss Mauricio Pochettino happy after talks",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rWnVWSmRJWWV6WmRWSEN2ODRteGQ5UGVtVFhJVFlyM1R3aS1Ga1E3LWZkVFJxWk1kbW1qTnVoVkFRLUxOWXk1VHA1eEV1S0ZMcWZTZURDQzh5UnJiLUdVd3pFaW5PdkpC?oc=5",
-      "published": "2026-12-18T11:37:55.000Z",
-      "titleZh": "马库斯·拉什福德：曼联主帅毛里西奥·波切蒂诺在会谈后感到高兴"
-    },
-    {
       "id": "Rob Dawson:CBMikwFBVV95cUxQVXpWa3ZkYUhTaGJGcVBVZkJuQkp5RDVsOFY5a3RqZEtTaW92Wi1FUVExSGZFZTZoZUgyT3RMZlhzMjJ5Tkh1TEdhQmhQVW5UczJkSXZYbFBLbjlYNWUzT1lQV3NzLWdJQnBVRVhRWHRVZUxzNXNPSC10SUtHalBuU3Qzb0EySlZ2VktiTXZvMHotOGs",
       "reporter": "Rob Dawson",
       "reporterZh": "罗布·道森",
@@ -56489,6 +56489,18 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaUFzbDA0WlExZnBiTkJKeklIQTFfYlR2UmFNTFhZM3A3am9PZmFvbEd0ZG5mbVpBcXZPUTZrTGhhN2NLWWpkcjhUV1l5WmJvZk1TVU5YUzJZWk9LYXJKRlJISjFCbGVYWTRORmdJX3dwVjI4aFdORW5BWHVUTnZuNEtJSk5Ja0dPUkxOY09oc3dxVFZhT1dSUVNxQ2Uyclh1b0UyV0FB?oc=5",
       "published": "2026-12-18T11:05:00.000Z",
       "titleZh": "波切蒂诺：转会不是拯救曼联的“唯一途径”"
+    },
+    {
+      "id": "Simon Stone:CBMiaEFVX3lxTE1ONG9VOHlLMDlKaWs0YklkTk00d1hQeVZqRXMwNWc1ZzkxdmVIQ2JkWWpudTVJLURXM25KLWU5Ri1LNGpJSzYwZ2NUZkNVTERIeWlTaEIyYlp6NmtpcHJVWEoyd2N1LTBm",
+      "reporter": "Simon Stone",
+      "reporterZh": "西蒙·斯通",
+      "reporterOutlet": "BBC 体育",
+      "source": "BBC",
+      "tier": 1,
+      "title": "Man Utd news: January transfer plan",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ONG9VOHlLMDlKaWs0YklkTk00d1hQeVZqRXMwNWc1ZzkxdmVIQ2JkWWpudTVJLURXM25KLWU5Ri1LNGpJSzYwZ2NUZkNVTERIeWlTaEIyYlp6NmtpcHJVWEoyd2N1LTBm?oc=5",
+      "published": "2026-12-18T09:00:39.000Z",
+      "titleZh": "Man Utd news: January transfer plan"
     },
     {
       "id": "Simon Stone:CBMiaEFVX3lxTFBUZHphU2dqVmFwXzdfQjJKZGJmMDFwTmg5OWJ5dncxSXV6MUVJckhGU2M0eEw3aVNYaVR5ZXp1Wlc2aGhZUFBYSU1MMnN5bFItdUg3V0N3Wl9jSGVGMS1wN3IyOGpwLVh3",
@@ -56573,21 +56585,9 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUDN2enRuajVKNHozMXdUb0dCMGtmbVdfemg2b1dNRWVXbGdwbW1JcjdLb1NEc3lEQmYtX3VicWZIdGI3cG9DVTI3SDR6eDhYUW5tXzFNSExnYWdjQXJfN3o5TzNnX0x1MjZ6c1dvYUZkb1k3T3hjdm5LX2RHU28yRXNHa0F6eW40WUNJeDE5ZmlyU3pxMGl5OVk1VHVBbUlIMUJ5dnAwMA?oc=5",
       "published": "2026-12-16T07:05:15.000Z",
       "titleZh": "法布里齐奥·罗马诺透露曼联对艾登·海文的转会意向"
-    },
-    {
-      "id": "Carl Anka:CBMirAFBVV95cUxPMk5iamZYakQ4bWxBR2RrenNkMHZITlFsNWtsVTNBaEFMbi1kRDA2SElhMVVHRW4wa242WHpjRjI1S2NLRzFQNVZoc1d5TXQyMkdFb2gyUW9xRVJzdjZQUy1WZmxpRGFZWDIwdnNyYUIxMncxTVlURWpQWGFFZzRQN016VU80c3lfTUZFTEJsOHZyTjVuc3l1VFhNWUZ6dzdGOEozaUNVTnBIOTFR",
-      "reporter": "Carl Anka",
-      "reporterZh": "卡尔·安卡",
-      "reporterOutlet": "The Athletic",
-      "source": "The New York Times",
-      "tier": 2,
-      "title": "Inside Man Utd’s annual staff meeting: Berrada channeling Churchill, pin badges and pay concerns - The Athletic",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMk5iamZYakQ4bWxBR2RrenNkMHZITlFsNWtsVTNBaEFMbi1kRDA2SElhMVVHRW4wa242WHpjRjI1S2NLRzFQNVZoc1d5TXQyMkdFb2gyUW9xRVJzdjZQUy1WZmxpRGFZWDIwdnNyYUIxMncxTVlURWpQWGFFZzRQN016VU80c3lfTUZFTEJsOHZyTjVuc3l1VFhNWUZ6dzdGOEozaUNVTnBIOTFR?oc=5",
-      "published": "2026-12-16T06:25:41.000Z",
-      "titleZh": "曼联年度员工大会内幕：贝拉达模仿丘吉尔、徽章和薪酬问题——The Athletic"
     }
   ],
-  "journalistsUpdatedAt": "2026-12-21T19:33:30.900Z",
+  "journalistsUpdatedAt": "2026-12-22T01:50:55.794Z",
   "predictions": {
     "league": {
       "formation": "4-3-3",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:45:02.678Z",
+  "updatedAt": "2026-12-23T22:54:26.697Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -55600,6 +55600,13 @@
   ],
   "news": [
     {
+      "title": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
+      "published": "2026-12-23T22:21:03Z",
+      "url": "https://www.espn.com/video/clip/_/id/50869114/lewandowski-transformative-signing-man-utd",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd.jpg",
+      "titleZh": "奥格登：莱万多夫斯基将是曼联的“变革性”签约"
+    },
+    {
       "title": "Man United's Bryan Mbeumo, Leny Yoro fail to beat YouTuber in free-kick challenge",
       "published": "2026-12-23T11:31:02Z",
       "url": "https://www.espn.com/soccer/story/_/id/50865936/man-united-bryan-mbeumo-leny-yoro",
@@ -55612,13 +55619,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50865886/manchester-united-crystal-palace-penalty-premier-league",
       "image": "https://a.espncdn.com/photo/2026/1223/r1763559_1296x729_16-9.jpg",
       "titleZh": "KMI 专家组：曼联在输给水晶宫的比赛中本应获得点球"
-    },
-    {
-      "title": "Transfer rumors, news: Monaco open to exit for Man United target Folarin Balogun",
-      "published": "2026-12-23T09:03:11Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
-      "image": "https://a.espncdn.com/photo/2026/1223/r1763542_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：摩纳哥愿意放行曼联的目标球员弗洛兰·巴洛贡"
     },
     {
       "title": "Man United should sign Robert Lewandowski to avoid relegation - Paul Scholes",
@@ -55685,16 +55685,6 @@
     }
   ],
   "transfers": [
-    {
-      "title": "Transfer rumors, news: Monaco open to exit for Man United target Folarin Balogun",
-      "published": "2026-12-23T09:03:11Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
-      "image": "https://a.espncdn.com/photo/2026/1223/r1763542_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：摩纳哥愿意放行曼联的目标球员弗洛兰·巴洛贡",
-      "player": "",
-      "status": "推进中",
-      "statusType": "progress"
-    },
     {
       "title": "Man United should sign Robert Lewandowski to avoid relegation - Paul Scholes",
       "published": "2026-12-23T09:17:42Z",

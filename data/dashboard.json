@@ -56332,18 +56332,6 @@
       "titleZh": "“我们经历过的事情今天也可能发生”——曼联降级警告"
     },
     {
-      "id": "Simon Stone:CBMiaEFVX3lxTE9yQVQtOUFzSGh1UFRqRzQ2Ykc3bmVIMHcwVGp2d1Q3SFZBLVZsUkJuTXZFeXdJbmpuYlIxX0p4OGI2cmVOV1V5LWh2b21lSG5UMFNxVWdwUlM0LS00Y1ZnSUNOLW0wTFI4",
-      "reporter": "Simon Stone",
-      "reporterZh": "西蒙·斯通",
-      "reporterOutlet": "BBC 体育",
-      "source": "BBC",
-      "tier": 1,
-      "title": "Ivan Toney: Man Utd consider move for Al-Ahli's England striker",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yQVQtOUFzSGh1UFRqRzQ2Ykc3bmVIMHcwVGp2d1Q3SFZBLVZsUkJuTXZFeXdJbmpuYlIxX0p4OGI2cmVOV1V5LWh2b21lSG5UMFNxVWdwUlM0LS00Y1ZnSUNOLW0wTFI4?oc=5",
-      "published": "2026-12-22T19:46:42.000Z",
-      "titleZh": "伊万·托尼：曼联考虑引进吉达国民的英格兰前锋"
-    },
-    {
       "id": "David Ornstein:CBMikAFBVV95cUxPQWZrMEllWmFGdjFQYlBINGd3bm4zYkt3VWZnVEZVWHZkNE1aVFA1emp5MzZmYzd4eHlPRU12VjFDRVVNSFhsQ1NKMHFmOXM1bzZBdEI5aWktMWFzNXdpdmdRY1V2VTdfNV9McWRzWVdDSGdpRWZOV1oxaWJjT0xxcHJvYW9VVUxwNUo5d0gxcTI",
       "reporter": "David Ornstein",
       "reporterZh": "大卫·奥恩斯坦",
@@ -56606,9 +56594,21 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaUFzbDA0WlExZnBiTkJKeklIQTFfYlR2UmFNTFhZM3A3am9PZmFvbEd0ZG5mbVpBcXZPUTZrTGhhN2NLWWpkcjhUV1l5WmJvZk1TVU5YUzJZWk9LYXJKRlJISjFCbGVYWTRORmdJX3dwVjI4aFdORW5BWHVUTnZuNEtJSk5Ja0dPUkxOY09oc3dxVFZhT1dSUVNxQ2Uyclh1b0UyV0FB?oc=5",
       "published": "2026-12-18T11:05:00.000Z",
       "titleZh": "波切蒂诺：转会不是拯救曼联的“唯一途径”"
+    },
+    {
+      "id": "Simon Stone:CBMiaEFVX3lxTE1ONG9VOHlLMDlKaWs0YklkTk00d1hQeVZqRXMwNWc1ZzkxdmVIQ2JkWWpudTVJLURXM25KLWU5Ri1LNGpJSzYwZ2NUZkNVTERIeWlTaEIyYlp6NmtpcHJVWEoyd2N1LTBm",
+      "reporter": "Simon Stone",
+      "reporterZh": "西蒙·斯通",
+      "reporterOutlet": "BBC 体育",
+      "source": "BBC",
+      "tier": 1,
+      "title": "Man Utd news: January transfer plan",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ONG9VOHlLMDlKaWs0YklkTk00d1hQeVZqRXMwNWc1ZzkxdmVIQ2JkWWpudTVJLURXM25KLWU5Ri1LNGpJSzYwZ2NUZkNVTERIeWlTaEIyYlp6NmtpcHJVWEoyd2N1LTBm?oc=5",
+      "published": "2026-12-18T09:00:39.000Z",
+      "titleZh": "曼联新闻：1月转会计划"
     }
   ],
-  "journalistsUpdatedAt": "2026-12-24T01:22:34.154Z",
+  "journalistsUpdatedAt": "2026-12-24T07:50:27.855Z",
   "predictions": {
     "league": {
       "formation": "4-3-3",

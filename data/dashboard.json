@@ -56320,18 +56320,6 @@
   ],
   "journalists": [
     {
-      "id": "Fabrizio Romano:CBMi2gFBVV95cUxPLXNCYzhOT2lIOUlXT3lyaXNmNkd5Z3JDcGJBYXh2S29MakFtcGRyUmJQNDg5UTA0TWRJSHFBTHQwNGFHTTB0SnR2ZlBsWXZuRDNVTllzb3BYTk5ncElkZTlVVTYyeGR0WVdJekd2VzZvcjRKalhOYUpuS0tFUEpYRG1vN0hfRDUyRjViakUzZzJodjd0VGJ0aGtKbk1XYmZOcWNsOUJGTk9JVVFvOUZJa21zUk1LTHA2M19MNWE5cWRzUzVaR0xpRE5WUUd6N3FCT0NOak9mcFhuZw",
-      "reporter": "Fabrizio Romano",
-      "reporterZh": "法布里齐奥·罗马诺",
-      "reporterOutlet": "国际转会记者",
-      "source": "FootballTransfers.com",
-      "tier": 1,
-      "title": "Man Utd’s first January arrival as Romano confirms striker signing",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLXNCYzhOT2lIOUlXT3lyaXNmNkd5Z3JDcGJBYXh2S29MakFtcGRyUmJQNDg5UTA0TWRJSHFBTHQwNGFHTTB0SnR2ZlBsWXZuRDNVTllzb3BYTk5ncElkZTlVVTYyeGR0WVdJekd2VzZvcjRKalhOYUpuS0tFUEpYRG1vN0hfRDUyRjViakUzZzJodjd0VGJ0aGtKbk1XYmZOcWNsOUJGTk9JVVFvOUZJa21zUk1LTHA2M19MNWE5cWRzUzVaR0xpRE5WUUd6N3FCT0NOak9mcFhuZw?oc=5",
-      "published": "2026-12-23T10:09:00.000Z",
-      "titleZh": "曼联1月首笔签约，罗曼诺确认前锋加盟"
-    },
-    {
       "id": "Simon Stone:CBMiaEFVX3lxTE5SM2I3MGJqbm9sUEtDRFhzNnF1djBnc0k5OWF1RUpveFlGa0VQdUl3NzY4c0ZSNl9VRWFoMW9hWXFVNnA3cERlbi0xZGNtM0c0Z0pBTjlEV0FfaG9HT18yVVR4eGZLSklH",
       "reporter": "Simon Stone",
       "reporterZh": "西蒙·斯通",
@@ -56342,6 +56330,30 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SM2I3MGJqbm9sUEtDRFhzNnF1djBnc0k5OWF1RUpveFlGa0VQdUl3NzY4c0ZSNl9VRWFoMW9hWXFVNnA3cERlbi0xZGNtM0c0Z0pBTjlEV0FfaG9HT18yVVR4eGZLSklH?oc=5",
       "published": "2026-12-23T06:57:24.000Z",
       "titleZh": "“我们经历过的事情今天也可能发生”——曼联降级警告"
+    },
+    {
+      "id": "Simon Stone:CBMiaEFVX3lxTE9yQVQtOUFzSGh1UFRqRzQ2Ykc3bmVIMHcwVGp2d1Q3SFZBLVZsUkJuTXZFeXdJbmpuYlIxX0p4OGI2cmVOV1V5LWh2b21lSG5UMFNxVWdwUlM0LS00Y1ZnSUNOLW0wTFI4",
+      "reporter": "Simon Stone",
+      "reporterZh": "西蒙·斯通",
+      "reporterOutlet": "BBC 体育",
+      "source": "BBC",
+      "tier": 1,
+      "title": "Ivan Toney: Man Utd consider move for Al-Ahli's England striker",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yQVQtOUFzSGh1UFRqRzQ2Ykc3bmVIMHcwVGp2d1Q3SFZBLVZsUkJuTXZFeXdJbmpuYlIxX0p4OGI2cmVOV1V5LWh2b21lSG5UMFNxVWdwUlM0LS00Y1ZnSUNOLW0wTFI4?oc=5",
+      "published": "2026-12-22T19:46:42.000Z",
+      "titleZh": "伊万·托尼：曼联考虑引进吉达国民的英格兰前锋"
+    },
+    {
+      "id": "David Ornstein:CBMikAFBVV95cUxPQWZrMEllWmFGdjFQYlBINGd3bm4zYkt3VWZnVEZVWHZkNE1aVFA1emp5MzZmYzd4eHlPRU12VjFDRVVNSFhsQ1NKMHFmOXM1bzZBdEI5aWktMWFzNXdpdmdRY1V2VTdfNV9McWRzWVdDSGdpRWZOV1oxaWJjT0xxcHJvYW9VVUxwNUo5d0gxcTI",
+      "reporter": "David Ornstein",
+      "reporterZh": "大卫·奥恩斯坦",
+      "reporterOutlet": "The Athletic",
+      "source": "The New York Times",
+      "tier": 1,
+      "title": "Ipswich closing in on appointment of England assistant Anthony Barry as new manager - The Athletic",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQWZrMEllWmFGdjFQYlBINGd3bm4zYkt3VWZnVEZVWHZkNE1aVFA1emp5MzZmYzd4eHlPRU12VjFDRVVNSFhsQ1NKMHFmOXM1bzZBdEI5aWktMWFzNXdpdmdRY1V2VTdfNV9McWRzWVdDSGdpRWZOV1oxaWJjT0xxcHJvYW9VVUxwNUo5d0gxcTI?oc=5",
+      "published": "2026-12-22T19:18:58.000Z",
+      "titleZh": "伊普斯维奇即将任命英格兰队助理教练安东尼·巴里为新任主教练 - The Athletic"
     },
     {
       "id": "Rob Dawson:CBMiqAFBVV95cUxPdTZPZEdBSGlhbV80SUVtOFNtS1FwTDNYdTF2bHQxV29tRWIyMUpjT2dRMkpSRFZtUmdUWjNTX2lWNm5obDNRcWQtbmx1Tlc1LXZCbnlBS2tQMVNrWVJlRTlwVmNHM0NvWDlmNVYwSEl5MXdWWHpWNFJrRUQ2M254LUJYRXYtS2hOWWUxTWRTN0t5UTRrNjM0SExzY1JnbVpXZzNMTHZYRDg",
@@ -56366,6 +56378,18 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdUdOVU9kVmQzOGZ5MDE4VmtFTkNHMW9TUHYwRU5adlM3QUpDdWZkaVZJWE4xVWdPY0xTZ2l4N2pNU2JnUHJxR1RPb18wVWdDU3pXdTN1UXdISEpTVUZheVVMU1FVemZOMGw4VjBUd0dLZXRDUnUyM2JYekRWUWJzVmZDZ2xJQk9Dc0RFNkljRzhXcDBlVkE?oc=5",
       "published": "2026-12-22T16:20:09.000Z",
       "titleZh": "大卫·奥恩斯坦的《The Athletic FC》问答：曼联的降级条款？吉布斯-怀特的未来？利物浦的所有权？"
+    },
+    {
+      "id": "Fabrizio Romano:CBMiuAFBVV95cUxNWHFuc0tndzhHd09ucmp6UW9GZ0otTWxwY1hhNW9yQ3hrTlc0UEh5eThqRWFSb28ya2FVNlYyN0hycHpYZ3AzTHN2d0RjSlJXM0VPOWR3OFB5QVBHem5pME9na29mQUpra2JNaXNGRHhVODhCOUJxUEVlcTlnTmZpcnJmdG5fUUh3MnhpNTdnUjlPQjRzZ3RYTjlwcWp0dEh2YlRQQUl4SGN5ZG9OUnE0MlRON0wyc2pY",
+      "reporter": "Fabrizio Romano",
+      "reporterZh": "法布里齐奥·罗马诺",
+      "reporterOutlet": "国际转会记者",
+      "source": "Football365",
+      "tier": 1,
+      "title": "Man Utd choose THREE top priority striker targets as Romano reveals TWO will say yes to signing",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHFuc0tndzhHd09ucmp6UW9GZ0otTWxwY1hhNW9yQ3hrTlc0UEh5eThqRWFSb28ya2FVNlYyN0hycHpYZ3AzTHN2d0RjSlJXM0VPOWR3OFB5QVBHem5pME9na29mQUpra2JNaXNGRHhVODhCOUJxUEVlcTlnTmZpcnJmdG5fUUh3MnhpNTdnUjlPQjRzZ3RYTjlwcWp0dEh2YlRQQUl4SGN5ZG9OUnE0MlRON0wyc2pY?oc=5",
+      "published": "2026-12-22T14:33:07.000Z",
+      "titleZh": "据罗马诺透露，曼联选定了三名顶级前锋引援目标，其中两名将同意签约。"
     },
     {
       "id": "Carl Anka:CBMisAFBVV95cUxPRTVhdl9SUUc2WWhuNldJYmcxcVZCcUpaazgzcjAyeGQyZnBQQXllbUQtSjc1b3ZzSzlEWGJSeTRKLV9FRkhqd1J4dnlNcjVwNGU2bFdxNGFQS1pmS2F5Y0lmbVNYbXF3RDd5a3A0MXA0aDZtT09wYk8tMVRXcnNQcnk2dGVtY0RROWYyODFCaXcwWWwyZTloNzlHYk1ua2hld0luRmN1UGY3U2ozYmNNWA",
@@ -56426,18 +56450,6 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLV9fQzRFR0NpcEQ4Z1g1cFpuaGNFaUE5Rkp4eWQ4ZGxzRTFuQjB1NWxvbWZpZU5zMFlZT0VyNFp5eV9LZ2FtRkZtb3VKM044NTMxV3lZRmpkanYzTXdpQ0Nya01CNk5LT0lqYm9FTmhSZC0weHg2SmNiWEVDQkJoUnpRalhOdVplb2tnWWFELWVPa1N3aXNfNE0zS1k?oc=5",
       "published": "2026-12-20T21:40:00.000Z",
       "titleZh": "马库斯·拉什福德将首发出战曼联对阵阿森纳的比赛 - The Athletic"
-    },
-    {
-      "id": "David Ornstein:CBMijwFBVV95cUxOMVZYWjRzMld4UXZCdjgyeWFreUxmWGFKcUpRdzBzLTdhVlhTMFk3Mnp4SnVQZmFyWXNYNVR0dFNwTXRObE94YnNtR3lWR08xRzFCUC1QSmE0M0wzS29fNTR2clU3WmYwU1BkN1FYRnZkeWF0UVNXNlRyT25KMERtenZDR21ZbF8zeVZqVng3Zw",
-      "reporter": "David Ornstein",
-      "reporterZh": "大卫·奥恩斯坦",
-      "reporterOutlet": "The Athletic",
-      "source": "The New York Times",
-      "tier": 1,
-      "title": "Gary O’Neil sacked by Ipswich Town - The Athletic",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMVZYWjRzMld4UXZCdjgyeWFreUxmWGFKcUpRdzBzLTdhVlhTMFk3Mnp4SnVQZmFyWXNYNVR0dFNwTXRObE94YnNtR3lWR08xRzFCUC1QSmE0M0wzS29fNTR2clU3WmYwU1BkN1FYRnZkeWF0UVNXNlRyT25KMERtenZDR21ZbF8zeVZqVng3Zw?oc=5",
-      "published": "2026-12-20T20:02:22.000Z",
-      "titleZh": "伊普斯维奇解雇加里·奥尼尔 - The Athletic"
     },
     {
       "id": "Carl Anka:CBMiqAFBVV95cUxPNEk5b2plYlFUdEU3ZDhZZ0lKWWlqclQwQVdrR19Qa2dkYW1UY2xicFIxcWlGSlM2akRlX2xid2tlZmM4QURveDRlRGo4ODVmOWZGOHdGc21sMkdGTEFyTU1Ock5OOFo0OG1vU3hvVEltcXpONGVyY21jOWMxdWRTanNPaEVlcHU2OGFGTzFsc3dtc2VtemZSUzk2MFVmOEZua3BnbndEMEM",
@@ -56548,6 +56560,18 @@
       "titleZh": "曼联转会简报：揭秘他们关注的球员名单"
     },
     {
+      "id": "Chris Wheeler:CBMiyAFBVV95cUxQQ1dDNl9vaVNpOWRpQmxtcUxiSk05SkFmOGFRNE9FYWJvYVdzekJ5ZTV5WDJsQTVWd1I2Zzg4d0FRZ01OTmNZWWFUUzMtc0VIRVhVNnBQdURMM3NtYzYxUmJxM2w4ZnpPcTJDTVFiczY0OUpqVHY0R0htdER3ZEs0M0FTbDdvaVZ4dmlkclR3ODlyOWtBMzVMOVpsd01CNzItUXA3SDZscU9zZ01oQWo4ZmZwQ2xoX2MwdEUxeWJPRzFaZ3RlSDROdw",
+      "reporter": "Chris Wheeler",
+      "reporterZh": "克里斯·惠勒",
+      "reporterOutlet": "每日邮报曼联跟队",
+      "source": "Daily Mail",
+      "tier": 2,
+      "title": "Pochettino vows to have a say on Man Utd's January transfer strategy",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ1dDNl9vaVNpOWRpQmxtcUxiSk05SkFmOGFRNE9FYWJvYVdzekJ5ZTV5WDJsQTVWd1I2Zzg4d0FRZ01OTmNZWWFUUzMtc0VIRVhVNnBQdURMM3NtYzYxUmJxM2w4ZnpPcTJDTVFiczY0OUpqVHY0R0htdER3ZEs0M0FTbDdvaVZ4dmlkclR3ODlyOWtBMzVMOVpsd01CNzItUXA3SDZscU9zZ01oQWo4ZmZwQ2xoX2MwdEUxeWJPRzFaZ3RlSDROdw?oc=5",
+      "published": "2026-12-18T12:13:40.000Z",
+      "titleZh": "波切蒂诺誓言在曼联的 1 月转会策略上拥有发言权"
+    },
+    {
       "id": "Rob Dawson:CBMilAJBVV95cUxNMFNFbVFJMmpTQ3NGSmNtQUN3a3M1b0JNTmp6OWFuLWRHdEJhSjEtYVdJSEItNG1wV3ZGd2M4SGRIZkhvWEpPM0E1V09IX1RrVTVMckJJWnJ3MWZpWHdZb3BQaFhqZ1RoWHFQOWhCM1pKWEZtUkhTMXBoWVZMYzFYN2FDTXZYZlNRZzdNU2RyZ2o4ZlBJMlNwVk9VTUE3WmxaWEljU1lLbXliQXhNZEljOWlZQ0w4VjV1ZUNKU2JlOXAtc014ejhmVk5iTzBXdEpIbFdJamItU2RpZzFyZzZodnhnMnhzOEI0OURscDhLWFRrRXhUNE94TXpzVEYwLURaYk1rR29hQndGUzl4SzE5T3FNVGU",
       "reporter": "Rob Dawson",
       "reporterZh": "罗布·道森",
@@ -56572,18 +56596,6 @@
       "titleZh": "马库斯·拉什福德在夜生活后与毛里西奥·波切蒂诺谈论“规则”"
     },
     {
-      "id": "Chris Wheeler:CBMi_wFBVV95cUxPLUVoRVBocm54STZqbWlhUFJqZ2FjclgwTEYzMkdkNmZDcVRWX201U3ROZ2hpN0FKZEpsVVc3bnppMzVGeUswVTZ5OFlDNWtIUFhxVnpVTzJzcFBFMENiRnI1MjdLc2dxa01ROURwR090MWV6SllKa1ZoVGZycXUyZ0lmTmk4Mm0yQlQzejZycEhMQ21CMjNHXzFtaGhnQVF6UWlfTkRKajZjdDY1ckFnQ1BOTFZ1eV9GbUw1X3k0MjFhZVlrT1UtSFJOX0R2Q1YyZnZubWQtcGNlOW5Qd3dTb2ozbkF5VkVkQ0JBX2tWWV9sQXRsMm12V3l4c1RmTmM",
-      "reporter": "Chris Wheeler",
-      "reporterZh": "克里斯·惠勒",
-      "reporterOutlet": "每日邮报曼联跟队",
-      "source": "Daily Mail",
-      "tier": 2,
-      "title": "Marcus Rashford hauled in for talks with Mauricio Pochettino",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPLUVoRVBocm54STZqbWlhUFJqZ2FjclgwTEYzMkdkNmZDcVRWX201U3ROZ2hpN0FKZEpsVVc3bnppMzVGeUswVTZ5OFlDNWtIUFhxVnpVTzJzcFBFMENiRnI1MjdLc2dxa01ROURwR090MWV6SllKa1ZoVGZycXUyZ0lmTmk4Mm0yQlQzejZycEhMQ21CMjNHXzFtaGhnQVF6UWlfTkRKajZjdDY1ckFnQ1BOTFZ1eV9GbUw1X3k0MjFhZVlrT1UtSFJOX0R2Q1YyZnZubWQtcGNlOW5Qd3dTb2ozbkF5VkVkQ0JBX2tWWV9sQXRsMm12V3l4c1RmTmM?oc=5",
-      "published": "2026-12-18T11:11:42.000Z",
-      "titleZh": "马库斯·拉什福德被召集与毛里西奥·波切蒂诺进行会谈"
-    },
-    {
       "id": "Rob Dawson:CBMipgFBVV95cUxOaUFzbDA0WlExZnBiTkJKeklIQTFfYlR2UmFNTFhZM3A3am9PZmFvbEd0ZG5mbVpBcXZPUTZrTGhhN2NLWWpkcjhUV1l5WmJvZk1TVU5YUzJZWk9LYXJKRlJISjFCbGVYWTRORmdJX3dwVjI4aFdORW5BWHVUTnZuNEtJSk5Ja0dPUkxOY09oc3dxVFZhT1dSUVNxQ2Uyclh1b0UyV0FB",
       "reporter": "Rob Dawson",
       "reporterZh": "罗布·道森",
@@ -56594,21 +56606,9 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaUFzbDA0WlExZnBiTkJKeklIQTFfYlR2UmFNTFhZM3A3am9PZmFvbEd0ZG5mbVpBcXZPUTZrTGhhN2NLWWpkcjhUV1l5WmJvZk1TVU5YUzJZWk9LYXJKRlJISjFCbGVYWTRORmdJX3dwVjI4aFdORW5BWHVUTnZuNEtJSk5Ja0dPUkxOY09oc3dxVFZhT1dSUVNxQ2Uyclh1b0UyV0FB?oc=5",
       "published": "2026-12-18T11:05:00.000Z",
       "titleZh": "波切蒂诺：转会不是拯救曼联的“唯一途径”"
-    },
-    {
-      "id": "Simon Stone:CBMiaEFVX3lxTE1ONG9VOHlLMDlKaWs0YklkTk00d1hQeVZqRXMwNWc1ZzkxdmVIQ2JkWWpudTVJLURXM25KLWU5Ri1LNGpJSzYwZ2NUZkNVTERIeWlTaEIyYlp6NmtpcHJVWEoyd2N1LTBm",
-      "reporter": "Simon Stone",
-      "reporterZh": "西蒙·斯通",
-      "reporterOutlet": "BBC 体育",
-      "source": "BBC",
-      "tier": 1,
-      "title": "Man Utd news: January transfer plan",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ONG9VOHlLMDlKaWs0YklkTk00d1hQeVZqRXMwNWc1ZzkxdmVIQ2JkWWpudTVJLURXM25KLWU5Ri1LNGpJSzYwZ2NUZkNVTERIeWlTaEIyYlp6NmtpcHJVWEoyd2N1LTBm?oc=5",
-      "published": "2026-12-18T09:00:39.000Z",
-      "titleZh": "曼联新闻：1月转会计划"
     }
   ],
-  "journalistsUpdatedAt": "2026-12-23T20:56:20.318Z",
+  "journalistsUpdatedAt": "2026-12-24T01:22:34.154Z",
   "predictions": {
     "league": {
       "formation": "4-3-3",

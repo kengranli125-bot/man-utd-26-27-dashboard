@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:49:58.763Z",
+  "updatedAt": "2026-12-24T22:51:19.667Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -55601,17 +55601,10 @@
   "news": [
     {
       "title": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
-      "published": "2026-12-24T13:24:13Z",
+      "published": "2026-12-24T19:59:11Z",
       "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
       "image": "https://a.espncdn.com/photo/2026/1221/r1762776_1296x729_16-9.jpg",
       "titleZh": "毛里西奥·波切蒂诺要求在曼联 1 月的转会窗口引进“斗士”"
-    },
-    {
-      "title": "Transfer rumors, news: Pochettino wants Man United to sign Darwin Núñez",
-      "published": "2026-12-24T12:34:19Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763879_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：波切蒂诺希望曼联签下达尔文·努涅斯"
     },
     {
       "title": "Senne Lammens: Man United must view Forest game as 'most important of our lives'",
@@ -55682,28 +55675,25 @@
       "url": "https://www.espn.com/soccer/story/_/id/50865403/david-beckham-sir-alex-ferguson-harry-redknapp-christmas",
       "image": "https://a.espncdn.com/photo/2026/1223/r1763540_1296x729_16-9.jpg",
       "titleZh": "大卫·贝克汉姆、弗格森爵士出席哈里·雷德克纳普的圣诞午宴"
+    },
+    {
+      "title": "Transfer rumors, news: Man United revive pursuit of USMNT's Antonee Robinson",
+      "published": "2026-12-22T21:21:21Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
+      "image": "https://a.espncdn.com/photo/2026/1222/r1763398_1296x729_16-9.jpg",
+      "titleZh": "转会传闻、新闻：曼联重燃对美国男足安托尼·罗宾逊的兴趣"
     }
   ],
   "transfers": [
     {
       "title": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
-      "published": "2026-12-24T13:24:13Z",
+      "published": "2026-12-24T19:59:11Z",
       "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
       "image": "https://a.espncdn.com/photo/2026/1221/r1762776_1296x729_16-9.jpg",
       "titleZh": "毛里西奥·波切蒂诺要求在曼联 1 月的转会窗口引进“斗士”",
       "player": "",
       "status": "推进中",
       "statusType": "progress"
-    },
-    {
-      "title": "Transfer rumors, news: Pochettino wants Man United to sign Darwin Núñez",
-      "published": "2026-12-24T12:34:19Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763879_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：波切蒂诺希望曼联签下达尔文·努涅斯",
-      "player": "",
-      "status": "已完成",
-      "statusType": "done"
     },
     {
       "title": "Man United should sign Robert Lewandowski to avoid relegation - Paul Scholes",
@@ -55714,6 +55704,16 @@
       "player": "",
       "status": "已完成",
       "statusType": "done"
+    },
+    {
+      "title": "Transfer rumors, news: Man United revive pursuit of USMNT's Antonee Robinson",
+      "published": "2026-12-22T21:21:21Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
+      "image": "https://a.espncdn.com/photo/2026/1222/r1763398_1296x729_16-9.jpg",
+      "titleZh": "转会传闻、新闻：曼联重燃对美国男足安托尼·罗宾逊的兴趣",
+      "player": "",
+      "status": "推进中",
+      "statusType": "progress"
     }
   ],
   "roster": [

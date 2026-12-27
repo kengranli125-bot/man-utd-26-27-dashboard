@@ -56823,15 +56823,39 @@
   ],
   "journalists": [
     {
-      "id": "David Ornstein:CBMiogFBVV95cUxQeklTYkFZb3B0bXZXbkIzUEtEUkRnRURjZFlqeW9ZX0hRb05xb0FMYUpyRDFRcWphWDhHVF8xU0lNbXgybjNEd2FIMFFwUmRjYjFZTnA2VnJsMHV0NjZuaDdUWDhiVktBS0pTNjVkZXNmWGZwZDkxRmljV2IydVVWYjlCbnI4bE9kM0gyRkFOQ0ZRYnVfS0s0LVBpa1hPNFl1QXc",
+      "id": "Fabrizio Romano:CBMitgFBVV95cUxQOFBWaEltNVRVUXNzZGRVbGVyUWo1ZDdqaGZMLVp5WW1kVE4ybEwtXzQwdmZlMmVOOXZQNXhfblo0LWVTRnlsTW5zeWlIYW1ZSERUREZqN014bkhPRDZyVTdQTzF2Uk9iYWhNXy03QW5PaDdVbHJwVUc2NWQ3anlyWUtKTEhWVEFVSFFOQUgwQTRVODg3aVNnTG8yTDJLSWdvY1RZaFI5b0NaaFJvSTF6bE1qWkF3dw",
+      "reporter": "Fabrizio Romano",
+      "reporterZh": "法布里齐奥·罗马诺",
+      "reporterOutlet": "国际转会记者",
+      "source": "TEAMtalk",
+      "tier": 1,
+      "title": "Fabrizio Romano confirms Man Utd contact for £33.5m Ligue 1 star",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOFBWaEltNVRVUXNzZGRVbGVyUWo1ZDdqaGZMLVp5WW1kVE4ybEwtXzQwdmZlMmVOOXZQNXhfblo0LWVTRnlsTW5zeWlIYW1ZSERUREZqN014bkhPRDZyVTdQTzF2Uk9iYWhNXy03QW5PaDdVbHJwVUc2NWQ3anlyWUtKTEhWVEFVSFFOQUgwQTRVODg3aVNnTG8yTDJLSWdvY1RZaFI5b0NaaFJvSTF6bE1qWkF3dw?oc=5",
+      "published": "2026-12-27T12:10:49.000Z",
+      "titleZh": "法布里齐奥·罗马诺证实曼联就法甲联赛身价 3350 万英镑的明星球员进行了接触"
+    },
+    {
+      "id": "David Ornstein:CBMioAFBVV95cUxPMnI0SjdJUHZZMWljeGdzeTRlLXp6M05wb0dFSWpkTDJfV1huTHFmMi12bGdWRlRiRzByWkxXN1pvR3dGc0lwRnNlYUZXaTRzSm5aT25RQ3FiN1RaMXc3cFFhM1pDbHpsMTZPdTMtczM0Ty1RbjBqQ1dFbFlqRlM3NUZRVER1U2dHRXdWQnlRMTZXSV9QSkpZdm1EaVhrMUx2",
       "reporter": "David Ornstein",
       "reporterZh": "大卫·奥恩斯坦",
       "reporterOutlet": "The Athletic",
-      "source": "The New York Times",
+      "source": "Football365",
       "tier": 1,
-      "title": "Bayern Munich weighing up move for Marcus Rashford from Manchester United",
+      "title": "Man Utd reach decision on selling Rashford to Bayern in January after Ornstein confirms interest",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMnI0SjdJUHZZMWljeGdzeTRlLXp6M05wb0dFSWpkTDJfV1huTHFmMi12bGdWRlRiRzByWkxXN1pvR3dGc0lwRnNlYUZXaTRzSm5aT25RQ3FiN1RaMXc3cFFhM1pDbHpsMTZPdTMtczM0Ty1RbjBqQ1dFbFlqRlM3NUZRVER1U2dHRXdWQnlRMTZXSV9QSkpZdm1EaVhrMUx2?oc=5",
+      "published": "2026-12-26T18:43:01.000Z",
+      "titleZh": "在奥恩斯坦确认拜仁有意后，曼联已决定在 1 月将拉什福德出售给拜仁。"
+    },
+    {
+      "id": "Carl Anka:CBMiogFBVV95cUxQeklTYkFZb3B0bXZXbkIzUEtEUkRnRURjZFlqeW9ZX0hRb05xb0FMYUpyRDFRcWphWDhHVF8xU0lNbXgybjNEd2FIMFFwUmRjYjFZTnA2VnJsMHV0NjZuaDdUWDhiVktBS0pTNjVkZXNmWGZwZDkxRmljV2IydVVWYjlCbnI4bE9kM0gyRkFOQ0ZRYnVfS0s0LVBpa1hPNFl1QXc",
+      "reporter": "Carl Anka",
+      "reporterZh": "卡尔·安卡",
+      "reporterOutlet": "The Athletic",
+      "source": "The New York Times",
+      "tier": 2,
+      "title": "Bayern Munich weighing up move for Marcus Rashford from Manchester United - The Athletic",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeklTYkFZb3B0bXZXbkIzUEtEUkRnRURjZFlqeW9ZX0hRb05xb0FMYUpyRDFRcWphWDhHVF8xU0lNbXgybjNEd2FIMFFwUmRjYjFZTnA2VnJsMHV0NjZuaDdUWDhiVktBS0pTNjVkZXNmWGZwZDkxRmljV2IydVVWYjlCbnI4bE9kM0gyRkFOQ0ZRYnVfS0s0LVBpa1hPNFl1QXc?oc=5",
-      "published": "2026-12-26T17:51:09.000Z",
+      "published": "2026-12-26T17:51:00.000Z",
       "titleZh": "Bayern Munich weighing up move for Marcus Rashford from Manchester United"
     },
     {
@@ -56859,18 +56883,6 @@
       "titleZh": "毛里西奥·波切蒂诺：1月份加盟曼联的任何球员都必须立即“拿出表现”"
     },
     {
-      "id": "Fabrizio Romano:CBMivwFBVV95cUxPZVl0TkZiU3ViVUczOVdrTjl2RlpDbXBPdng4dlBldkZYWmM3b3VBUU04aVYyZ05LeEEzSmIzVFBlQVV1bkcwdTdVMnE5RkJqU2F0SkY4V3lMNkZuRzhoSnNSTDc3Nm9wV1E3a1ZZMDBVYjVqeWlWMG9OV1VKUXJmWmJxU3ViSHo2ZXN0M29reUZXSXhVS3hxNjF6VjZveXpkYk8wQnNYNkF0MEVZb2pwRDRhRGFPMWZMeW1sa28yOA",
-      "reporter": "Fabrizio Romano",
-      "reporterZh": "法布里齐奥·罗马诺",
-      "reporterOutlet": "国际转会记者",
-      "source": "Football365",
-      "tier": 1,
-      "title": "Romano reveals Man Utd decision reached on signing ex-Liverpool striker Darwin Nunez in January",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZVl0TkZiU3ViVUczOVdrTjl2RlpDbXBPdng4dlBldkZYWmM3b3VBUU04aVYyZ05LeEEzSmIzVFBlQVV1bkcwdTdVMnE5RkJqU2F0SkY4V3lMNkZuRzhoSnNSTDc3Nm9wV1E3a1ZZMDBVYjVqeWlWMG9OV1VKUXJmWmJxU3ViSHo2ZXN0M29reUZXSXhVS3hxNjF6VjZveXpkYk8wQnNYNkF0MEVZb2pwRDRhRGFPMWZMeW1sa28yOA?oc=5",
-      "published": "2026-12-26T14:22:14.000Z",
-      "titleZh": "罗马诺透露，曼联已于 1 月就签下前利物浦前锋达尔文·努涅斯一事做出决定"
-    },
-    {
       "id": "Rob Dawson:CBMivgJBVV95cUxOdXdIdmowNEVIQlozdU45MHozZ2JPV2tJZHhtYW14emRuWGlKUUpnSnQ4cGV3N2FaM2s5SmhyUnZtcG9scDdKZlBaTmxfWUp2MnFOTXkyUEVFWFMtSjNjeVFHLXBkTFdfV25KUU15czFwWWN5Qkh0NUl1NlRrZ010R1luNDRPRkZ3TG9pMnJORlRjcmJOekVjU0FGcTc4bkh2TC1fbG1rWm5xcHVCYldYcEhSb1JiVjhlUVNiaDJLZGJhVXJsZzFwMTZoREpXR1hqdjd5cG9lb2hndUpyeTU0aWpqcV9Ea21lYUVjVXVzdXQ2cGdfajVGNm5OYmczZExtS0FTYnBkajRGUjM0R1d3eGFyaWV3S0pqMUZBbF9Tc3NHYjh5ektKX0tsMVF2V1BuSGJtU3diOUtmLVlwTlE",
       "reporter": "Rob Dawson",
       "reporterZh": "罗布·道森",
@@ -56883,6 +56895,18 @@
       "titleZh": "Man United transfer news: LIVE updates, rumours and deals"
     },
     {
+      "id": "David Ornstein:CBMi0wFBVV95cUxNV1VmOUF1azhGN2NmVXplYUZ1UzhrbXRrYS15QnB1SjViYl9IR3FtRjFiMk5vbThDSVp1cUdySFY2WmYyUnlDdUphZExTeWNhUWExZnBPNDN4QzFlMlVxdWROUW90NHZWQkh1S1lWOVpjRmxpYllhV1pMQTNoMWdWa2MzeHJOcEZmanBYVEJ3VjNma25FOVRSWDh1OUFtQVp4X3dOalZ4TEI2ZnBvakh3UFI2N0I2LXZQTWVSU21STkNqYUNibl9DSXp6VVJvY0dyM1o0",
+      "reporter": "David Ornstein",
+      "reporterZh": "大卫·奥恩斯坦",
+      "reporterOutlet": "The Athletic",
+      "source": "The New York Times",
+      "tier": 1,
+      "title": "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV1VmOUF1azhGN2NmVXplYUZ1UzhrbXRrYS15QnB1SjViYl9IR3FtRjFiMk5vbThDSVp1cUdySFY2WmYyUnlDdUphZExTeWNhUWExZnBPNDN4QzFlMlVxdWROUW90NHZWQkh1S1lWOVpjRmxpYllhV1pMQTNoMWdWa2MzeHJOcEZmanBYVEJ3VjNma25FOVRSWDh1OUFtQVp4X3dOalZ4TEI2ZnBvakh3UFI2N0I2LXZQTWVSU21STkNqYUNibl9DSXp6VVJvY0dyM1o0?oc=5",
+      "published": "2026-12-26T07:54:26.000Z",
+      "titleZh": "转会交易清单：曼联、阿森纳、利物浦、皇家马德里等球队1月转会窗口计划的最新消息"
+    },
+    {
       "id": "Laurie Whitwell:CBMirAFBVV95cUxQUEpuVlZ2aGRnUG1BMGJkeHdpb3RrWG5ienpFMnFsWXBkN0FlZDVQcFpubDhobzdkd0dEX01XdmFScDV1XzB1aUdTbUgtN1EzTFBQT1NDOTRtOXFkY3BSOXlfZndwZy1jVXhGb1VOTnhobGc1UEhqTkROaTdZYTBTUWF4aWVMRzI4UktsekxiUDJXb0g4bnotMUtzNTViRXNuTjBhdjVwOEgyazI3",
       "reporter": "Laurie Whitwell",
       "reporterZh": "劳里·惠特韦尔",
@@ -56891,7 +56915,7 @@
       "tier": 1,
       "title": "Man Utd January Transfer DealSheet: Latest on Quansah and Mateta interest ahead of window - The Athletic",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUEpuVlZ2aGRnUG1BMGJkeHdpb3RrWG5ienpFMnFsWXBkN0FlZDVQcFpubDhobzdkd0dEX01XdmFScDV1XzB1aUdTbUgtN1EzTFBQT1NDOTRtOXFkY3BSOXlfZndwZy1jVXhGb1VOTnhobGc1UEhqTkROaTdZYTBTUWF4aWVMRzI4UktsekxiUDJXb0g4bnotMUtzNTViRXNuTjBhdjVwOEgyazI3?oc=5",
-      "published": "2026-12-26T10:33:00.000Z",
+      "published": "2026-12-26T07:48:27.000Z",
       "titleZh": "曼联1月转会交易清单：转会窗口开启前有关昆萨和马特塔的最新动态"
     },
     {
@@ -56955,16 +56979,16 @@
       "titleZh": "伊万·托尼：曼联考虑引进吉达国民的英格兰前锋"
     },
     {
-      "id": "David Ornstein:CBMilgFBVV95cUxOdUdOVU9kVmQzOGZ5MDE4VmtFTkNHMW9TUHYwRU5adlM3QUpDdWZkaVZJWE4xVWdPY0xTZ2l4N2pNU2JnUHJxR1RPb18wVWdDU3pXdTN1UXdISEpTVUZheVVMU1FVemZOMGw4VjBUd0dLZXRDUnUyM2JYekRWUWJzVmZDZ2xJQk9Dc0RFNkljRzhXcDBlVkE",
-      "reporter": "David Ornstein",
-      "reporterZh": "大卫·奥恩斯坦",
-      "reporterOutlet": "The Athletic",
-      "source": "The New York Times",
+      "id": "Rob Dawson:CBMiowFBVV95cUxQOUhLSm1MZ0ExYXh2T1VuUlBFdzBjR1BqQUkwcGZIMkVocXo0S2p1eXJWc0xta0VlMW9WdDBCSUl3RUlLSTRabkVsZktiRmRwUHF4TTdSclNxWE9XNjlYd1luTEdtOVRTLUlid0pfNWJNR20wS3hOd1JmRjZxb0hsUXBnRWRNb3Bpbk5ZeGVISEVwWkhvbDJJSENJbTdHLXRYdHJZ",
+      "reporter": "Rob Dawson",
+      "reporterZh": "罗布·道森",
+      "reporterOutlet": "ESPN 曼联跟队",
+      "source": "ESPN",
       "tier": 1,
-      "title": "David Ornstein’s The Athletic FC Q&A: Man Utd relegation clauses? Gibbs-White’s future? Liverpool ownership?",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdUdOVU9kVmQzOGZ5MDE4VmtFTkNHMW9TUHYwRU5adlM3QUpDdWZkaVZJWE4xVWdPY0xTZ2l4N2pNU2JnUHJxR1RPb18wVWdDU3pXdTN1UXdISEpTVUZheVVMU1FVemZOMGw4VjBUd0dLZXRDUnUyM2JYekRWUWJzVmZDZ2xJQk9Dc0RFNkljRzhXcDBlVkE?oc=5",
-      "published": "2026-12-22T16:20:09.000Z",
-      "titleZh": "大卫·奥恩斯坦的《The Athletic FC》问答：曼联的降级条款？吉布斯-怀特的未来？利物浦的所有权？"
+      "title": "Man United fans plan another protest before Forest match",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOUhLSm1MZ0ExYXh2T1VuUlBFdzBjR1BqQUkwcGZIMkVocXo0S2p1eXJWc0xta0VlMW9WdDBCSUl3RUlLSTRabkVsZktiRmRwUHF4TTdSclNxWE9XNjlYd1luTEdtOVRTLUlid0pfNWJNR20wS3hOd1JmRjZxb0hsUXBnRWRNb3Bpbk5ZeGVISEVwWkhvbDJJSENJbTdHLXRYdHJZ?oc=5",
+      "published": "2026-12-22T18:25:00.000Z",
+      "titleZh": "曼联球迷计划在对阵诺丁汉森林的比赛前再次举行抗议活动"
     },
     {
       "id": "Simon Stone:CBMiaEFVX3lxTFB0V01RRHBNcWlTUlNJdnliODBaYVRFSkFlNGFsUnZHV25qeWhCeURlb2I5NUFIY2JPM0pkNmRxX1RkaHZJc0RwQVRya0RkSlIyZGxKMlYzaWdDTmF6YXhVaVZId1hCU1oz",
@@ -57027,6 +57051,18 @@
       "titleZh": "曼联。垫底。但有所好转 - The Athletic"
     },
     {
+      "id": "Laurie Whitwell:CBMinAFBVV95cUxOLV9fQzRFR0NpcEQ4Z1g1cFpuaGNFaUE5Rkp4eWQ4ZGxzRTFuQjB1NWxvbWZpZU5zMFlZT0VyNFp5eV9LZ2FtRkZtb3VKM044NTMxV3lZRmpkanYzTXdpQ0Nya01CNk5LT0lqYm9FTmhSZC0weHg2SmNiWEVDQkJoUnpRalhOdVplb2tnWWFELWVPa1N3aXNfNE0zS1k",
+      "reporter": "Laurie Whitwell",
+      "reporterZh": "劳里·惠特韦尔",
+      "reporterOutlet": "The Athletic 曼联跟队",
+      "source": "The New York Times",
+      "tier": 1,
+      "title": "Marcus Rashford set to start for Manchester United vs. Arsenal - The Athletic",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLV9fQzRFR0NpcEQ4Z1g1cFpuaGNFaUE5Rkp4eWQ4ZGxzRTFuQjB1NWxvbWZpZU5zMFlZT0VyNFp5eV9LZ2FtRkZtb3VKM044NTMxV3lZRmpkanYzTXdpQ0Nya01CNk5LT0lqYm9FTmhSZC0weHg2SmNiWEVDQkJoUnpRalhOdVplb2tnWWFELWVPa1N3aXNfNE0zS1k?oc=5",
+      "published": "2026-12-20T21:40:00.000Z",
+      "titleZh": "马库斯·拉什福德将首发出战曼联对阵阿森纳的比赛 - The Athletic"
+    },
+    {
       "id": "Carl Anka:CBMiqAFBVV95cUxPNEk5b2plYlFUdEU3ZDhZZ0lKWWlqclQwQVdrR19Qa2dkYW1UY2xicFIxcWlGSlM2akRlX2xid2tlZmM4QURveDRlRGo4ODVmOWZGOHdGc21sMkdGTEFyTU1Ock5OOFo0OG1vU3hvVEltcXpONGVyY21jOWMxdWRTanNPaEVlcHU2OGFGTzFsc3dtc2VtemZSUzk2MFVmOEZua3BnbndEMEM",
       "reporter": "Carl Anka",
       "reporterZh": "卡尔·安卡",
@@ -57037,33 +57073,9 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNEk5b2plYlFUdEU3ZDhZZ0lKWWlqclQwQVdrR19Qa2dkYW1UY2xicFIxcWlGSlM2akRlX2xid2tlZmM4QURveDRlRGo4ODVmOWZGOHdGc21sMkdGTEFyTU1Ock5OOFo0OG1vU3hvVEltcXpONGVyY21jOWMxdWRTanNPaEVlcHU2OGFGTzFsc3dtc2VtemZSUzk2MFVmOEZua3BnbndEMEM?oc=5",
       "published": "2026-12-20T19:51:19.000Z",
       "titleZh": "阿森纳 3:2 曼联：对马奎尔的点球判罚是否错误？波切蒂诺是否应该改用五后卫阵型？"
-    },
-    {
-      "id": "David Ornstein:CBMi6gFBVV95cUxNbHhra2FKR3NZWmxfMzZNSkNWcGNrOHRHSk15QW5oMldXS1dfNVd2RHdHcmdvQkV1VjlDMThpcVBnVDhDam5Lb0ZrM3VzQUpsbGFicG5icFliRVpoRjVsbVJ6S0pQVTk0NzByU2RYZTJCejhNN0NZS1ZqbTRXNGc2VTA5Ulh6VmlLeHNOSUpTWlVkQjAwRDMtZ3pDNk13U3JlV2RVajM4RHhpZjdwT1o5ZzR5cEw3NFE4WXJicXcwNERON201RHNBSTY0eTRQaVQ2RngzZVRhMElrWWtGdUpSUEFweWh1dGJKSEE",
-      "reporter": "David Ornstein",
-      "reporterZh": "大卫·奥恩斯坦",
-      "reporterOutlet": "The Athletic",
-      "source": "FootballTransfers.com",
-      "tier": 1,
-      "title": "Man Utd January transfer window plans revealed as Ornstein confirms budget",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbHhra2FKR3NZWmxfMzZNSkNWcGNrOHRHSk15QW5oMldXS1dfNVd2RHdHcmdvQkV1VjlDMThpcVBnVDhDam5Lb0ZrM3VzQUpsbGFicG5icFliRVpoRjVsbVJ6S0pQVTk0NzByU2RYZTJCejhNN0NZS1ZqbTRXNGc2VTA5Ulh6VmlLeHNOSUpTWlVkQjAwRDMtZ3pDNk13U3JlV2RVajM4RHhpZjdwT1o5ZzR5cEw3NFE4WXJicXcwNERON201RHNBSTY0eTRQaVQ2RngzZVRhMElrWWtGdUpSUEFweWh1dGJKSEE?oc=5",
-      "published": "2026-12-20T14:54:00.000Z",
-      "titleZh": "奥恩斯坦确认预算，曼联1月转会窗口计划曝光"
-    },
-    {
-      "id": "Carl Anka:CBMiowFBVV95cUxPM2pOckRsWF9ISWdXS3VidF8tM3hkbGFPUWZqWVpwYWZWOUxHdTZUWXJIempGWmtDRWdQMTJMNFRTbU5zZ1RxREJFYVl1LWd4VEdqMFlBdWplbDdMX2lJYkI3Z3BwTlhnNG9RRDI2QzZCeDdwZ3B2V1lueDdrOG5jbE5rZGpwQlBFR2pFWkJBRWZ3Q01JVGRXcEJWM0t1R2FwLTY0",
-      "reporter": "Carl Anka",
-      "reporterZh": "卡尔·安卡",
-      "reporterOutlet": "The Athletic",
-      "source": "The New York Times",
-      "tier": 2,
-      "title": "Arsenal vs Manchester United: Key players, predictions and memories from a classic Premier League match-up",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM2pOckRsWF9ISWdXS3VidF8tM3hkbGFPUWZqWVpwYWZWOUxHdTZUWXJIempGWmtDRWdQMTJMNFRTbU5zZ1RxREJFYVl1LWd4VEdqMFlBdWplbDdMX2lJYkI3Z3BwTlhnNG9RRDI2QzZCeDdwZ3B2V1lueDdrOG5jbE5rZGpwQlBFR2pFWkJBRWZ3Q01JVGRXcEJWM0t1R2FwLTY0?oc=5",
-      "published": "2026-12-20T13:35:33.000Z",
-      "titleZh": "阿森纳对阵曼联：这场英超经典对决的关键球员、预测和回忆"
     }
   ],
-  "journalistsUpdatedAt": "2026-12-27T08:42:18.475Z",
+  "journalistsUpdatedAt": "2026-12-27T15:44:45.513Z",
   "predictions": {
     "league": {
       "formation": "4-3-3",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:47:22.606Z",
+  "updatedAt": "2026-12-27T05:41:42.540Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -54779,30 +54779,30 @@
       "points": 37
     },
     {
+      "id": "382",
+      "name": "Manchester City",
+      "nameZh": "曼城",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "position": 2,
+      "played": 17,
+      "wins": 10,
+      "draws": 4,
+      "losses": 3,
+      "goalDifference": 12,
+      "points": 34
+    },
+    {
       "id": "331",
       "name": "Brighton & Hove Albion",
       "nameZh": "布莱顿",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-      "position": 2,
+      "position": 3,
       "played": 17,
       "wins": 10,
       "draws": 3,
       "losses": 4,
       "goalDifference": 25,
       "points": 33
-    },
-    {
-      "id": "382",
-      "name": "Manchester City",
-      "nameZh": "曼城",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-      "position": 3,
-      "played": 16,
-      "wins": 9,
-      "draws": 4,
-      "losses": 3,
-      "goalDifference": 11,
-      "points": 31
     },
     {
       "id": "364",
@@ -54875,11 +54875,11 @@
       "nameZh": "纽卡斯尔联",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
       "position": 9,
-      "played": 16,
+      "played": 17,
       "wins": 7,
       "draws": 4,
-      "losses": 5,
-      "goalDifference": 4,
+      "losses": 6,
+      "goalDifference": 3,
       "points": 25
     },
     {

@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-27T20:10:59.354Z",
+  "updatedAt": "2026-12-27T22:14:29.670Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
   "summary": {
-    "position": 20,
-    "played": 16,
-    "points": 11,
-    "goalDifference": -14
+    "position": 17,
+    "played": 17,
+    "points": 14,
+    "goalDifference": -12
   },
   "fixtures": [
     {
@@ -55934,7 +55934,7 @@
             ]
           }
         ],
-        "generatedAt": "2026-12-27T20:10:59.353Z"
+        "generatedAt": "2026-12-27T22:14:28.284Z"
       }
     },
     {
@@ -56497,12 +56497,12 @@
       "nameZh": "阿森纳",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
       "position": 1,
-      "played": 16,
+      "played": 17,
       "wins": 11,
-      "draws": 4,
+      "draws": 5,
       "losses": 1,
       "goalDifference": 14,
-      "points": 37
+      "points": 38
     },
     {
       "id": "382",
@@ -56583,11 +56583,24 @@
       "points": 26
     },
     {
+      "id": "363",
+      "name": "Chelsea",
+      "nameZh": "切尔西",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+      "position": 8,
+      "played": 17,
+      "wins": 8,
+      "draws": 2,
+      "losses": 7,
+      "goalDifference": 3,
+      "points": 26
+    },
+    {
       "id": "306",
       "name": "Hull City",
       "nameZh": "赫尔城",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-      "position": 8,
+      "position": 9,
       "played": 17,
       "wins": 6,
       "draws": 7,
@@ -56600,26 +56613,13 @@
       "name": "Newcastle United",
       "nameZh": "纽卡斯尔联",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-      "position": 9,
+      "position": 10,
       "played": 17,
       "wins": 7,
       "draws": 4,
       "losses": 6,
       "goalDifference": 3,
       "points": 25
-    },
-    {
-      "id": "363",
-      "name": "Chelsea",
-      "nameZh": "切尔西",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-      "position": 10,
-      "played": 16,
-      "wins": 7,
-      "draws": 2,
-      "losses": 7,
-      "goalDifference": 1,
-      "points": 23
     },
     {
       "id": "367",
@@ -56653,11 +56653,11 @@
       "nameZh": "诺丁汉森林",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
       "position": 13,
-      "played": 16,
+      "played": 17,
       "wins": 4,
       "draws": 6,
-      "losses": 6,
-      "goalDifference": -4,
+      "losses": 7,
+      "goalDifference": -6,
       "points": 18
     },
     {
@@ -56692,19 +56692,32 @@
       "nameZh": "考文垂",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
       "position": 16,
-      "played": 16,
+      "played": 17,
       "wins": 5,
       "draws": 1,
-      "losses": 10,
-      "goalDifference": -17,
+      "losses": 11,
+      "goalDifference": -19,
       "points": 16
+    },
+    {
+      "id": "360",
+      "name": "Manchester United",
+      "nameZh": "曼联",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+      "position": 17,
+      "played": 17,
+      "wins": 3,
+      "draws": 5,
+      "losses": 9,
+      "goalDifference": -12,
+      "points": 14
     },
     {
       "id": "370",
       "name": "Fulham",
       "nameZh": "富勒姆",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-      "position": 17,
+      "position": 18,
       "played": 17,
       "wins": 2,
       "draws": 7,
@@ -56713,43 +56726,30 @@
       "points": 13
     },
     {
+      "id": "384",
+      "name": "Crystal Palace",
+      "nameZh": "水晶宫",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+      "position": 19,
+      "played": 17,
+      "wins": 3,
+      "draws": 4,
+      "losses": 10,
+      "goalDifference": -16,
+      "points": 13
+    },
+    {
       "id": "373",
       "name": "Ipswich Town",
       "nameZh": "伊普斯维奇",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-      "position": 18,
+      "position": 20,
       "played": 17,
       "wins": 3,
       "draws": 4,
       "losses": 10,
       "goalDifference": -17,
       "points": 13
-    },
-    {
-      "id": "384",
-      "name": "Crystal Palace",
-      "nameZh": "水晶宫",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-      "position": 19,
-      "played": 16,
-      "wins": 3,
-      "draws": 3,
-      "losses": 10,
-      "goalDifference": -16,
-      "points": 12
-    },
-    {
-      "id": "360",
-      "name": "Manchester United",
-      "nameZh": "曼联",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-      "position": 20,
-      "played": 16,
-      "wins": 2,
-      "draws": 5,
-      "losses": 9,
-      "goalDifference": -14,
-      "points": 11
     }
   ],
   "championsStandings": [
@@ -57229,9 +57229,9 @@
       "nameZh": "布鲁诺·费尔南德斯",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/422685.png",
       "goals": 7,
-      "assists": 4,
-      "appearances": 15,
-      "minutes": 1350
+      "assists": 5,
+      "appearances": 16,
+      "minutes": 1440
     },
     {
       "id": "271170",
@@ -57240,8 +57240,8 @@
       "headshot": "https://images.fotmob.com/image_resources/playerimages/923312.png",
       "goals": 5,
       "assists": 1,
-      "appearances": 16,
-      "minutes": 1249
+      "appearances": 17,
+      "minutes": 1328
     },
     {
       "id": "259902",
@@ -57254,24 +57254,34 @@
       "minutes": 1917
     },
     {
+      "id": "193297",
+      "name": "Youri Tielemans",
+      "nameZh": "尤里·蒂勒曼斯",
+      "headshot": "https://images.fotmob.com/image_resources/playerimages/465960.png",
+      "goals": 2,
+      "assists": 1,
+      "appearances": 16,
+      "minutes": 1188
+    },
+    {
       "id": "366781",
       "name": "Patrick Dorgu",
       "nameZh": "帕特里克·多尔古",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/1526560.png",
       "goals": 1,
       "assists": 2,
-      "appearances": 12,
-      "minutes": 792
+      "appearances": 13,
+      "minutes": 861
     },
     {
-      "id": "193297",
-      "name": "Youri Tielemans",
-      "nameZh": "尤里·蒂勒曼斯",
-      "headshot": "https://images.fotmob.com/image_resources/playerimages/465960.png",
+      "id": "230945",
+      "name": "Marcus Rashford",
+      "nameZh": "马库斯·拉什福德",
+      "headshot": "https://images.fotmob.com/image_resources/playerimages/696365.png",
       "goals": 1,
-      "assists": 1,
-      "appearances": 15,
-      "minutes": 1100
+      "assists": 2,
+      "appearances": 9,
+      "minutes": 1483
     },
     {
       "id": "167127",
@@ -57280,8 +57290,8 @@
       "headshot": "https://images.fotmob.com/image_resources/playerimages/362694.png",
       "goals": 1,
       "assists": 1,
-      "appearances": 10,
-      "minutes": 2413
+      "appearances": 11,
+      "minutes": 2503
     },
     {
       "id": "276327",
@@ -57290,8 +57300,8 @@
       "headshot": "https://images.fotmob.com/image_resources/playerimages/950830.png",
       "goals": 1,
       "assists": 0,
-      "appearances": 12,
-      "minutes": 859
+      "appearances": 13,
+      "minutes": 947
     },
     {
       "id": "233937",
@@ -57312,19 +57322,72 @@
       "assists": 0,
       "appearances": 4,
       "minutes": 284
-    },
-    {
-      "id": "230945",
-      "name": "Marcus Rashford",
-      "nameZh": "马库斯·拉什福德",
-      "headshot": "https://images.fotmob.com/image_resources/playerimages/696365.png",
-      "goals": 0,
-      "assists": 2,
-      "appearances": 8,
-      "minutes": 1395
     }
   ],
   "news": [
+    {
+      "title": "Roy Keane backs Marcus Rashford to be a hero for Man United",
+      "published": "2026-12-27T21:34:55Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50894145/man-united-marcus-rashford-roy-keane-gary-neville",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764730_1296x729_16-9.jpg",
+      "titleZh": "罗伊·基恩力挺马库斯·拉什福德成为曼联的英雄"
+    },
+    {
+      "title": "Relegation fears remain, but Man United's big win bodes well for survival",
+      "published": "2026-12-27T21:30:35Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764711_1296x729_16-9.jpg",
+      "titleZh": "保级压力依然存在，但曼联的大胜预示着保级前景良好"
+    },
+    {
+      "title": "Pochettino: I want Rashford to stay at Manchester United",
+      "published": "2026-12-27T20:51:44Z",
+      "url": "https://www.espn.com/video/clip/_/id/50894003/want-rashford-stay-manchester-united",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_COM_SOC_Analysis_Pochettino3A_I_want_Rashford_to_stay_at_Manchester_United_GLOBAL_2026-12-27/dm_261227_COM_SOC_Analysis_Pochettino3A_I_want_Rashford_to_stay_at_Manchester_United_GLOBAL_2026-12-27.jpg",
+      "titleZh": "波切蒂诺：我希望拉什福德留在曼联"
+    },
+    {
+      "title": "Poch: 'Not on the table' for Rashford to leave amid Bayern interest",
+      "published": "2026-12-27T20:44:48Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50893431/pochettino-rashford-man-united-bayern-munich",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764690_1296x729_16-9.jpg",
+      "titleZh": "波切蒂诺：“拉什福德不会离开，尽管拜仁有意引进他。”"
+    },
+    {
+      "title": "Man United 2-0 Nottingham Forest: Marcus Rashford lifts hosts out of drop zone - as it happened",
+      "published": "2026-12-27T19:19:24Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50891415/man-united-nottingham-forest-live-premier-league-updates",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764620_1296x729_16-9.jpg",
+      "titleZh": "曼联 2-0 诺丁汉森林：马库斯·拉什福德帮助主队脱离降级区——赛事回顾"
+    },
+    {
+      "title": "Man United move out of relegation zone with 2-0 win over Nottingham Forest",
+      "published": "2026-12-27T19:35:37Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879195",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764667_1296x729_16-9.jpg",
+      "titleZh": "曼联以 2-0 战胜诺丁汉森林，成功脱离降级区"
+    },
+    {
+      "title": "Marcus Rashford scores for Man United for the first time in more than two years",
+      "published": "2026-12-27T21:17:29Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764629_1296x729_16-9.jpg",
+      "titleZh": "马库斯·拉什福德时隔两年多首次为曼联进球"
+    },
+    {
+      "title": "Man United fans turn Old Trafford green and gold in latest protest against ownership",
+      "published": "2026-12-27T18:38:12Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50892088/man-united-protests-glazers-ownership-green-gold",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764604_1296x729_16-9.jpg",
+      "titleZh": "曼联球迷在最新一次抗议球队所有权活动中将老特拉福德球场染成绿色和金色"
+    },
+    {
+      "title": "Transfer rumors, news: Man United's Marcus Rashford to join Harry Kane at Bayern?",
+      "published": "2026-12-27T15:56:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762353_1296x729_16-9.jpg",
+      "titleZh": "转会传闻、新闻：曼联的马库斯·拉什福德将与哈里·凯恩一起加盟拜仁？"
+    },
     {
       "title": "Man United bottom at Christmas: Here are the 12% escapees who didn't go down",
       "published": "2026-12-27T09:35:09Z",
@@ -57345,91 +57408,18 @@
       "url": "https://www.espn.com/soccer/story/_/id/50884162/man-united-january-transfer-window-pochettino-signings",
       "image": "https://a.espncdn.com/photo/2026/1226/r1764306_1296x729_16-9.jpg",
       "titleZh": "毛里西奥·波切蒂诺：1月加盟曼联的任何球员都必须立即“拿出表现”"
-    },
-    {
-      "title": "Which Premier League players are banned for Boxing Day?",
-      "published": "2026-12-26T12:12:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "image": "https://a.espncdn.com/photo/2025/1227/r1593934_1296x729_16-9.jpg",
-      "titleZh": "哪些英超球员被禁赛，无法参加节礼日比赛？"
-    },
-    {
-      "title": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
-      "published": "2026-12-24T19:59:11Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1762776_1296x729_16-9.jpg",
-      "titleZh": "毛里西奥·波切蒂诺要求在曼联 1 月的转会窗口引进“斗士”"
-    },
-    {
-      "title": "Senne Lammens: Man United must view Forest game as 'most important of our lives'",
-      "published": "2026-12-24T09:12:47Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1011/r1729104_1296x729_16-9.jpg",
-      "titleZh": "森内·拉门斯：曼联必须将与诺丁汉森林的比赛视为“我们一生中最重要的一场比赛”"
-    },
-    {
-      "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-      "published": "2026-12-24T08:57:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "image": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
-      "titleZh": "评选最丑的足球俱乐部圣诞毛衣：阿森纳、利物浦、曼联等"
-    },
-    {
-      "title": "Sam Allardyce hits back at Jamie Carragher: 'I would keep Man United up'",
-      "published": "2026-12-24T07:36:16Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50865777/sam-allardyce-jamie-carragher-man-united",
-      "image": "https://a.espncdn.com/photo/2023/0503/r1168035_1296x729_16-9.jpg",
-      "titleZh": "萨姆·阿勒代斯回击杰米·卡拉格：“我会让曼联保级。”"
-    },
-    {
-      "title": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
-      "published": "2026-12-23T22:21:03Z",
-      "url": "https://www.espn.com/video/clip/_/id/50869114/lewandowski-transformative-signing-man-utd",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd.jpg",
-      "titleZh": "奥格登：莱万多夫斯基将是曼联的“变革性”签约"
-    },
-    {
-      "title": "Man United's Bryan Mbeumo, Leny Yoro fail to beat YouTuber in free-kick challenge",
-      "published": "2026-12-23T11:31:02Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50865936/man-united-bryan-mbeumo-leny-yoro",
-      "image": "https://a.espncdn.com/photo/2026/1202/r1754766_1296x729_16-9.jpg",
-      "titleZh": "曼联的布莱恩·姆贝莫和莱尼·约罗在任意球挑战中未能击败 YouTuber"
-    },
-    {
-      "title": "Man United should have had penalty in Crystal Palace defeat - KMI panel",
-      "published": "2026-12-23T11:22:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50865886/manchester-united-crystal-palace-penalty-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1223/r1763559_1296x729_16-9.jpg",
-      "titleZh": "KMI 专家组：曼联在输给水晶宫的比赛中本应获得点球"
-    },
-    {
-      "title": "Man United should sign Robert Lewandowski to avoid relegation - Paul Scholes",
-      "published": "2026-12-23T09:17:42Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50865573/man-united-robert-lewandowski-relegation-paul-scholes",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1752869_1296x729_16-9.jpg",
-      "titleZh": "保罗·斯科尔斯：曼联应签下罗伯特·莱万多夫斯基，以避免降级"
     }
   ],
   "transfers": [
     {
-      "title": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
-      "published": "2026-12-24T19:59:11Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1762776_1296x729_16-9.jpg",
-      "titleZh": "毛里西奥·波切蒂诺要求在曼联 1 月的转会窗口引进“斗士”",
+      "title": "Transfer rumors, news: Man United's Marcus Rashford to join Harry Kane at Bayern?",
+      "published": "2026-12-27T15:56:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762353_1296x729_16-9.jpg",
+      "titleZh": "转会传闻、新闻：曼联的马库斯·拉什福德将与哈里·凯恩一起加盟拜仁？",
       "player": "",
       "status": "推进中",
       "statusType": "progress"
-    },
-    {
-      "title": "Man United should sign Robert Lewandowski to avoid relegation - Paul Scholes",
-      "published": "2026-12-23T09:17:42Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50865573/man-united-robert-lewandowski-relegation-paul-scholes",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1752869_1296x729_16-9.jpg",
-      "titleZh": "保罗·斯科尔斯：曼联应签下罗伯特·莱万多夫斯基，以避免降级",
-      "player": "",
-      "status": "已完成",
-      "statusType": "done"
     }
   ],
   "roster": [
@@ -58303,7 +58293,7 @@
     "league": {
       "formation": "4-3-3",
       "title": "英超预测首发",
-      "summary": "以最近一场英超对阿森纳的已确认首发为基线，并优先排除官方伤缺球员。",
+      "summary": "以最近一场英超对诺丁汉森林的已确认首发为基线，并优先排除官方伤缺球员。",
       "players": [
         {
           "id": "301425",
@@ -58363,18 +58353,18 @@
           "role": "中后卫"
         },
         {
-          "id": "238902",
-          "name": "Diogo Dalot",
-          "nameZh": "迪奥戈·达洛特",
-          "shortName": "D. Dalot",
-          "shortNameZh": "达洛特",
-          "jersey": "2",
+          "id": "366781",
+          "name": "Patrick Dorgu",
+          "nameZh": "帕特里克·多尔古",
+          "shortName": "P. Dorgu",
+          "shortNameZh": "多尔古",
+          "jersey": "13",
           "position": "Defender",
-          "age": 27,
-          "nationality": "Portugal",
-          "nationalityZh": "葡萄牙",
-          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
-          "headshot": "https://images.fotmob.com/image_resources/playerimages/751550.png",
+          "age": 22,
+          "nationality": "Denmark",
+          "nationalityZh": "丹麦",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/den.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/1526560.png",
           "statusType": "available",
           "statusLabel": "可用",
           "availabilityScore": 90,
@@ -58420,25 +58410,6 @@
           "role": "前腰"
         },
         {
-          "id": "314858",
-          "name": "Andrey Santos",
-          "nameZh": "安德烈·桑托斯",
-          "shortName": "A. Santos",
-          "shortNameZh": "桑托斯",
-          "jersey": "17",
-          "position": "Midfielder",
-          "age": 22,
-          "nationality": "Brazil",
-          "nationalityZh": "巴西",
-          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-          "headshot": "https://images.fotmob.com/image_resources/playerimages/1372921.png",
-          "statusType": "available",
-          "statusLabel": "可用",
-          "availabilityScore": 90,
-          "line": "DM",
-          "role": "中场"
-        },
-        {
           "id": "328466",
           "name": "Kobbie Mainoo",
           "nameZh": "科比·梅努",
@@ -58451,6 +58422,25 @@
           "nationalityZh": "英格兰",
           "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
           "headshot": "https://images.fotmob.com/image_resources/playerimages/1292810.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "DM",
+          "role": "中场"
+        },
+        {
+          "id": "193297",
+          "name": "Youri Tielemans",
+          "nameZh": "尤里·蒂勒曼斯",
+          "shortName": "Y. Tielemans",
+          "shortNameZh": "蒂勒曼斯",
+          "jersey": "18",
+          "position": "Midfielder",
+          "age": 29,
+          "nationality": "Belgium",
+          "nationalityZh": "比利时",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/465960.png",
           "statusType": "available",
           "statusLabel": "可用",
           "availabilityScore": 90,
@@ -58522,7 +58512,7 @@
         },
         {
           "label": "经验值",
-          "value": 84
+          "value": 85
         },
         {
           "label": "攻守平衡",

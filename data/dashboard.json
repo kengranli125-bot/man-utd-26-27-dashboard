@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:14:29.670Z",
+  "updatedAt": "2026-12-28T06:25:27.412Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -55934,7 +55934,7 @@
             ]
           }
         ],
-        "generatedAt": "2026-12-27T22:14:28.284Z"
+        "generatedAt": "2026-12-28T06:25:26.366Z"
       }
     },
     {
@@ -57326,6 +57326,20 @@
   ],
   "news": [
     {
+      "title": "Man United move out of relegation zone with win over Forest",
+      "published": "2026-12-27T23:27:09Z",
+      "url": "https://www.espn.com/video/clip/_/id/50895524/man-united-move-relegation-zone-win-forest",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_EPL_Highlight_Man_United_move_out_of_relegation_zone_with_win_over_Forest__20262812_AUS_ONLY/dm_261227_EPL_Highlight_Man_United_move_out_of_relegation_zone_with_win_over_Forest__20262812_AUS_ONLY.jpg",
+      "titleZh": "曼联在战胜诺丁汉森林后脱离降级区"
+    },
+    {
+      "title": "Hutchison: Pochettino should not amend his current starting XI before Sunderland",
+      "published": "2026-12-27T23:36:23Z",
+      "url": "https://www.espn.com/video/clip/_/id/50895056/pochettino-not-amend-current-starting-xi-sunderland",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_Hutchison_Pochettino_should_not_amend_his_current_starting_XI_before_Sunderland/dm_261227_Hutchison_Pochettino_should_not_amend_his_current_starting_XI_before_Sunderland.jpg",
+      "titleZh": "哈钦森：波切蒂诺不应在对阵桑德兰之前更改当前的首发阵容"
+    },
+    {
       "title": "Roy Keane backs Marcus Rashford to be a hero for Man United",
       "published": "2026-12-27T21:34:55Z",
       "url": "https://www.espn.com/soccer/story/_/id/50894145/man-united-marcus-rashford-roy-keane-gary-neville",
@@ -57394,20 +57408,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50841051/man-united-premier-league-relegation-survival-mauricio-pochettino",
       "image": "https://a.espncdn.com/photo/2026/1220/r1762507_1296x729_16-9.jpg",
       "titleZh": "曼联在圣诞节排名垫底：以下是12%没有降级的球队"
-    },
-    {
-      "title": "Pochettino: Forest clash is a 'must-win game'",
-      "published": "2026-12-26T18:19:47Z",
-      "url": "https://www.espn.com/video/clip/_/id/50885395/forest-clash-win-game",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Pochettino_Forest_clash_is_a_must_win_game/dm_261226_Pochettino_Forest_clash_is_a_must_win_game.jpg",
-      "titleZh": "波切蒂诺：对阵诺丁汉森林是一场“必须取胜的比赛”"
-    },
-    {
-      "title": "Mauricio Pochettino: Any Man United arrivals in January must 'perform' right away",
-      "published": "2026-12-26T14:52:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50884162/man-united-january-transfer-window-pochettino-signings",
-      "image": "https://a.espncdn.com/photo/2026/1226/r1764306_1296x729_16-9.jpg",
-      "titleZh": "毛里西奥·波切蒂诺：1月加盟曼联的任何球员都必须立即“拿出表现”"
     }
   ],
   "transfers": [

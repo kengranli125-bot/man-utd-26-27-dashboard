@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:25:20.555Z",
+  "updatedAt": "2026-12-29T07:02:43.531Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -55934,7 +55934,7 @@
             ]
           }
         ],
-        "generatedAt": "2026-12-28T22:25:19.503Z"
+        "generatedAt": "2026-12-29T07:02:42.994Z"
       }
     },
     {
@@ -57326,6 +57326,13 @@
   ],
   "news": [
     {
+      "title": "Olley: Don't rule out Rashford leaving Man United in January",
+      "published": "2026-12-28T23:08:12Z",
+      "url": "https://www.espn.com/video/clip/_/id/50904294/rule-rashford-leaving-man-united-january",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/dm_261228_COM_SOC_Analysis_Olley_Dont_rule_out_Rashford_leaving_Man_United_in_January_20261228_GLOBAL/dm_261228_COM_SOC_Analysis_Olley_Dont_rule_out_Rashford_leaving_Man_United_in_January_20261228_GLOBAL.jpg",
+      "titleZh": "Olley: Don't rule out Rashford leaving Man United in January"
+    },
+    {
       "title": "Marcus Rashford has 'massive' Man United role - Youri Tielemans",
       "published": "2026-12-28T14:18:29Z",
       "url": "https://www.espn.com/soccer/story/_/id/50899934/marcus-rashford-man-united-youri-tielemans",
@@ -57401,13 +57408,6 @@
       "url": "http://www.espn.com/soccer/report/_/gameId/401879195",
       "image": "https://a.espncdn.com/photo/2026/1227/r1764667_1296x729_16-9.jpg",
       "titleZh": "曼联以 2-0 战胜诺丁汉森林，成功脱离降级区"
-    },
-    {
-      "title": "Marcus Rashford scores for Man United for the first time in more than two years",
-      "published": "2026-12-27T21:17:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764629_1296x729_16-9.jpg",
-      "titleZh": "马库斯·拉什福德时隔两年多首次为曼联进球"
     }
   ],
   "transfers": [],

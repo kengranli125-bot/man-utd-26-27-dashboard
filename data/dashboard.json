@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:02:43.531Z",
+  "updatedAt": "2026-12-29T19:55:57.504Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -55934,7 +55934,7 @@
             ]
           }
         ],
-        "generatedAt": "2026-12-29T07:02:42.994Z"
+        "generatedAt": "2026-12-29T19:55:56.213Z"
       }
     },
     {
@@ -57326,11 +57326,46 @@
   ],
   "news": [
     {
+      "title": "Updated Man United relegation tracker: How close are they?",
+      "published": "2026-12-29T18:28:29Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50858414/man-united-relegation-tracker-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1229/r1765304_1296x729_16-9.jpg",
+      "titleZh": "曼联保级情况最新跟踪：他们离降级还有多远？"
+    },
+    {
+      "title": "Transfer rumors, news: Man United unlikely to sign striker Mateta",
+      "published": "2026-12-29T14:57:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
+      "image": "https://a.espncdn.com/photo/2026/1229/r1765213_1296x729_16-9.jpg",
+      "titleZh": "转会传闻、新闻：曼联不太可能签下前锋马泰塔"
+    },
+    {
+      "title": "Mauricio Pochettino vows to be 'demanding' with Man United players amid relegation fight",
+      "published": "2026-12-29T14:01:32Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50909060/mauricio-pochettino-manchester-united-training",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764900_1296x729_16-9.jpg",
+      "titleZh": "在保级大战中，毛里西奥·波切蒂诺誓言对曼联球员“严加要求”"
+    },
+    {
+      "title": "Paul Pogba asks Man United legends to stop criticising players",
+      "published": "2026-12-29T11:53:08Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50908816/paul-pogba-man-united-legends-patrice-evra",
+      "image": "https://a.espncdn.com/photo/2026/1229/r1765216_1296x729_16-9.jpg",
+      "titleZh": "保罗·博格巴要求曼联传奇人物停止批评球员"
+    },
+    {
+      "title": "Man United's January transfer window: Budget, needs and potential exits",
+      "published": "2026-12-29T14:28:09Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50901619/man-united-january-transfers-signings-exits",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1765051_2_1296x729_16-9.jpg",
+      "titleZh": "曼联的1月转会窗口：预算、需求和潜在离队球员"
+    },
+    {
       "title": "Olley: Don't rule out Rashford leaving Man United in January",
       "published": "2026-12-28T23:08:12Z",
       "url": "https://www.espn.com/video/clip/_/id/50904294/rule-rashford-leaving-man-united-january",
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/dm_261228_COM_SOC_Analysis_Olley_Dont_rule_out_Rashford_leaving_Man_United_in_January_20261228_GLOBAL/dm_261228_COM_SOC_Analysis_Olley_Dont_rule_out_Rashford_leaving_Man_United_in_January_20261228_GLOBAL.jpg",
-      "titleZh": "Olley: Don't rule out Rashford leaving Man United in January"
+      "titleZh": "奥利：不要排除拉什福德在1月离开曼联的可能性"
     },
     {
       "title": "Marcus Rashford has 'massive' Man United role - Youri Tielemans",
@@ -57373,44 +57408,30 @@
       "url": "https://www.espn.com/soccer/story/_/id/50894145/man-united-marcus-rashford-roy-keane-gary-neville",
       "image": "https://a.espncdn.com/photo/2026/1227/r1764730_1296x729_16-9.jpg",
       "titleZh": "罗伊·基恩力挺马库斯·拉什福德成为曼联的英雄"
-    },
-    {
-      "title": "Relegation fears remain, but Man United's big win bodes well for survival",
-      "published": "2026-12-27T21:30:35Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764711_1296x729_16-9.jpg",
-      "titleZh": "保级压力依然存在，但曼联的大胜预示着保级前景良好"
-    },
-    {
-      "title": "Pochettino: I want Rashford to stay at Manchester United",
-      "published": "2026-12-27T20:51:44Z",
-      "url": "https://www.espn.com/video/clip/_/id/50894003/want-rashford-stay-manchester-united",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_COM_SOC_Analysis_Pochettino3A_I_want_Rashford_to_stay_at_Manchester_United_GLOBAL_2026-12-27/dm_261227_COM_SOC_Analysis_Pochettino3A_I_want_Rashford_to_stay_at_Manchester_United_GLOBAL_2026-12-27.jpg",
-      "titleZh": "波切蒂诺：我希望拉什福德留在曼联"
-    },
-    {
-      "title": "Poch: 'Not on the table' for Rashford to leave amid Bayern interest",
-      "published": "2026-12-27T20:44:48Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50893431/pochettino-rashford-man-united-bayern-munich",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764690_1296x729_16-9.jpg",
-      "titleZh": "波切蒂诺：“拉什福德不会离开，尽管拜仁有意引进他。”"
-    },
-    {
-      "title": "Man United 2-0 Nottingham Forest: Marcus Rashford lifts hosts out of drop zone - as it happened",
-      "published": "2026-12-27T19:19:24Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50891415/man-united-nottingham-forest-live-premier-league-updates",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764620_1296x729_16-9.jpg",
-      "titleZh": "曼联 2-0 诺丁汉森林：马库斯·拉什福德帮助主队脱离降级区——赛事回顾"
-    },
-    {
-      "title": "Man United move out of relegation zone with 2-0 win over Nottingham Forest",
-      "published": "2026-12-27T19:35:37Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879195",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764667_1296x729_16-9.jpg",
-      "titleZh": "曼联以 2-0 战胜诺丁汉森林，成功脱离降级区"
     }
   ],
-  "transfers": [],
+  "transfers": [
+    {
+      "title": "Transfer rumors, news: Man United unlikely to sign striker Mateta",
+      "published": "2026-12-29T14:57:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
+      "image": "https://a.espncdn.com/photo/2026/1229/r1765213_1296x729_16-9.jpg",
+      "titleZh": "转会传闻、新闻：曼联不太可能签下前锋马泰塔",
+      "player": "",
+      "status": "已完成",
+      "statusType": "done"
+    },
+    {
+      "title": "Man United's January transfer window: Budget, needs and potential exits",
+      "published": "2026-12-29T14:28:09Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50901619/man-united-january-transfers-signings-exits",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1765051_2_1296x729_16-9.jpg",
+      "titleZh": "曼联的1月转会窗口：预算、需求和潜在离队球员",
+      "player": "",
+      "status": "推进中",
+      "statusType": "progress"
+    }
+  ],
   "roster": [
     {
       "id": "301425",

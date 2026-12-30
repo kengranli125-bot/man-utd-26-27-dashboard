@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:55:57.504Z",
+  "updatedAt": "2026-12-30T06:20:15.580Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -55934,7 +55934,7 @@
             ]
           }
         ],
-        "generatedAt": "2026-12-29T19:55:56.213Z"
+        "generatedAt": "2026-12-30T06:20:14.482Z"
       }
     },
     {
@@ -56510,12 +56510,12 @@
       "nameZh": "曼城",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
       "position": 2,
-      "played": 17,
+      "played": 18,
       "wins": 10,
-      "draws": 4,
+      "draws": 5,
       "losses": 3,
       "goalDifference": 12,
-      "points": 34
+      "points": 35
     },
     {
       "id": "331",
@@ -56523,19 +56523,32 @@
       "nameZh": "布莱顿",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
       "position": 3,
-      "played": 17,
+      "played": 18,
       "wins": 10,
-      "draws": 3,
+      "draws": 4,
       "losses": 4,
       "goalDifference": 25,
-      "points": 33
+      "points": 34
+    },
+    {
+      "id": "357",
+      "name": "Leeds United",
+      "nameZh": "利兹联",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "position": 4,
+      "played": 18,
+      "wins": 8,
+      "draws": 6,
+      "losses": 4,
+      "goalDifference": 13,
+      "points": 30
     },
     {
       "id": "364",
       "name": "Liverpool",
       "nameZh": "利物浦",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-      "position": 4,
+      "position": 5,
       "played": 17,
       "wins": 8,
       "draws": 6,
@@ -56548,26 +56561,13 @@
       "name": "Aston Villa",
       "nameZh": "阿斯顿维拉",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-      "position": 5,
+      "position": 6,
       "played": 17,
       "wins": 7,
       "draws": 7,
       "losses": 3,
       "goalDifference": 8,
       "points": 28
-    },
-    {
-      "id": "357",
-      "name": "Leeds United",
-      "nameZh": "利兹联",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-      "position": 6,
-      "played": 17,
-      "wins": 7,
-      "draws": 6,
-      "losses": 4,
-      "goalDifference": 8,
-      "points": 27
     },
     {
       "id": "337",
@@ -56596,24 +56596,11 @@
       "points": 26
     },
     {
-      "id": "306",
-      "name": "Hull City",
-      "nameZh": "赫尔城",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-      "position": 9,
-      "played": 17,
-      "wins": 6,
-      "draws": 7,
-      "losses": 4,
-      "goalDifference": 6,
-      "points": 25
-    },
-    {
       "id": "361",
       "name": "Newcastle United",
       "nameZh": "纽卡斯尔联",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-      "position": 10,
+      "position": 9,
       "played": 17,
       "wins": 7,
       "draws": 4,
@@ -56622,17 +56609,30 @@
       "points": 25
     },
     {
+      "id": "306",
+      "name": "Hull City",
+      "nameZh": "赫尔城",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+      "position": 10,
+      "played": 18,
+      "wins": 6,
+      "draws": 7,
+      "losses": 5,
+      "goalDifference": 1,
+      "points": 25
+    },
+    {
       "id": "367",
       "name": "Tottenham Hotspur",
       "nameZh": "托特纳姆热刺",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
       "position": 11,
-      "played": 17,
+      "played": 18,
       "wins": 6,
-      "draws": 5,
+      "draws": 6,
       "losses": 6,
       "goalDifference": 1,
-      "points": 23
+      "points": 24
     },
     {
       "id": "349",
@@ -56648,29 +56648,29 @@
       "points": 23
     },
     {
-      "id": "393",
-      "name": "Nottingham Forest",
-      "nameZh": "诺丁汉森林",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-      "position": 13,
-      "played": 17,
-      "wins": 4,
-      "draws": 6,
-      "losses": 7,
-      "goalDifference": -6,
-      "points": 18
-    },
-    {
       "id": "368",
       "name": "Everton",
       "nameZh": "埃弗顿",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+      "position": 13,
+      "played": 18,
+      "wins": 4,
+      "draws": 7,
+      "losses": 7,
+      "goalDifference": -7,
+      "points": 19
+    },
+    {
+      "id": "393",
+      "name": "Nottingham Forest",
+      "nameZh": "诺丁汉森林",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
       "position": 14,
       "played": 17,
       "wins": 4,
       "draws": 6,
       "losses": 7,
-      "goalDifference": -7,
+      "goalDifference": -6,
       "points": 18
     },
     {
@@ -57327,21 +57327,14 @@
   "news": [
     {
       "title": "Updated Man United relegation tracker: How close are they?",
-      "published": "2026-12-29T18:28:29Z",
+      "published": "2026-12-29T23:17:23Z",
       "url": "https://www.espn.com/soccer/story/_/id/50858414/man-united-relegation-tracker-premier-league",
       "image": "https://a.espncdn.com/photo/2026/1229/r1765304_1296x729_16-9.jpg",
       "titleZh": "曼联保级情况最新跟踪：他们离降级还有多远？"
     },
     {
-      "title": "Transfer rumors, news: Man United unlikely to sign striker Mateta",
-      "published": "2026-12-29T14:57:44Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
-      "image": "https://a.espncdn.com/photo/2026/1229/r1765213_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：曼联不太可能签下前锋马泰塔"
-    },
-    {
       "title": "Mauricio Pochettino vows to be 'demanding' with Man United players amid relegation fight",
-      "published": "2026-12-29T14:01:32Z",
+      "published": "2026-12-29T20:05:34Z",
       "url": "https://www.espn.com/soccer/story/_/id/50909060/mauricio-pochettino-manchester-united-training",
       "image": "https://a.espncdn.com/photo/2026/1228/r1764900_1296x729_16-9.jpg",
       "titleZh": "在保级大战中，毛里西奥·波切蒂诺誓言对曼联球员“严加要求”"
@@ -57408,19 +57401,16 @@
       "url": "https://www.espn.com/soccer/story/_/id/50894145/man-united-marcus-rashford-roy-keane-gary-neville",
       "image": "https://a.espncdn.com/photo/2026/1227/r1764730_1296x729_16-9.jpg",
       "titleZh": "罗伊·基恩力挺马库斯·拉什福德成为曼联的英雄"
+    },
+    {
+      "title": "Relegation fears remain, but Man United's big win bodes well for survival",
+      "published": "2026-12-27T21:30:35Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764711_1296x729_16-9.jpg",
+      "titleZh": "保级压力依然存在，但曼联的大胜预示着保级前景良好"
     }
   ],
   "transfers": [
-    {
-      "title": "Transfer rumors, news: Man United unlikely to sign striker Mateta",
-      "published": "2026-12-29T14:57:44Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
-      "image": "https://a.espncdn.com/photo/2026/1229/r1765213_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：曼联不太可能签下前锋马泰塔",
-      "player": "",
-      "status": "已完成",
-      "statusType": "done"
-    },
     {
       "title": "Man United's January transfer window: Budget, needs and potential exits",
       "published": "2026-12-29T14:28:09Z",

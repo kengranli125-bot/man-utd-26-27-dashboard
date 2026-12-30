@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:20:15.580Z",
+  "updatedAt": "2026-12-30T19:29:37.036Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -55959,7 +55959,510 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
         "score": null
       },
-      "lineups": []
+      "lineups": [
+        {
+          "teamId": "360",
+          "teamName": "Manchester United",
+          "logo": "",
+          "formation": "4-2-3-1",
+          "confirmed": true,
+          "starters": [
+            {
+              "id": "301425",
+              "name": "Senne Lammens",
+              "nameZh": "森内·拉门斯",
+              "jersey": "1",
+              "position": "G",
+              "starter": true,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "167127",
+              "name": "Luke Shaw",
+              "nameZh": "卢克·肖",
+              "jersey": "23",
+              "position": "D",
+              "starter": true,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "239350",
+              "name": "Noussair Mazraoui",
+              "nameZh": "努赛尔·马兹拉维",
+              "jersey": "3",
+              "position": "D",
+              "starter": true,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "157073",
+              "name": "Harry Maguire",
+              "nameZh": "哈里·马奎尔",
+              "jersey": "5",
+              "position": "D",
+              "starter": true,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "366781",
+              "name": "Patrick Dorgu",
+              "nameZh": "帕特里克·多尔古",
+              "jersey": "13",
+              "position": "D",
+              "starter": true,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "328466",
+              "name": "Kobbie Mainoo",
+              "nameZh": "科比·梅努",
+              "jersey": "37",
+              "position": "M",
+              "starter": true,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "314858",
+              "name": "Andrey Santos",
+              "nameZh": "安德烈·桑托斯",
+              "jersey": "17",
+              "position": "M",
+              "starter": true,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "193297",
+              "name": "Youri Tielemans",
+              "nameZh": "尤里·蒂勒曼斯",
+              "jersey": "18",
+              "position": "M",
+              "starter": true,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "124091",
+              "name": "Bruno Fernandes",
+              "nameZh": "布鲁诺·费尔南德斯",
+              "jersey": "8",
+              "position": "M",
+              "starter": true,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "271170",
+              "name": "Bryan Mbeumo",
+              "nameZh": "布莱恩·姆伯莫",
+              "jersey": "19",
+              "position": "M",
+              "starter": true,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "230945",
+              "name": "Marcus Rashford",
+              "nameZh": "马库斯·拉什福德",
+              "jersey": "9",
+              "position": "F",
+              "starter": true,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            }
+          ],
+          "substitutes": [
+            {
+              "id": "356940",
+              "name": "Harry Amass",
+              "nameZh": "哈里·阿马斯",
+              "jersey": "41",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "291630",
+              "name": "Amad Diallo",
+              "nameZh": "阿马德·迪亚洛",
+              "jersey": "16",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "381055",
+              "name": "Daniel Armer",
+              "nameZh": "Daniel Armer",
+              "jersey": "57",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "358180",
+              "name": "Shea Lacey",
+              "nameZh": "Shea Lacey",
+              "jersey": "31",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "356044",
+              "name": "Ayden Heaven",
+              "nameZh": "艾登·赫文",
+              "jersey": "26",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "276327",
+              "name": "Joshua Zirkzee",
+              "nameZh": "约书亚·齐尔克泽",
+              "jersey": "11",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "238902",
+              "name": "Diogo Dalot",
+              "nameZh": "迪奥戈·达洛特",
+              "jersey": "2",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "393138",
+              "name": "Tyler Fletcher",
+              "nameZh": "泰勒·弗莱彻",
+              "jersey": "39",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "130877",
+              "name": "Karl Darlow",
+              "nameZh": "卡尔·达洛",
+              "jersey": "12",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            }
+          ]
+        },
+        {
+          "teamId": "366",
+          "teamName": "Sunderland",
+          "logo": "",
+          "formation": "3-4-2-1",
+          "confirmed": true,
+          "starters": [
+            {
+              "id": "301449",
+              "name": "Robin Roefs",
+              "nameZh": "Robin Roefs",
+              "jersey": "22",
+              "position": "G",
+              "starter": true,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "191574",
+              "name": "Luke O'Nien",
+              "nameZh": "Luke O'Nien",
+              "jersey": "13",
+              "position": "D",
+              "starter": true,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "214188",
+              "name": "Nordi Mukiele",
+              "nameZh": "Nordi Mukiele",
+              "jersey": "20",
+              "position": "D",
+              "starter": true,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "250543",
+              "name": "Kevin Danso",
+              "nameZh": "Kevin Danso",
+              "jersey": "4",
+              "position": "D",
+              "starter": true,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "417825",
+              "name": "Jocelin Ta Bi",
+              "nameZh": "Jocelin Ta Bi",
+              "jersey": "37",
+              "position": "M",
+              "starter": true,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "290207",
+              "name": "Trai Hume",
+              "nameZh": "Trai Hume",
+              "jersey": "32",
+              "position": "M",
+              "starter": true,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "410687",
+              "name": "Jules Ahoka",
+              "nameZh": "Jules Ahoka",
+              "jersey": "29",
+              "position": "M",
+              "starter": true,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "340240",
+              "name": "Noah Sadiki",
+              "nameZh": "Noah Sadiki",
+              "jersey": "27",
+              "position": "M",
+              "starter": true,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "387460",
+              "name": "Tymur Tutierov",
+              "nameZh": "Tymur Tutierov",
+              "jersey": "57",
+              "position": "M",
+              "starter": true,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "230081",
+              "name": "Reinildo Mandava",
+              "nameZh": "Reinildo Mandava",
+              "jersey": "17",
+              "position": "M",
+              "starter": true,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "265915",
+              "name": "Wilson Isidor",
+              "nameZh": "Wilson Isidor",
+              "jersey": "18",
+              "position": "F",
+              "starter": true,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            }
+          ],
+          "substitutes": [
+            {
+              "id": "3111010",
+              "name": "Tom Proctor",
+              "nameZh": "Tom Proctor",
+              "jersey": "77",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "307800",
+              "name": "Melker Ellborg",
+              "nameZh": "Melker Ellborg",
+              "jersey": "31",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "340645",
+              "name": "Malick Fofana",
+              "nameZh": "Malick Fofana",
+              "jersey": "39",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "3111009",
+              "name": "Felix Scott",
+              "nameZh": "Felix Scott",
+              "jersey": "49",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "243578",
+              "name": "Jenson Arron Jones",
+              "nameZh": "Jenson Arron Jones",
+              "jersey": "48",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "236211",
+              "name": "Jack Whittaker",
+              "nameZh": "Jack Whittaker",
+              "jersey": "40",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "288340",
+              "name": "Enzo Le Fée",
+              "nameZh": "Enzo Le Fée",
+              "jersey": "28",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "282645",
+              "name": "Danny Ballard",
+              "nameZh": "Danny Ballard",
+              "jersey": "5",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            },
+            {
+              "id": "3111012",
+              "name": "Ben Kindon",
+              "nameZh": "Ben Kindon",
+              "jersey": "58",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": true,
+              "subbedOut": true,
+              "substitutionTime": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "401878728",
@@ -57326,6 +57829,48 @@
   ],
   "news": [
     {
+      "title": "Premier League live updates: Man United host Sunderland, Arsenal visit Fulham",
+      "published": "2026-12-30T19:00:36Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1765003_1296x729_16-9.jpg",
+      "titleZh": "Premier League live updates: Man United host Sunderland, Arsenal visit Fulham"
+    },
+    {
+      "title": "Man United vs. Sunderland LIVE: Premier League score, updates and commentary",
+      "published": "2026-12-30T18:50:57Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50920637/man-united-sunderland-live-premier-league-updates",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765653_1296x729_16-9.jpg",
+      "titleZh": "Man United vs. Sunderland LIVE: Premier League score, updates and commentary"
+    },
+    {
+      "title": "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+      "published": "2026-12-30T15:48:10Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
+      "image": "https://a.espncdn.com/photo/2026/1108/r1743054_1296x729_16-9.jpg",
+      "titleZh": "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo"
+    },
+    {
+      "title": "Dougie Freedman leaves role in Saudi Arabia amid links to Man United job",
+      "published": "2026-12-30T12:31:15Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50919207/dougie-freedman-saudi-arabia-manchester-united-director-football",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765582_1296x729_16-9.jpg",
+      "titleZh": "Dougie Freedman leaves role in Saudi Arabia amid links to Man United job"
+    },
+    {
+      "title": "January transfer window preview: What do Europe's big clubs need?",
+      "published": "2026-12-30T10:57:55Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
+      "titleZh": "January transfer window preview: What do Europe's big clubs need?"
+    },
+    {
+      "title": "Wayne Rooney: Marcus Rashford doesn't want to be at Man United, sign Ivan Toney",
+      "published": "2026-12-30T08:01:12Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50918216/wayne-rooney-marcus-rashford-man-united",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765541_1296x729_16-9.jpg",
+      "titleZh": "Wayne Rooney: Marcus Rashford doesn't want to be at Man United, sign Ivan Toney"
+    },
+    {
       "title": "Updated Man United relegation tracker: How close are they?",
       "published": "2026-12-29T23:17:23Z",
       "url": "https://www.espn.com/soccer/story/_/id/50858414/man-united-relegation-tracker-premier-league",
@@ -57366,51 +57911,29 @@
       "url": "https://www.espn.com/soccer/story/_/id/50899934/marcus-rashford-man-united-youri-tielemans",
       "image": "https://a.espncdn.com/photo/2026/1228/r1764915_1296x729_16-9.jpg",
       "titleZh": "尤里·蒂勒曼斯：马库斯·拉什福德在曼联扮演着“至关重要”的角色"
-    },
-    {
-      "title": "Pochettino wants Rashford to stay at Man United",
-      "published": "2026-12-28T12:04:20Z",
-      "url": "https://www.espn.com/video/clip/_/id/50899698/pochettino-wants-rashford-stay-man-united",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/dm_261228_COM_SOC_ANLAYSIS_Pochettino_wants_Rashford_to_stay_at_Man_United_2026_12_28/dm_261228_COM_SOC_ANLAYSIS_Pochettino_wants_Rashford_to_stay_at_Man_United_2026_12_28.jpg",
-      "titleZh": "波切蒂诺希望拉什福德留在曼联"
-    },
-    {
-      "title": "Mauricio Pochettino: Man United must 'stay calm' after win over Nottingham Forest",
-      "published": "2026-12-28T09:56:11Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50899140/man-united-nottingham-forest-win-mauricio-pochettino",
-      "image": "https://a.espncdn.com/photo/2026/1228/r1764900_1296x729_16-9.jpg",
-      "titleZh": "毛里西奥·波切蒂诺：曼联在战胜诺丁汉森林后必须“保持冷静”"
-    },
-    {
-      "title": "Man United move out of relegation zone with win over Forest",
-      "published": "2026-12-27T23:27:09Z",
-      "url": "https://www.espn.com/video/clip/_/id/50895524/man-united-move-relegation-zone-win-forest",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_EPL_Highlight_Man_United_move_out_of_relegation_zone_with_win_over_Forest__20262812_AUS_ONLY/dm_261227_EPL_Highlight_Man_United_move_out_of_relegation_zone_with_win_over_Forest__20262812_AUS_ONLY.jpg",
-      "titleZh": "曼联在战胜诺丁汉森林后脱离降级区"
-    },
-    {
-      "title": "Hutchison: Pochettino should not amend his current starting XI before Sunderland",
-      "published": "2026-12-27T23:36:23Z",
-      "url": "https://www.espn.com/video/clip/_/id/50895056/pochettino-not-amend-current-starting-xi-sunderland",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_Hutchison_Pochettino_should_not_amend_his_current_starting_XI_before_Sunderland/dm_261227_Hutchison_Pochettino_should_not_amend_his_current_starting_XI_before_Sunderland.jpg",
-      "titleZh": "哈钦森：波切蒂诺不应在对阵桑德兰之前更改当前的首发阵容"
-    },
-    {
-      "title": "Roy Keane backs Marcus Rashford to be a hero for Man United",
-      "published": "2026-12-27T21:34:55Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50894145/man-united-marcus-rashford-roy-keane-gary-neville",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764730_1296x729_16-9.jpg",
-      "titleZh": "罗伊·基恩力挺马库斯·拉什福德成为曼联的英雄"
-    },
-    {
-      "title": "Relegation fears remain, but Man United's big win bodes well for survival",
-      "published": "2026-12-27T21:30:35Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764711_1296x729_16-9.jpg",
-      "titleZh": "保级压力依然存在，但曼联的大胜预示着保级前景良好"
     }
   ],
   "transfers": [
+    {
+      "title": "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+      "published": "2026-12-30T15:48:10Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
+      "image": "https://a.espncdn.com/photo/2026/1108/r1743054_1296x729_16-9.jpg",
+      "titleZh": "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+      "player": "",
+      "status": "推进中",
+      "statusType": "progress"
+    },
+    {
+      "title": "Wayne Rooney: Marcus Rashford doesn't want to be at Man United, sign Ivan Toney",
+      "published": "2026-12-30T08:01:12Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50918216/wayne-rooney-marcus-rashford-man-united",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765541_1296x729_16-9.jpg",
+      "titleZh": "Wayne Rooney: Marcus Rashford doesn't want to be at Man United, sign Ivan Toney",
+      "player": "",
+      "status": "已完成",
+      "statusType": "done"
+    },
     {
       "title": "Man United's January transfer window: Budget, needs and potential exits",
       "published": "2026-12-29T14:28:09Z",

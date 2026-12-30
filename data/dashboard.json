@@ -58036,6 +58036,18 @@
   ],
   "journalists": [
     {
+      "id": "Carl Anka:CBMi4gFBVV95cUxNYUh6Um5iWlUxZkdsX2JZNk1BaEVycnBieFJGNEdIWHZhWTZJanZGLS1mMzFCN1dsVDFvRlV0RzhrTko1NlVpRnhOSVRxVnpaZ2lNTHdCRmJ4YldUeE1TOFlDdkdjd3hGZGtkMGszSFNPak9na3dxV2I3OVlqUW9wWFM2R0NvQzdZUTZlaXNFQjdUSlZTV3VIaGxYeFF3N2dhX1IzOVdkUjIxdGl5YVpvVzFYNm5XMlc5bzZyYlVyTHZWSmR3N244N3I1X3Y5QjNWRjRtS28tenZoR1djNkZpUlBR",
+      "reporter": "Carl Anka",
+      "reporterZh": "卡尔·安卡",
+      "reporterOutlet": "The Athletic",
+      "source": "The New York Times",
+      "tier": 2,
+      "title": "Man United’s 2026 reviewed: Three head coaches, contrasting derby fortunes and a relegation battle",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYUh6Um5iWlUxZkdsX2JZNk1BaEVycnBieFJGNEdIWHZhWTZJanZGLS1mMzFCN1dsVDFvRlV0RzhrTko1NlVpRnhOSVRxVnpaZ2lNTHdCRmJ4YldUeE1TOFlDdkdjd3hGZGtkMGszSFNPak9na3dxV2I3OVlqUW9wWFM2R0NvQzdZUTZlaXNFQjdUSlZTV3VIaGxYeFF3N2dhX1IzOVdkUjIxdGl5YVpvVzFYNm5XMlc5bzZyYlVyTHZWSmR3N244N3I1X3Y5QjNWRjRtS28tenZoR1djNkZpUlBR?oc=5",
+      "published": "2026-12-30T05:16:00.000Z",
+      "titleZh": "曼联 2026 年回顾：三位主教练、截然不同的德比战绩和保级大战"
+    },
+    {
       "id": "Chris Wheeler:CBMiqAFBVV95cUxPYUo2NjZ1cEU3eTEyOWtMcWgyQU9tLVNPSkZuS19qRlhMa0xweVJObUYzWkctWl9MZHgxM0dUYlE3eVR2eUlFTFJjcGpVaXBaSFM0WmxLT2x3MzZPTG5TTGg1Y08zX1hDMHFJUDQ1YXJNZUwzS1FLMERweUJSNDFWcGg3dTJUTndUY1RsY3VEM055YzBITlplZXVLV25QemRMbUJObXljYXE",
       "reporter": "Chris Wheeler",
       "reporterZh": "克里斯·惠勒",
@@ -58070,18 +58082,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb0dubmpxVDNSYjF3bnFieXp3MVladUxZLUJKSldORm5sa253WEl2NlFuWVEzOUtsMUJDRDNpVTBfNmFjcGRWc21QQ1ZWODF5TmF6c2xKSTVKWV8tbFBPVGo4dzJwb3c3Z3prdE9XcHd2d3A3X3NqVmQ4Q3QwRWFKRlVfRW53VUtCV2ttQkJBNFJXRVBIRFQwYURMcDJIQ29xblhMMzBfNng?oc=5",
       "published": "2026-12-29T12:26:00.000Z",
       "titleZh": "曼联的引援目标必须解决一个重大弱点"
-    },
-    {
-      "id": "James Ducker:CBMipwFBVV95cUxOMGpaTjhzek9PNExoYWdObjFTTFBtWC1hVEZ0UjZhSGJiazhYM2NFU28tZ0U4S2xWTTZicWQwUUo2RGQ0OGowbFpZSUVmTVhsVVBLUzlxX0U5QVRWci1PRlhhS3h1ajZmY3hnM1YzOVFnck1ITDlkaV9oNlVRYl9vT1FCZEI0OUMwSWhsd2FpMFJuVElnNUlZTmFnMXhlN3FFSkVoeTl5UQ",
-      "reporter": "James Ducker",
-      "reporterZh": "詹姆斯·达克",
-      "reporterOutlet": "每日电讯报",
-      "source": "The Telegraph",
-      "tier": 1,
-      "title": "Paul Pogba: Neville, Keane and Rooney are killing Man Utd players",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMGpaTjhzek9PNExoYWdObjFTTFBtWC1hVEZ0UjZhSGJiazhYM2NFU28tZ0U4S2xWTTZicWQwUUo2RGQ0OGowbFpZSUVmTVhsVVBLUzlxX0U5QVRWci1PRlhhS3h1ajZmY3hnM1YzOVFnck1ITDlkaV9oNlVRYl9vT1FCZEI0OUMwSWhsd2FpMFJuVElnNUlZTmFnMXhlN3FFSkVoeTl5UQ?oc=5",
-      "published": "2026-12-29T12:08:00.000Z",
-      "titleZh": "保罗·博格巴：内维尔、基恩和鲁尼正在摧毁曼联球员"
     },
     {
       "id": "Rob Dawson:CBMimwFBVV95cUxOM3dPekgwTHExUU5zMDYwako3YkRtMEs3VnFubnkyZnE0M0J0OFluWVBzRk40OVJUV2FtMEFkclJTYVp0NGNfcEtaVjBQLVFWZWlnU1ozdHNIb1NEQmhYMjBBTzlad2ROanBrUVMtc21CelhnUnhCQk94OER6TVpOQVpOU3ltS0QxNXpZTUR5XzUzN1NQVkxfVnBOMA",
@@ -58132,18 +58132,6 @@
       "titleZh": "曼联的转会立场可能为阿马德的离队敞开大门"
     },
     {
-      "id": "James Ducker:CBMipgFBVV95cUxOUURGTVJNeTBBZGdHR2lfU3dRa2pMZDZTMW1tRGF2amZvUlpRb1hmTkRKbmhXbXVjNksyWnRrUkF2bjB4VUFuVEl4OVQtVi1uMlJaR2VyU3V6a3N0Z21qR0oyWFBjclBveFA1eDZOaDFyMi1aWVBmY0hZQVI2RFI2YV9uZFc0THJLdElYdUlJRkdtWjZsSHZ4emc2dXVueHEtRksxZ1hn",
-      "reporter": "James Ducker",
-      "reporterZh": "詹姆斯·达克",
-      "reporterOutlet": "每日电讯报",
-      "source": "The Telegraph",
-      "tier": 1,
-      "title": "Man Utd ready for post-season tour of South Africa to boost revenue",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUURGTVJNeTBBZGdHR2lfU3dRa2pMZDZTMW1tRGF2amZvUlpRb1hmTkRKbmhXbXVjNksyWnRrUkF2bjB4VUFuVEl4OVQtVi1uMlJaR2VyU3V6a3N0Z21qR0oyWFBjclBveFA1eDZOaDFyMi1aWVBmY0hZQVI2RFI2YV9uZFc0THJLdElYdUlJRkdtWjZsSHZ4emc2dXVueHEtRksxZ1hn?oc=5",
-      "published": "2026-12-28T17:09:00.000Z",
-      "titleZh": "Man Utd ready for post-season tour of South Africa to boost revenue"
-    },
-    {
       "id": "Fabrizio Romano:CBMirwFBVV95cUxOYmFLaDVMX3kxTmJTZUt2T1R2N2JkMkNIX002WkJCbWRlOEgxOEFMWEM0Y1BCeURCNzVEMy1hZzh3ZWJLME05a09LQUtfVlZwOXJQazQ1SjlRSExtcVVzeUFSQ19faV80ckppRWRBTGRhUTdpc1BpeXNLdHNjdWFpMm95dkRkaWVkNFYwVnJuOFluT01KV2VVckxRZWQ1TFlhb2d3ZGhJenoxeWJWa0FF",
       "reporter": "Fabrizio Romano",
       "reporterZh": "法布里齐奥·罗马诺",
@@ -58180,6 +58168,18 @@
       "titleZh": "转会交易清单：曼联、阿森纳、利物浦、皇家马德里等球队1月转会窗口最新计划"
     },
     {
+      "id": "Laurie Whitwell:CBMiwAFBVV95cUxOOWlDalFlWlN1ZldYUFJwWjlRSmxhZmU4MW5fNWE5bVpEM1REb0xBb29iT2hBVjZjTWtYVjF2bTRVQnUwQXAzY0xBSjhnM015VHhVTjRMaWd2bFc5VldRZWpvMW9Rb1BtZG9XVzNqZjgyVS1DWFJQQU40WUNDZlFIWk1nbllWOXBkTTE3WDQtMlJ6QXZuY05zaHJrdXZSMDFuOUhtRzZpYWJXT0tMSF9xLThENlEwNk1TWnp6SGl2eUc",
+      "reporter": "Laurie Whitwell",
+      "reporterZh": "劳里·惠特韦尔",
+      "reporterOutlet": "The Athletic 曼联跟队",
+      "source": "The New York Times",
+      "tier": 1,
+      "title": "Manchester United. Bottom. But better - The Athletic",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOWlDalFlWlN1ZldYUFJwWjlRSmxhZmU4MW5fNWE5bVpEM1REb0xBb29iT2hBVjZjTWtYVjF2bTRVQnUwQXAzY0xBSjhnM015VHhVTjRMaWd2bFc5VldRZWpvMW9Rb1BtZG9XVzNqZjgyVS1DWFJQQU40WUNDZlFIWk1nbllWOXBkTTE3WDQtMlJ6QXZuY05zaHJrdXZSMDFuOUhtRzZpYWJXT0tMSF9xLThENlEwNk1TWnp6SGl2eUc?oc=5",
+      "published": "2026-12-28T08:00:00.000Z",
+      "titleZh": "曼联。垫底。但有所好转 - The Athletic"
+    },
+    {
       "id": "Carl Anka:CBMirAFBVV95cUxPMk5iamZYakQ4bWxBR2RrenNkMHZITlFsNWtsVTNBaEFMbi1kRDA2SElhMVVHRW4wa242WHpjRjI1S2NLRzFQNVZoc1d5TXQyMkdFb2gyUW9xRVJzdjZQUy1WZmxpRGFZWDIwdnNyYUIxMncxTVlURWpQWGFFZzRQN016VU80c3lfTUZFTEJsOHZyTjVuc3l1VFhNWUZ6dzdGOEozaUNVTnBIOTFR",
       "reporter": "Carl Anka",
       "reporterZh": "卡尔·安卡",
@@ -58192,16 +58192,28 @@
       "titleZh": "Inside Man Utd’s annual staff meeting: Berrada channeling Churchill, pin badges and pay concerns - The Athletic"
     },
     {
-      "id": "Carl Anka:CBMirwFBVV95cUxQcEV6MUFIc1lQSWRDM2NkNkFZS0NTRWZ0Z0dXbFZSZ3RMeUZVcUpJa2QxX1BxYTlESEx0UFpFcFZKYWl6N3hIbnpCY1l3TEhabWRQTVdwZFdhYzh1MlhoR1BnUTY1Q2pvMHpwd2RyNUlGMWhKRUVsT3RoeWhuZ1lIVXBTZ2xzQnJ4Qzk5M3hIVW5tZnV1R1RicTdac3F1WG02TUQ4VkRHcVpmRTNwZXhJ",
+      "id": "Laurie Whitwell:CBMirAFBVV95cUxQUEpuVlZ2aGRnUG1BMGJkeHdpb3RrWG5ienpFMnFsWXBkN0FlZDVQcFpubDhobzdkd0dEX01XdmFScDV1XzB1aUdTbUgtN1EzTFBQT1NDOTRtOXFkY3BSOXlfZndwZy1jVXhGb1VOTnhobGc1UEhqTkROaTdZYTBTUWF4aWVMRzI4UktsekxiUDJXb0g4bnotMUtzNTViRXNuTjBhdjVwOEgyazI3",
+      "reporter": "Laurie Whitwell",
+      "reporterZh": "劳里·惠特韦尔",
+      "reporterOutlet": "The Athletic 曼联跟队",
+      "source": "The New York Times",
+      "tier": 1,
+      "title": "Man Utd January Transfer DealSheet: Latest on Quansah and Mateta interest ahead of window - The Athletic",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUEpuVlZ2aGRnUG1BMGJkeHdpb3RrWG5ienpFMnFsWXBkN0FlZDVQcFpubDhobzdkd0dEX01XdmFScDV1XzB1aUdTbUgtN1EzTFBQT1NDOTRtOXFkY3BSOXlfZndwZy1jVXhGb1VOTnhobGc1UEhqTkROaTdZYTBTUWF4aWVMRzI4UktsekxiUDJXb0g4bnotMUtzNTViRXNuTjBhdjVwOEgyazI3?oc=5",
+      "published": "2026-12-28T08:00:00.000Z",
+      "titleZh": "曼联1月转会交易清单：转会窗口开启前有关昆萨和马特塔的最新动态"
+    },
+    {
+      "id": "Carl Anka:CBMisAFBVV95cUxPRTVhdl9SUUc2WWhuNldJYmcxcVZCcUpaazgzcjAyeGQyZnBQQXllbUQtSjc1b3ZzSzlEWGJSeTRKLV9FRkhqd1J4dnlNcjVwNGU2bFdxNGFQS1pmS2F5Y0lmbVNYbXF3RDd5a3A0MXA0aDZtT09wYk8tMVRXcnNQcnk2dGVtY0RROWYyODFCaXcwWWwyZTloNzlHYk1ua2hld0luRmN1UGY3U2ozYmNNWA",
       "reporter": "Carl Anka",
       "reporterZh": "卡尔·安卡",
       "reporterOutlet": "The Athletic",
       "source": "The New York Times",
       "tier": 2,
-      "title": "When Mauricio Pochettino saved Espanyol from relegation: Beating Guardiola and a powerful pilgrimage - The Athletic",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcEV6MUFIc1lQSWRDM2NkNkFZS0NTRWZ0Z0dXbFZSZ3RMeUZVcUpJa2QxX1BxYTlESEx0UFpFcFZKYWl6N3hIbnpCY1l3TEhabWRQTVdwZFdhYzh1MlhoR1BnUTY1Q2pvMHpwd2RyNUlGMWhKRUVsT3RoeWhuZ1lIVXBTZ2xzQnJ4Qzk5M3hIVW5tZnV1R1RicTdac3F1WG02TUQ4VkRHcVpmRTNwZXhJ?oc=5",
+      "title": "Manchester United’s defence: Too quiet, too nervous - The Athletic",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRTVhdl9SUUc2WWhuNldJYmcxcVZCcUpaazgzcjAyeGQyZnBQQXllbUQtSjc1b3ZzSzlEWGJSeTRKLV9FRkhqd1J4dnlNcjVwNGU2bFdxNGFQS1pmS2F5Y0lmbVNYbXF3RDd5a3A0MXA0aDZtT09wYk8tMVRXcnNQcnk2dGVtY0RROWYyODFCaXcwWWwyZTloNzlHYk1ua2hld0luRmN1UGY3U2ozYmNNWA?oc=5",
       "published": "2026-12-28T08:00:00.000Z",
-      "titleZh": "当毛里西奥·波切蒂诺拯救西班牙人队免于降级时：击败瓜迪奥拉和一段艰辛的朝圣之旅 - The Athletic"
+      "titleZh": "曼联的防守：太安静，太紧张 - The Athletic"
     },
     {
       "id": "Simon Stone:CBMiaEFVX3lxTE1hZzl5dEpCM2pNQ2JBZlBFUExZdUNMaUF3V0ZDcHJvTjVTbW5fRGtwOEJ3b2JiOVRyMG8xMDVyVnpzWXcwX0tsR1ZyVG1yc0Mya3IwMEFjdFJfM1dSNWFGSnk1bU85a0g1",
@@ -58288,18 +58300,6 @@
       "titleZh": "毛里西奥·波切蒂诺：1月份加盟曼联的任何球员都必须立即“拿出表现”"
     },
     {
-      "id": "Laurie Whitwell:CBMirAFBVV95cUxQUEpuVlZ2aGRnUG1BMGJkeHdpb3RrWG5ienpFMnFsWXBkN0FlZDVQcFpubDhobzdkd0dEX01XdmFScDV1XzB1aUdTbUgtN1EzTFBQT1NDOTRtOXFkY3BSOXlfZndwZy1jVXhGb1VOTnhobGc1UEhqTkROaTdZYTBTUWF4aWVMRzI4UktsekxiUDJXb0g4bnotMUtzNTViRXNuTjBhdjVwOEgyazI3",
-      "reporter": "Laurie Whitwell",
-      "reporterZh": "劳里·惠特韦尔",
-      "reporterOutlet": "The Athletic 曼联跟队",
-      "source": "The New York Times",
-      "tier": 1,
-      "title": "Man Utd January Transfer DealSheet: Latest on Quansah and Mateta interest ahead of window - The Athletic",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUEpuVlZ2aGRnUG1BMGJkeHdpb3RrWG5ienpFMnFsWXBkN0FlZDVQcFpubDhobzdkd0dEX01XdmFScDV1XzB1aUdTbUgtN1EzTFBQT1NDOTRtOXFkY3BSOXlfZndwZy1jVXhGb1VOTnhobGc1UEhqTkROaTdZYTBTUWF4aWVMRzI4UktsekxiUDJXb0g4bnotMUtzNTViRXNuTjBhdjVwOEgyazI3?oc=5",
-      "published": "2026-12-26T07:48:27.000Z",
-      "titleZh": "曼联1月转会交易清单：转会窗口开启前有关昆萨和马特塔的最新动态"
-    },
-    {
       "id": "David Ornstein:CBMihAFBVV95cUxNdm5LVDIxSW93OHJjWE8xa1NaOURkTVBNc2d4VjNTNUh6UVVuN1E1ZkxUTnpOWmlXLWpoanVyNVpOUno5UWtXVlhyYjVLY3FOQWdHdjRqSUpFUUtUSTUwbnVOOFFWaDdRUE44ZGVKWG9sYkNOTjdpSlpKazdPMTVWRGFzMFg",
       "reporter": "David Ornstein",
       "reporterZh": "大卫·奥恩斯坦",
@@ -58310,21 +58310,9 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdm5LVDIxSW93OHJjWE8xa1NaOURkTVBNc2d4VjNTNUh6UVVuN1E1ZkxUTnpOWmlXLWpoanVyNVpOUno5UWtXVlhyYjVLY3FOQWdHdjRqSUpFUUtUSTUwbnVOOFFWaDdRUE44ZGVKWG9sYkNOTjdpSlpKazdPMTVWRGFzMFg?oc=5",
       "published": "2026-12-24T10:20:29.000Z",
       "titleZh": "奥恩斯坦透露，利物浦正在“努力”挖角皇家贝蒂斯的体育总监"
-    },
-    {
-      "id": "Carl Anka:CBMimAFBVV95cUxNV3FLRTBhNFFqa2JoMGl3N1lDUlpVZjdBTkZqLUp0VDRFS0lnWmt5MkZVYjNvdlBQYzd4V1hXQjhtT3Q4a0g2QmdOMG1fNDAwVFhTNnBQal9OdnRyM3ROR3VRR2FueE54a1kwbHcyZFY4RzB6YWF3cUVGMDJSM2dodjVYYnRRdWE0UEpWMzdEMDIyS3RPODRWTA",
-      "reporter": "Carl Anka",
-      "reporterZh": "卡尔·安卡",
-      "reporterOutlet": "The Athletic",
-      "source": "The New York Times",
-      "tier": 2,
-      "title": "The players that we were wrong about (including two Ballon d’Or winners)",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV3FLRTBhNFFqa2JoMGl3N1lDUlpVZjdBTkZqLUp0VDRFS0lnWmt5MkZVYjNvdlBQYzd4V1hXQjhtT3Q4a0g2QmdOMG1fNDAwVFhTNnBQal9OdnRyM3ROR3VRR2FueE54a1kwbHcyZFY4RzB6YWF3cUVGMDJSM2dodjVYYnRRdWE0UEpWMzdEMDIyS3RPODRWTA?oc=5",
-      "published": "2026-12-24T05:15:44.000Z",
-      "titleZh": "我们曾看走眼的球员（包括两名金球奖得主）"
     }
   ],
-  "journalistsUpdatedAt": "2026-12-30T02:58:27.406Z",
+  "journalistsUpdatedAt": "2026-12-30T10:35:06.798Z",
   "predictions": {
     "league": {
       "formation": "4-3-3",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:16:42.293Z",
+  "updatedAt": "2026-12-31T19:48:30.598Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -57684,7 +57684,7 @@
             ]
           }
         ],
-        "generatedAt": "2026-12-31T06:16:41.773Z"
+        "generatedAt": "2026-12-31T19:48:29.125Z"
       }
     },
     {
@@ -59052,107 +59052,127 @@
   ],
   "news": [
     {
+      "title": "Why Ogden can't rule out Rashford leaving Man Utd in January",
+      "published": "2026-12-31T17:32:44Z",
+      "url": "https://www.espn.com/video/clip/_/id/50930577/why-ogden-rule-rashford-leaving-man-utd-january",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/dm_261231_Why_Ogden_cant_rule_out_Rashford_leaving_Man_Utd_in_January/dm_261231_Why_Ogden_cant_rule_out_Rashford_leaving_Man_Utd_in_January.jpg",
+      "titleZh": "为什么奥格登不能排除拉什福德在1月离开曼联的可能性"
+    },
+    {
+      "title": "JJ Gabriel deal agreed by Real Madrid and Man United",
+      "published": "2026-12-31T18:01:41Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
+      "image": "https://a.espncdn.com/photo/2026/0512/r1657348_1296x729_16-9.jpg",
+      "titleZh": "皇家马德里和曼联就加布里埃尔·韦加的转会达成一致"
+    },
+    {
+      "title": "Kobbie Mainoo 'one of the best midfielders' in the world - Mauricio Pochettino",
+      "published": "2026-12-31T14:06:39Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50929013/kobbie-mainoo-man-united-mauricio-pochettino",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1766006_1296x729_16-9.jpg",
+      "titleZh": "毛里西奥·波切蒂诺：科比·马伊努是“世界上最好的中场球员之一”"
+    },
+    {
+      "title": "ESPN's Premier League midseason awards: Best players, worst signings, more",
+      "published": "2026-12-31T16:34:03Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1765962_1296x729_16-9.jpg",
+      "titleZh": "ESPN英超联赛赛季中期奖项：最佳球员、最差签约等"
+    },
+    {
+      "title": "Manchester United's January transfer window: Budget, needs and potential exits",
+      "published": "2026-12-31T12:11:10Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1765900_1295x729_16-9.png",
+      "titleZh": "曼联1月转会窗口：预算、需求和潜在离队球员"
+    },
+    {
+      "title": "Transfer rumors, news: Manchester United want Besiktas striker Dusan Vlahovic",
+      "published": "2026-12-31T12:10:05Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761753_1296x729_16-9.jpg",
+      "titleZh": "转会传闻、新闻：曼联有意贝西克塔斯前锋杜尚·弗拉霍维奇"
+    },
+    {
+      "title": "Man United, Harry Maguire wrongly awarded penalty against Arsenal - PL panel",
+      "published": "2026-12-31T11:15:46Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50928275/man-united-harry-maguire-arsenal-penalty",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762412_1296x729_16-9.jpg",
+      "titleZh": "英超联赛裁判小组：曼联的哈里·马奎尔对阿森纳的判罚有误"
+    },
+    {
+      "title": "Man United achieve Premier League first with rapid climb out of relegation zone",
+      "published": "2026-12-31T08:01:03Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50927816/man-united-premier-league-relegation-zone",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765759_1296x729_16-9.jpg",
+      "titleZh": "曼联迅速摆脱降级区，率先夺得英超冠军"
+    },
+    {
       "title": "Onuoha shocked by the penalty Man United were awarded vs. Sunderland",
       "published": "2026-12-30T23:33:01Z",
       "url": "https://www.espn.com/video/clip/_/id/50924013/onuoha-shocked-penalty-man-united-were-awarded-vs-sunderland",
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/dm_261230_Onuoha_shocked_by_the_penalty_Man_United_were_awarded_vs_Sunderland/dm_261230_Onuoha_shocked_by_the_penalty_Man_United_were_awarded_vs_Sunderland.jpg",
-      "titleZh": "Onuoha shocked by the penalty Man United were awarded vs. Sunderland"
+      "titleZh": "奥诺哈对曼联在与桑德兰的比赛中被判点球感到震惊"
     },
     {
       "title": "Man United's resurgence continues with 2-0 win over Sunderland",
       "published": "2026-12-30T23:30:50Z",
       "url": "https://www.espn.com/video/clip/_/id/50924004/man-united-resurgence-continues-2-0-win-sunderland",
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/dm_261230_Soccer_HIGHLIGHT_Man_Uniteds_resurgence_continues_with_2_0_win_over_Sunderland_20261231_AUS/dm_261230_Soccer_HIGHLIGHT_Man_Uniteds_resurgence_continues_with_2_0_win_over_Sunderland_20261231_AUS.jpg",
-      "titleZh": "Man United's resurgence continues with 2-0 win over Sunderland"
+      "titleZh": "曼联以 2-0 战胜桑德兰，复苏势头不减"
     },
     {
       "title": "After a frustrating year, Man United finally have reason for hope in 2027",
       "published": "2026-12-31T00:16:41Z",
       "url": "https://www.espn.com/soccer/story/_/id/50922822/manchester-united-hope-sunderland-premier-league",
       "image": "https://a.espncdn.com/photo/2026/1230/r1765867_1296x729_16-9.jpg",
-      "titleZh": "After a frustrating year, Man United finally have reason for hope in 2027"
+      "titleZh": "经过令人沮丧的一年，曼联终于在2027年有了希望的理由。"
     },
     {
       "title": "Pochettino: Man United still need signings despite easing relegation fears",
       "published": "2026-12-31T01:30:16Z",
       "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
       "image": "https://a.espncdn.com/photo/2026/1230/r1765874_1296x729_16-9.jpg",
-      "titleZh": "Pochettino: Man United still need signings despite easing relegation fears"
-    },
-    {
-      "title": "Premier League recap: Liverpool rally at Villa, Man United win two straight",
-      "published": "2026-12-30T22:28:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765844_1296x729_16-9.jpg",
-      "titleZh": "Premier League recap: Liverpool rally at Villa, Man United win two straight"
-    },
-    {
-      "title": "Man United 2-0 Sunderland: Rashford and Fernandes secure comfortable win - as it happened",
-      "published": "2026-12-30T21:59:37Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50920637/man-united-sunderland-live-premier-league-updates",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765809_1296x729_16-9.jpg",
-      "titleZh": "Man United 2-0 Sunderland: Rashford and Fernandes secure comfortable win - as it happened"
-    },
-    {
-      "title": "Rashford inspires Man United win to move clear of relegation places",
-      "published": "2026-12-30T21:44:46Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879188",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765808_1296x729_16-9.jpg",
-      "titleZh": "Rashford inspires Man United win to move clear of relegation places"
-    },
-    {
-      "title": "Dougie Freedman leaves role in Saudi Arabia amid links to Man United job",
-      "published": "2026-12-30T12:31:15Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50919207/dougie-freedman-saudi-arabia-manchester-united-director-football",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765582_1296x729_16-9.jpg",
-      "titleZh": "Dougie Freedman leaves role in Saudi Arabia amid links to Man United job"
-    },
-    {
-      "title": "January transfer window preview: What do Europe's big clubs need?",
-      "published": "2026-12-30T10:57:55Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
-      "titleZh": "January transfer window preview: What do Europe's big clubs need?"
-    },
-    {
-      "title": "Wayne Rooney: Marcus Rashford doesn't want to be at Man United, sign Ivan Toney",
-      "published": "2026-12-30T08:01:12Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50918216/wayne-rooney-marcus-rashford-man-united",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765541_1296x729_16-9.jpg",
-      "titleZh": "Wayne Rooney: Marcus Rashford doesn't want to be at Man United, sign Ivan Toney"
-    },
-    {
-      "title": "Updated Man United relegation tracker: How close are they?",
-      "published": "2026-12-29T23:17:23Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50858414/man-united-relegation-tracker-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1229/r1765304_1296x729_16-9.jpg",
-      "titleZh": "曼联保级情况最新跟踪：他们离降级还有多远？"
-    },
-    {
-      "title": "Mauricio Pochettino vows to be 'demanding' with Man United players amid relegation fight",
-      "published": "2026-12-29T20:05:34Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50909060/mauricio-pochettino-manchester-united-training",
-      "image": "https://a.espncdn.com/photo/2026/1228/r1764900_1296x729_16-9.jpg",
-      "titleZh": "在保级大战中，毛里西奥·波切蒂诺誓言对曼联球员“严加要求”"
+      "titleZh": "波切蒂诺：尽管保级压力有所缓解，曼联仍需引援"
     }
   ],
   "transfers": [
     {
+      "title": "JJ Gabriel deal agreed by Real Madrid and Man United",
+      "published": "2026-12-31T18:01:41Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
+      "image": "https://a.espncdn.com/photo/2026/0512/r1657348_1296x729_16-9.jpg",
+      "titleZh": "皇家马德里和曼联就加布里埃尔·韦加的转会达成一致",
+      "player": "",
+      "status": "推进中",
+      "statusType": "progress"
+    },
+    {
+      "title": "Manchester United's January transfer window: Budget, needs and potential exits",
+      "published": "2026-12-31T12:11:10Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1765900_1295x729_16-9.png",
+      "titleZh": "曼联1月转会窗口：预算、需求和潜在离队球员",
+      "player": "",
+      "status": "推进中",
+      "statusType": "progress"
+    },
+    {
+      "title": "Transfer rumors, news: Manchester United want Besiktas striker Dusan Vlahovic",
+      "published": "2026-12-31T12:10:05Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761753_1296x729_16-9.jpg",
+      "titleZh": "转会传闻、新闻：曼联有意贝西克塔斯前锋杜尚·弗拉霍维奇",
+      "player": "",
+      "status": "推进中",
+      "statusType": "progress"
+    },
+    {
       "title": "Pochettino: Man United still need signings despite easing relegation fears",
       "published": "2026-12-31T01:30:16Z",
       "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
       "image": "https://a.espncdn.com/photo/2026/1230/r1765874_1296x729_16-9.jpg",
-      "titleZh": "Pochettino: Man United still need signings despite easing relegation fears",
-      "player": "",
-      "status": "已完成",
-      "statusType": "done"
-    },
-    {
-      "title": "Wayne Rooney: Marcus Rashford doesn't want to be at Man United, sign Ivan Toney",
-      "published": "2026-12-30T08:01:12Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50918216/wayne-rooney-marcus-rashford-man-united",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765541_1296x729_16-9.jpg",
-      "titleZh": "Wayne Rooney: Marcus Rashford doesn't want to be at Man United, sign Ivan Toney",
+      "titleZh": "波切蒂诺：尽管保级压力有所缓解，曼联仍需引援",
       "player": "",
       "status": "已完成",
       "statusType": "done"

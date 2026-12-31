@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-30T23:23:26.049Z",
+  "updatedAt": "2026-12-31T06:16:42.293Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
   "summary": {
-    "position": 17,
-    "played": 17,
-    "points": 14,
-    "goalDifference": -12
+    "position": 15,
+    "played": 18,
+    "points": 17,
+    "goalDifference": -10
   },
   "fixtures": [
     {
@@ -57684,7 +57684,7 @@
             ]
           }
         ],
-        "generatedAt": "2026-12-30T23:23:26.049Z"
+        "generatedAt": "2026-12-31T06:16:41.773Z"
       }
     },
     {
@@ -58223,12 +58223,12 @@
       "nameZh": "阿森纳",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
       "position": 1,
-      "played": 17,
-      "wins": 11,
+      "played": 18,
+      "wins": 12,
       "draws": 5,
       "losses": 1,
-      "goalDifference": 14,
-      "points": 38
+      "goalDifference": 15,
+      "points": 41
     },
     {
       "id": "382",
@@ -58257,11 +58257,24 @@
       "points": 34
     },
     {
+      "id": "364",
+      "name": "Liverpool",
+      "nameZh": "利物浦",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "position": 4,
+      "played": 18,
+      "wins": 9,
+      "draws": 6,
+      "losses": 3,
+      "goalDifference": 10,
+      "points": 33
+    },
+    {
       "id": "357",
       "name": "Leeds United",
       "nameZh": "利兹联",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-      "position": 4,
+      "position": 5,
       "played": 18,
       "wins": 8,
       "draws": 6,
@@ -58270,56 +58283,43 @@
       "points": 30
     },
     {
-      "id": "364",
-      "name": "Liverpool",
-      "nameZh": "利物浦",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-      "position": 5,
-      "played": 17,
-      "wins": 8,
-      "draws": 6,
-      "losses": 3,
-      "goalDifference": 7,
-      "points": 30
-    },
-    {
-      "id": "362",
-      "name": "Aston Villa",
-      "nameZh": "阿斯顿维拉",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-      "position": 6,
-      "played": 17,
-      "wins": 7,
-      "draws": 7,
-      "losses": 3,
-      "goalDifference": 8,
-      "points": 28
-    },
-    {
       "id": "337",
       "name": "Brentford",
       "nameZh": "布伦特福德",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-      "position": 7,
-      "played": 17,
-      "wins": 6,
+      "position": 6,
+      "played": 18,
+      "wins": 7,
       "draws": 8,
       "losses": 3,
-      "goalDifference": 12,
-      "points": 26
+      "goalDifference": 14,
+      "points": 29
     },
     {
       "id": "363",
       "name": "Chelsea",
       "nameZh": "切尔西",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-      "position": 8,
-      "played": 17,
-      "wins": 8,
+      "position": 7,
+      "played": 18,
+      "wins": 9,
       "draws": 2,
       "losses": 7,
-      "goalDifference": 3,
-      "points": 26
+      "goalDifference": 7,
+      "points": 29
+    },
+    {
+      "id": "362",
+      "name": "Aston Villa",
+      "nameZh": "阿斯顿维拉",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "position": 8,
+      "played": 18,
+      "wins": 7,
+      "draws": 7,
+      "losses": 4,
+      "goalDifference": 5,
+      "points": 28
     },
     {
       "id": "361",
@@ -58327,19 +58327,32 @@
       "nameZh": "纽卡斯尔联",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
       "position": 9,
-      "played": 17,
+      "played": 18,
       "wins": 7,
-      "draws": 4,
+      "draws": 5,
       "losses": 6,
       "goalDifference": 3,
-      "points": 25
+      "points": 26
+    },
+    {
+      "id": "349",
+      "name": "AFC Bournemouth",
+      "nameZh": "伯恩茅斯",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+      "position": 10,
+      "played": 18,
+      "wins": 7,
+      "draws": 5,
+      "losses": 6,
+      "goalDifference": 1,
+      "points": 26
     },
     {
       "id": "306",
       "name": "Hull City",
       "nameZh": "赫尔城",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-      "position": 10,
+      "position": 11,
       "played": 18,
       "wins": 6,
       "draws": 7,
@@ -58352,7 +58365,7 @@
       "name": "Tottenham Hotspur",
       "nameZh": "托特纳姆热刺",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-      "position": 11,
+      "position": 12,
       "played": 18,
       "wins": 6,
       "draws": 6,
@@ -58361,24 +58374,24 @@
       "points": 24
     },
     {
-      "id": "349",
-      "name": "AFC Bournemouth",
-      "nameZh": "伯恩茅斯",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-      "position": 12,
-      "played": 17,
-      "wins": 6,
-      "draws": 5,
-      "losses": 6,
-      "goalDifference": -1,
-      "points": 23
+      "id": "393",
+      "name": "Nottingham Forest",
+      "nameZh": "诺丁汉森林",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+      "position": 13,
+      "played": 18,
+      "wins": 4,
+      "draws": 7,
+      "losses": 7,
+      "goalDifference": -6,
+      "points": 19
     },
     {
       "id": "368",
       "name": "Everton",
       "nameZh": "埃弗顿",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-      "position": 13,
+      "position": 14,
       "played": 18,
       "wins": 4,
       "draws": 7,
@@ -58387,29 +58400,29 @@
       "points": 19
     },
     {
-      "id": "393",
-      "name": "Nottingham Forest",
-      "nameZh": "诺丁汉森林",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-      "position": 14,
-      "played": 17,
+      "id": "360",
+      "name": "Manchester United",
+      "nameZh": "曼联",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+      "position": 15,
+      "played": 18,
       "wins": 4,
-      "draws": 6,
-      "losses": 7,
-      "goalDifference": -6,
-      "points": 18
+      "draws": 5,
+      "losses": 9,
+      "goalDifference": -10,
+      "points": 17
     },
     {
       "id": "366",
       "name": "Sunderland",
       "nameZh": "桑德兰",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-      "position": 15,
-      "played": 17,
+      "position": 16,
+      "played": 18,
       "wins": 4,
       "draws": 5,
-      "losses": 8,
-      "goalDifference": -9,
+      "losses": 9,
+      "goalDifference": -11,
       "points": 17
     },
     {
@@ -58417,26 +58430,13 @@
       "name": "Coventry City",
       "nameZh": "考文垂",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-      "position": 16,
-      "played": 17,
+      "position": 17,
+      "played": 18,
       "wins": 5,
       "draws": 1,
-      "losses": 11,
-      "goalDifference": -19,
+      "losses": 12,
+      "goalDifference": -21,
       "points": 16
-    },
-    {
-      "id": "360",
-      "name": "Manchester United",
-      "nameZh": "曼联",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-      "position": 17,
-      "played": 17,
-      "wins": 3,
-      "draws": 5,
-      "losses": 9,
-      "goalDifference": -12,
-      "points": 14
     },
     {
       "id": "370",
@@ -58444,11 +58444,11 @@
       "nameZh": "富勒姆",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
       "position": 18,
-      "played": 17,
+      "played": 18,
       "wins": 2,
       "draws": 7,
-      "losses": 8,
-      "goalDifference": -12,
+      "losses": 9,
+      "goalDifference": -13,
       "points": 13
     },
     {
@@ -58457,11 +58457,11 @@
       "nameZh": "水晶宫",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
       "position": 19,
-      "played": 17,
+      "played": 18,
       "wins": 3,
       "draws": 4,
-      "losses": 10,
-      "goalDifference": -16,
+      "losses": 11,
+      "goalDifference": -18,
       "points": 13
     },
     {
@@ -58470,11 +58470,11 @@
       "nameZh": "伊普斯维奇",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
       "position": 20,
-      "played": 17,
+      "played": 18,
       "wins": 3,
       "draws": 4,
-      "losses": 10,
-      "goalDifference": -17,
+      "losses": 11,
+      "goalDifference": -21,
       "points": 13
     }
   ],
@@ -58954,10 +58954,10 @@
       "name": "Bruno Fernandes",
       "nameZh": "布鲁诺·费尔南德斯",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/422685.png",
-      "goals": 7,
+      "goals": 8,
       "assists": 5,
-      "appearances": 16,
-      "minutes": 1440
+      "appearances": 17,
+      "minutes": 2343
     },
     {
       "id": "271170",
@@ -58965,9 +58965,9 @@
       "nameZh": "布莱恩·姆伯莫",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/923312.png",
       "goals": 5,
-      "assists": 1,
-      "appearances": 17,
-      "minutes": 1328
+      "assists": 2,
+      "appearances": 18,
+      "minutes": 1394
     },
     {
       "id": "259902",
@@ -58980,14 +58980,24 @@
       "minutes": 1917
     },
     {
+      "id": "230945",
+      "name": "Marcus Rashford",
+      "nameZh": "马库斯·拉什福德",
+      "headshot": "https://images.fotmob.com/image_resources/playerimages/696365.png",
+      "goals": 2,
+      "assists": 3,
+      "appearances": 10,
+      "minutes": 2385
+    },
+    {
       "id": "193297",
       "name": "Youri Tielemans",
       "nameZh": "尤里·蒂勒曼斯",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/465960.png",
       "goals": 2,
       "assists": 1,
-      "appearances": 16,
-      "minutes": 1188
+      "appearances": 17,
+      "minutes": 1274
     },
     {
       "id": "366781",
@@ -58996,18 +59006,8 @@
       "headshot": "https://images.fotmob.com/image_resources/playerimages/1526560.png",
       "goals": 1,
       "assists": 2,
-      "appearances": 13,
-      "minutes": 861
-    },
-    {
-      "id": "230945",
-      "name": "Marcus Rashford",
-      "nameZh": "马库斯·拉什福德",
-      "headshot": "https://images.fotmob.com/image_resources/playerimages/696365.png",
-      "goals": 1,
-      "assists": 2,
-      "appearances": 9,
-      "minutes": 1483
+      "appearances": 14,
+      "minutes": 951
     },
     {
       "id": "167127",
@@ -59016,8 +59016,8 @@
       "headshot": "https://images.fotmob.com/image_resources/playerimages/362694.png",
       "goals": 1,
       "assists": 1,
-      "appearances": 11,
-      "minutes": 2503
+      "appearances": 12,
+      "minutes": 2593
     },
     {
       "id": "276327",
@@ -59026,8 +59026,8 @@
       "headshot": "https://images.fotmob.com/image_resources/playerimages/950830.png",
       "goals": 1,
       "assists": 0,
-      "appearances": 13,
-      "minutes": 947
+      "appearances": 14,
+      "minutes": 1849
     },
     {
       "id": "233937",
@@ -59052,25 +59052,53 @@
   ],
   "news": [
     {
-      "title": "Premier League live updates: Man United host Sunderland, Arsenal visit Fulham",
-      "published": "2026-12-30T19:00:36Z",
+      "title": "Onuoha shocked by the penalty Man United were awarded vs. Sunderland",
+      "published": "2026-12-30T23:33:01Z",
+      "url": "https://www.espn.com/video/clip/_/id/50924013/onuoha-shocked-penalty-man-united-were-awarded-vs-sunderland",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/dm_261230_Onuoha_shocked_by_the_penalty_Man_United_were_awarded_vs_Sunderland/dm_261230_Onuoha_shocked_by_the_penalty_Man_United_were_awarded_vs_Sunderland.jpg",
+      "titleZh": "Onuoha shocked by the penalty Man United were awarded vs. Sunderland"
+    },
+    {
+      "title": "Man United's resurgence continues with 2-0 win over Sunderland",
+      "published": "2026-12-30T23:30:50Z",
+      "url": "https://www.espn.com/video/clip/_/id/50924004/man-united-resurgence-continues-2-0-win-sunderland",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/dm_261230_Soccer_HIGHLIGHT_Man_Uniteds_resurgence_continues_with_2_0_win_over_Sunderland_20261231_AUS/dm_261230_Soccer_HIGHLIGHT_Man_Uniteds_resurgence_continues_with_2_0_win_over_Sunderland_20261231_AUS.jpg",
+      "titleZh": "Man United's resurgence continues with 2-0 win over Sunderland"
+    },
+    {
+      "title": "After a frustrating year, Man United finally have reason for hope in 2027",
+      "published": "2026-12-31T00:16:41Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50922822/manchester-united-hope-sunderland-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765867_1296x729_16-9.jpg",
+      "titleZh": "After a frustrating year, Man United finally have reason for hope in 2027"
+    },
+    {
+      "title": "Pochettino: Man United still need signings despite easing relegation fears",
+      "published": "2026-12-31T01:30:16Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765874_1296x729_16-9.jpg",
+      "titleZh": "Pochettino: Man United still need signings despite easing relegation fears"
+    },
+    {
+      "title": "Premier League recap: Liverpool rally at Villa, Man United win two straight",
+      "published": "2026-12-30T22:28:29Z",
       "url": "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal",
-      "image": "https://a.espncdn.com/photo/2026/1228/r1765003_1296x729_16-9.jpg",
-      "titleZh": "Premier League live updates: Man United host Sunderland, Arsenal visit Fulham"
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765844_1296x729_16-9.jpg",
+      "titleZh": "Premier League recap: Liverpool rally at Villa, Man United win two straight"
     },
     {
-      "title": "Man United vs. Sunderland LIVE: Premier League score, updates and commentary",
-      "published": "2026-12-30T18:50:57Z",
+      "title": "Man United 2-0 Sunderland: Rashford and Fernandes secure comfortable win - as it happened",
+      "published": "2026-12-30T21:59:37Z",
       "url": "https://www.espn.com/soccer/story/_/id/50920637/man-united-sunderland-live-premier-league-updates",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765653_1296x729_16-9.jpg",
-      "titleZh": "Man United vs. Sunderland LIVE: Premier League score, updates and commentary"
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765809_1296x729_16-9.jpg",
+      "titleZh": "Man United 2-0 Sunderland: Rashford and Fernandes secure comfortable win - as it happened"
     },
     {
-      "title": "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
-      "published": "2026-12-30T15:48:10Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
-      "image": "https://a.espncdn.com/photo/2026/1108/r1743054_1296x729_16-9.jpg",
-      "titleZh": "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo"
+      "title": "Rashford inspires Man United win to move clear of relegation places",
+      "published": "2026-12-30T21:44:46Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879188",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765808_1296x729_16-9.jpg",
+      "titleZh": "Rashford inspires Man United win to move clear of relegation places"
     },
     {
       "title": "Dougie Freedman leaves role in Saudi Arabia amid links to Man United job",
@@ -59106,46 +59134,18 @@
       "url": "https://www.espn.com/soccer/story/_/id/50909060/mauricio-pochettino-manchester-united-training",
       "image": "https://a.espncdn.com/photo/2026/1228/r1764900_1296x729_16-9.jpg",
       "titleZh": "在保级大战中，毛里西奥·波切蒂诺誓言对曼联球员“严加要求”"
-    },
-    {
-      "title": "Paul Pogba asks Man United legends to stop criticising players",
-      "published": "2026-12-29T11:53:08Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50908816/paul-pogba-man-united-legends-patrice-evra",
-      "image": "https://a.espncdn.com/photo/2026/1229/r1765216_1296x729_16-9.jpg",
-      "titleZh": "保罗·博格巴要求曼联传奇人物停止批评球员"
-    },
-    {
-      "title": "Man United's January transfer window: Budget, needs and potential exits",
-      "published": "2026-12-29T14:28:09Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50901619/man-united-january-transfers-signings-exits",
-      "image": "https://a.espncdn.com/photo/2026/1228/r1765051_2_1296x729_16-9.jpg",
-      "titleZh": "曼联的1月转会窗口：预算、需求和潜在离队球员"
-    },
-    {
-      "title": "Olley: Don't rule out Rashford leaving Man United in January",
-      "published": "2026-12-28T23:08:12Z",
-      "url": "https://www.espn.com/video/clip/_/id/50904294/rule-rashford-leaving-man-united-january",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/dm_261228_COM_SOC_Analysis_Olley_Dont_rule_out_Rashford_leaving_Man_United_in_January_20261228_GLOBAL/dm_261228_COM_SOC_Analysis_Olley_Dont_rule_out_Rashford_leaving_Man_United_in_January_20261228_GLOBAL.jpg",
-      "titleZh": "奥利：不要排除拉什福德在1月离开曼联的可能性"
-    },
-    {
-      "title": "Marcus Rashford has 'massive' Man United role - Youri Tielemans",
-      "published": "2026-12-28T14:18:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50899934/marcus-rashford-man-united-youri-tielemans",
-      "image": "https://a.espncdn.com/photo/2026/1228/r1764915_1296x729_16-9.jpg",
-      "titleZh": "尤里·蒂勒曼斯：马库斯·拉什福德在曼联扮演着“至关重要”的角色"
     }
   ],
   "transfers": [
     {
-      "title": "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
-      "published": "2026-12-30T15:48:10Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
-      "image": "https://a.espncdn.com/photo/2026/1108/r1743054_1296x729_16-9.jpg",
-      "titleZh": "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+      "title": "Pochettino: Man United still need signings despite easing relegation fears",
+      "published": "2026-12-31T01:30:16Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765874_1296x729_16-9.jpg",
+      "titleZh": "Pochettino: Man United still need signings despite easing relegation fears",
       "player": "",
-      "status": "推进中",
-      "statusType": "progress"
+      "status": "已完成",
+      "statusType": "done"
     },
     {
       "title": "Wayne Rooney: Marcus Rashford doesn't want to be at Man United, sign Ivan Toney",
@@ -59156,16 +59156,6 @@
       "player": "",
       "status": "已完成",
       "statusType": "done"
-    },
-    {
-      "title": "Man United's January transfer window: Budget, needs and potential exits",
-      "published": "2026-12-29T14:28:09Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50901619/man-united-january-transfers-signings-exits",
-      "image": "https://a.espncdn.com/photo/2026/1228/r1765051_2_1296x729_16-9.jpg",
-      "titleZh": "曼联的1月转会窗口：预算、需求和潜在离队球员",
-      "player": "",
-      "status": "推进中",
-      "statusType": "progress"
     }
   ],
   "roster": [
@@ -59357,6 +59347,23 @@
       "availabilityScore": 90
     },
     {
+      "id": "167127",
+      "name": "Luke Shaw",
+      "nameZh": "卢克·肖",
+      "shortName": "L. Shaw",
+      "shortNameZh": "卢克·肖",
+      "jersey": "23",
+      "position": "Defender",
+      "age": 31,
+      "nationality": "England",
+      "nationalityZh": "英格兰",
+      "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+      "headshot": "https://images.fotmob.com/image_resources/playerimages/362694.png",
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
+    },
+    {
       "id": "356044",
       "name": "Ayden Heaven",
       "nameZh": "艾登·赫文",
@@ -59433,23 +59440,6 @@
       "jersey": "65",
       "position": "Defender",
       "age": 20,
-      "nationality": "England",
-      "nationalityZh": "英格兰",
-      "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
-      "headshot": "",
-      "statusType": "available",
-      "statusLabel": "可用",
-      "availabilityScore": 90
-    },
-    {
-      "id": "381057",
-      "name": "Jim Thwaites",
-      "nameZh": "Jim Thwaites",
-      "shortName": "J. Thwaites",
-      "shortNameZh": "Thwaites",
-      "jersey": "0",
-      "position": "Midfielder",
-      "age": 19,
       "nationality": "England",
       "nationalityZh": "英格兰",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
@@ -59544,23 +59534,6 @@
       "availabilityScore": 90
     },
     {
-      "id": "167127",
-      "name": "Luke Shaw",
-      "nameZh": "卢克·肖",
-      "shortName": "L. Shaw",
-      "shortNameZh": "卢克·肖",
-      "jersey": "23",
-      "position": "Midfielder",
-      "age": 31,
-      "nationality": "England",
-      "nationalityZh": "英格兰",
-      "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
-      "headshot": "https://images.fotmob.com/image_resources/playerimages/362694.png",
-      "statusType": "available",
-      "statusLabel": "可用",
-      "availabilityScore": 90
-    },
-    {
       "id": "241468",
       "name": "Manuel Ugarte",
       "nameZh": "曼努埃尔·乌加特",
@@ -59628,6 +59601,23 @@
       "nationality": "Scotland",
       "nationalityZh": "Scotland",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/sco.png",
+      "headshot": "",
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
+    },
+    {
+      "id": "381057",
+      "name": "Jim Thwaites",
+      "nameZh": "Jim Thwaites",
+      "shortName": "J. Thwaites",
+      "shortNameZh": "Thwaites",
+      "jersey": "51",
+      "position": "Midfielder",
+      "age": 19,
+      "nationality": "England",
+      "nationalityZh": "英格兰",
+      "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
       "headshot": "",
       "statusType": "available",
       "statusLabel": "可用",
@@ -60063,7 +60053,7 @@
     "league": {
       "formation": "4-3-3",
       "title": "英超预测首发",
-      "summary": "以最近一场英超对诺丁汉森林的已确认首发为基线，并优先排除官方伤缺球员。",
+      "summary": "以最近一场英超对桑德兰的已确认首发为基线，并优先排除官方伤缺球员。",
       "players": [
         {
           "id": "301425",
@@ -60091,7 +60081,7 @@
           "shortName": "L. Shaw",
           "shortNameZh": "卢克·肖",
           "jersey": "23",
-          "position": "Midfielder",
+          "position": "Defender",
           "age": 31,
           "nationality": "England",
           "nationalityZh": "英格兰",
@@ -60161,18 +60151,18 @@
           "role": "右后卫"
         },
         {
-          "id": "124091",
-          "name": "Bruno Fernandes",
-          "nameZh": "布鲁诺·费尔南德斯",
-          "shortName": "B. Fernandes",
-          "shortNameZh": "B费",
-          "jersey": "8",
+          "id": "193297",
+          "name": "Youri Tielemans",
+          "nameZh": "尤里·蒂勒曼斯",
+          "shortName": "Y. Tielemans",
+          "shortNameZh": "蒂勒曼斯",
+          "jersey": "18",
           "position": "Midfielder",
-          "age": 32,
-          "nationality": "Portugal",
-          "nationalityZh": "葡萄牙",
-          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
-          "headshot": "https://images.fotmob.com/image_resources/playerimages/422685.png",
+          "age": 29,
+          "nationality": "Belgium",
+          "nationalityZh": "比利时",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/465960.png",
           "statusType": "available",
           "statusLabel": "可用",
           "availabilityScore": 90,
@@ -60199,18 +60189,18 @@
           "role": "中场"
         },
         {
-          "id": "193297",
-          "name": "Youri Tielemans",
-          "nameZh": "尤里·蒂勒曼斯",
-          "shortName": "Y. Tielemans",
-          "shortNameZh": "蒂勒曼斯",
-          "jersey": "18",
+          "id": "314858",
+          "name": "Andrey Santos",
+          "nameZh": "安德烈·桑托斯",
+          "shortName": "A. Santos",
+          "shortNameZh": "桑托斯",
+          "jersey": "17",
           "position": "Midfielder",
-          "age": 29,
-          "nationality": "Belgium",
-          "nationalityZh": "比利时",
-          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
-          "headshot": "https://images.fotmob.com/image_resources/playerimages/465960.png",
+          "age": 22,
+          "nationality": "Brazil",
+          "nationalityZh": "巴西",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/1372921.png",
           "statusType": "available",
           "statusLabel": "可用",
           "availabilityScore": 90,
@@ -60237,18 +60227,18 @@
           "role": "中锋"
         },
         {
-          "id": "231167",
-          "name": "Mason Mount",
-          "nameZh": "梅森·芒特",
-          "shortName": "M. Mount",
-          "shortNameZh": "芒特",
-          "jersey": "7",
+          "id": "124091",
+          "name": "Bruno Fernandes",
+          "nameZh": "布鲁诺·费尔南德斯",
+          "shortName": "B. Fernandes",
+          "shortNameZh": "B费",
+          "jersey": "8",
           "position": "Midfielder",
-          "age": 27,
-          "nationality": "England",
-          "nationalityZh": "英格兰",
-          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
-          "headshot": "https://images.fotmob.com/image_resources/playerimages/750032.png",
+          "age": 32,
+          "nationality": "Portugal",
+          "nationalityZh": "葡萄牙",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/422685.png",
           "statusType": "available",
           "statusLabel": "可用",
           "availabilityScore": 90,
@@ -60282,7 +60272,7 @@
         },
         {
           "label": "经验值",
-          "value": 85
+          "value": 84
         },
         {
           "label": "攻守平衡",

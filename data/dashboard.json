@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:48:30.598Z",
+  "updatedAt": "2027-01-01T06:50:27.875Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -57684,7 +57684,7 @@
             ]
           }
         ],
-        "generatedAt": "2026-12-31T19:48:29.125Z"
+        "generatedAt": "2027-01-01T06:50:26.707Z"
       }
     },
     {
@@ -59087,13 +59087,6 @@
       "titleZh": "曼联1月转会窗口：预算、需求和潜在离队球员"
     },
     {
-      "title": "Transfer rumors, news: Manchester United want Besiktas striker Dusan Vlahovic",
-      "published": "2026-12-31T12:10:05Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761753_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：曼联有意贝西克塔斯前锋杜尚·弗拉霍维奇"
-    },
-    {
       "title": "Man United, Harry Maguire wrongly awarded penalty against Arsenal - PL panel",
       "published": "2026-12-31T11:15:46Z",
       "url": "https://www.espn.com/soccer/story/_/id/50928275/man-united-harry-maguire-arsenal-penalty",
@@ -59134,6 +59127,13 @@
       "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
       "image": "https://a.espncdn.com/photo/2026/1230/r1765874_1296x729_16-9.jpg",
       "titleZh": "波切蒂诺：尽管保级压力有所缓解，曼联仍需引援"
+    },
+    {
+      "title": "Bruno Fernandes: Marcus Rashford 'always had joy, people misunderstand'",
+      "published": "2026-12-31T07:12:51Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50923768/bruno-fernandes-marcus-rashford-man-united",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765865_1296x729_16-9.jpg",
+      "titleZh": "布鲁诺·费尔南德斯：马库斯·拉什福德“一直都很开心，人们误解了他”"
     }
   ],
   "transfers": [
@@ -59153,16 +59153,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits",
       "image": "https://a.espncdn.com/photo/2026/1231/r1765900_1295x729_16-9.png",
       "titleZh": "曼联1月转会窗口：预算、需求和潜在离队球员",
-      "player": "",
-      "status": "推进中",
-      "statusType": "progress"
-    },
-    {
-      "title": "Transfer rumors, news: Manchester United want Besiktas striker Dusan Vlahovic",
-      "published": "2026-12-31T12:10:05Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761753_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：曼联有意贝西克塔斯前锋杜尚·弗拉霍维奇",
       "player": "",
       "status": "推进中",
       "statusType": "progress"

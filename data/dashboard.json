@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:50:15.575Z",
+  "updatedAt": "2027-01-02T06:07:15.603Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -57684,7 +57684,7 @@
             ]
           }
         ],
-        "generatedAt": "2027-01-01T19:50:14.278Z"
+        "generatedAt": "2027-01-02T06:07:14.164Z"
       }
     },
     {
@@ -58257,30 +58257,30 @@
       "points": 34
     },
     {
+      "id": "357",
+      "name": "Leeds United",
+      "nameZh": "利兹联",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "position": 4,
+      "played": 19,
+      "wins": 9,
+      "draws": 6,
+      "losses": 4,
+      "goalDifference": 15,
+      "points": 33
+    },
+    {
       "id": "364",
       "name": "Liverpool",
       "nameZh": "利物浦",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-      "position": 4,
+      "position": 5,
       "played": 18,
       "wins": 9,
       "draws": 6,
       "losses": 3,
       "goalDifference": 10,
       "points": 33
-    },
-    {
-      "id": "357",
-      "name": "Leeds United",
-      "nameZh": "利兹联",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-      "position": 5,
-      "played": 18,
-      "wins": 8,
-      "draws": 6,
-      "losses": 4,
-      "goalDifference": 13,
-      "points": 30
     },
     {
       "id": "337",
@@ -58392,11 +58392,11 @@
       "nameZh": "埃弗顿",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
       "position": 14,
-      "played": 18,
+      "played": 19,
       "wins": 4,
       "draws": 7,
-      "losses": 7,
-      "goalDifference": -7,
+      "losses": 8,
+      "goalDifference": -9,
       "points": 19
     },
     {
@@ -59052,6 +59052,20 @@
   ],
   "news": [
     {
+      "title": "Transfer rumors, news: Man United among clubs eyeing Myles Lewis-Skelly",
+      "published": "2027-01-01T22:27:35Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766334_1296x729_16-9.jpg",
+      "titleZh": "转会传闻、新闻：巴塞罗那、曼联盯上本菲卡的万杰利斯·帕夫利迪斯"
+    },
+    {
+      "title": "Man United recall Chido Obi from Willem II loan after 7 games, boss criticism",
+      "published": "2027-01-01T22:39:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50940766/man-united-chido-obi-willem-loan",
+      "image": "https://a.espncdn.com/photo/2026/1202/r1754401_1296x729_16-9.jpg",
+      "titleZh": "曼联在奇多·奥比（Chido Obi）踢了 7 场比赛后从威廉二世队召回租借球员，主教练提出批评"
+    },
+    {
       "title": "Man United must accept criticism from club's former stars - Pochettino",
       "published": "2027-01-01T14:00:08Z",
       "url": "https://www.espn.com/soccer/story/_/id/50937693/manchester-united-criticism-club-ex-stars-pochettino",
@@ -59071,13 +59085,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/49970964/real-madrid-manchester-united-jj-gabriel",
       "image": "https://a.espncdn.com/photo/2026/0918/r1718455_1296x729_16-9.jpg",
       "titleZh": "为什么皇家马德里想要曼联的16岁天才少年JJ·加布里埃尔"
-    },
-    {
-      "title": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
-      "published": "2027-01-01T08:38:01Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
-      "image": "https://a.espncdn.com/photo/2027/0101/r1766181_1296x729_16-9.jpg",
-      "titleZh": "转会传闻、新闻：巴塞罗那、曼联盯上本菲卡的万杰利斯·帕夫利迪斯"
     },
     {
       "title": "Man United 'don't deserve' lowly league position - Brighton boss",
@@ -59127,25 +59134,28 @@
       "url": "https://www.espn.com/soccer/story/_/id/50928275/man-united-harry-maguire-arsenal-penalty",
       "image": "https://a.espncdn.com/photo/2026/1220/r1762412_1296x729_16-9.jpg",
       "titleZh": "英超联赛裁判小组：曼联的哈里·马奎尔对阿森纳的判罚有误"
-    },
-    {
-      "title": "Man United achieve Premier League first with rapid climb out of relegation zone",
-      "published": "2026-12-31T08:01:03Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50927816/man-united-premier-league-relegation-zone",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765759_1296x729_16-9.jpg",
-      "titleZh": "曼联迅速摆脱降级区，率先夺得英超冠军"
     }
   ],
   "transfers": [
     {
-      "title": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
-      "published": "2027-01-01T08:38:01Z",
+      "title": "Transfer rumors, news: Man United among clubs eyeing Myles Lewis-Skelly",
+      "published": "2027-01-01T22:27:35Z",
       "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
-      "image": "https://a.espncdn.com/photo/2027/0101/r1766181_1296x729_16-9.jpg",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766334_1296x729_16-9.jpg",
       "titleZh": "转会传闻、新闻：巴塞罗那、曼联盯上本菲卡的万杰利斯·帕夫利迪斯",
       "player": "",
       "status": "推进中",
       "statusType": "progress"
+    },
+    {
+      "title": "Man United recall Chido Obi from Willem II loan after 7 games, boss criticism",
+      "published": "2027-01-01T22:39:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50940766/man-united-chido-obi-willem-loan",
+      "image": "https://a.espncdn.com/photo/2026/1202/r1754401_1296x729_16-9.jpg",
+      "titleZh": "曼联在奇多·奥比（Chido Obi）踢了 7 场比赛后从威廉二世队召回租借球员，主教练提出批评",
+      "player": "",
+      "status": "租借",
+      "statusType": "loan"
     },
     {
       "title": "JJ Gabriel deal agreed by Real Madrid and Man United",
@@ -59182,9 +59192,9 @@
       "nationalityZh": "比利时",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/1178602.png",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
     },
     {
       "id": "130877",
@@ -59199,9 +59209,9 @@
       "nationalityZh": "威尔士",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/wal.png",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/163604.png",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
     },
     {
       "id": "42250",
@@ -59267,9 +59277,9 @@
       "nationalityZh": "摩洛哥",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mor.png",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/775539.png",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
     },
     {
       "id": "239349",
@@ -59318,9 +59328,9 @@
       "nationalityZh": "阿根廷",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/847983.png",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
     },
     {
       "id": "366781",
@@ -59352,9 +59362,9 @@
       "nationalityZh": "法国",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/1358581.png",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
     },
     {
       "id": "167127",
@@ -59505,9 +59515,9 @@
       "nationalityZh": "巴西",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/1372921.png",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
     },
     {
       "id": "193297",
@@ -59522,9 +59532,9 @@
       "nationalityZh": "比利时",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/465960.png",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
     },
     {
       "id": "338814",
@@ -59697,9 +59707,9 @@
       "nationalityZh": "科特迪瓦",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/civ.png",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/1070052.png",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
     },
     {
       "id": "271170",
@@ -59714,9 +59724,9 @@
       "nationalityZh": "喀麦隆",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crm.png",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/923312.png",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
     },
     {
       "id": "397881",
@@ -60076,15 +60086,168 @@
       "formation": "4-3-3",
       "title": "英超预测首发",
       "summary": "以最近一场英超对桑德兰的已确认首发为基线，并优先排除官方伤缺球员。",
-      "players": [],
+      "players": [
+        {
+          "id": "301425",
+          "name": "Senne Lammens",
+          "nameZh": "森内·拉门斯",
+          "shortName": "S. Lammens",
+          "shortNameZh": "拉门斯",
+          "jersey": "1",
+          "position": "Goalkeeper",
+          "age": 24,
+          "nationality": "Belgium",
+          "nationalityZh": "比利时",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/1178602.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "GK",
+          "role": "门将"
+        },
+        {
+          "id": "239350",
+          "name": "Noussair Mazraoui",
+          "nameZh": "努赛尔·马兹拉维",
+          "shortName": "N. Mazraoui",
+          "shortNameZh": "马兹拉维",
+          "jersey": "3",
+          "position": "Defender",
+          "age": 29,
+          "nationality": "Morocco",
+          "nationalityZh": "摩洛哥",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mor.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/775539.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "D",
+          "role": "中后卫"
+        },
+        {
+          "id": "233937",
+          "name": "Lisandro Martínez",
+          "nameZh": "利桑德罗·马丁内斯",
+          "shortName": "L. Martínez",
+          "shortNameZh": "利马",
+          "jersey": "6",
+          "position": "Defender",
+          "age": 28,
+          "nationality": "Argentina",
+          "nationalityZh": "阿根廷",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/847983.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "D",
+          "role": "中后卫"
+        },
+        {
+          "id": "340206",
+          "name": "Leny Yoro",
+          "nameZh": "莱尼·约罗",
+          "shortName": "L. Yoro",
+          "shortNameZh": "约罗",
+          "jersey": "15",
+          "position": "Defender",
+          "age": 21,
+          "nationality": "France",
+          "nationalityZh": "法国",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/1358581.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "D",
+          "role": "左后卫"
+        },
+        {
+          "id": "193297",
+          "name": "Youri Tielemans",
+          "nameZh": "尤里·蒂勒曼斯",
+          "shortName": "Y. Tielemans",
+          "shortNameZh": "蒂勒曼斯",
+          "jersey": "18",
+          "position": "Midfielder",
+          "age": 29,
+          "nationality": "Belgium",
+          "nationalityZh": "比利时",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/465960.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "DM",
+          "role": "前腰"
+        },
+        {
+          "id": "314858",
+          "name": "Andrey Santos",
+          "nameZh": "安德烈·桑托斯",
+          "shortName": "A. Santos",
+          "shortNameZh": "桑托斯",
+          "jersey": "17",
+          "position": "Midfielder",
+          "age": 22,
+          "nationality": "Brazil",
+          "nationalityZh": "巴西",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/1372921.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "DM",
+          "role": "中场"
+        },
+        {
+          "id": "291630",
+          "name": "Amad Diallo",
+          "nameZh": "阿马德·迪亚洛",
+          "shortName": "A. Diallo",
+          "shortNameZh": "阿马德",
+          "jersey": "16",
+          "position": "Forward",
+          "age": 24,
+          "nationality": "Ivory Coast",
+          "nationalityZh": "科特迪瓦",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/civ.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/1070052.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "F",
+          "role": "中锋"
+        },
+        {
+          "id": "271170",
+          "name": "Bryan Mbeumo",
+          "nameZh": "布莱恩·姆伯莫",
+          "shortName": "B. Mbeumo",
+          "shortNameZh": "姆伯莫",
+          "jersey": "19",
+          "position": "Forward",
+          "age": 27,
+          "nationality": "Cameroon",
+          "nationalityZh": "喀麦隆",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crm.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/923312.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "AM",
+          "role": "左翼"
+        }
+      ],
       "metrics": [
         {
           "label": "完整度",
-          "value": 0
+          "value": 90
         },
         {
           "label": "经验值",
-          "value": 74
+          "value": 79
         },
         {
           "label": "攻守平衡",
@@ -60096,15 +60259,168 @@
       "formation": "4-2-3-1",
       "title": "欧冠预测首发",
       "summary": "更重视转换防守与后场速度，使用机动性更强的右路组合，应对高强度淘汰赛节奏。",
-      "players": [],
+      "players": [
+        {
+          "id": "291630",
+          "name": "Amad Diallo",
+          "nameZh": "阿马德·迪亚洛",
+          "shortName": "A. Diallo",
+          "shortNameZh": "阿马德",
+          "jersey": "16",
+          "position": "Forward",
+          "age": 24,
+          "nationality": "Ivory Coast",
+          "nationalityZh": "科特迪瓦",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/civ.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/1070052.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "F",
+          "role": "中锋"
+        },
+        {
+          "id": "271170",
+          "name": "Bryan Mbeumo",
+          "nameZh": "布莱恩·姆伯莫",
+          "shortName": "B. Mbeumo",
+          "shortNameZh": "姆伯莫",
+          "jersey": "19",
+          "position": "Forward",
+          "age": 27,
+          "nationality": "Cameroon",
+          "nationalityZh": "喀麦隆",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crm.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/923312.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "AM",
+          "role": "左翼"
+        },
+        {
+          "id": "314858",
+          "name": "Andrey Santos",
+          "nameZh": "安德烈·桑托斯",
+          "shortName": "A. Santos",
+          "shortNameZh": "桑托斯",
+          "jersey": "17",
+          "position": "Midfielder",
+          "age": 22,
+          "nationality": "Brazil",
+          "nationalityZh": "巴西",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/1372921.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "AM",
+          "role": "前腰"
+        },
+        {
+          "id": "193297",
+          "name": "Youri Tielemans",
+          "nameZh": "尤里·蒂勒曼斯",
+          "shortName": "Y. Tielemans",
+          "shortNameZh": "蒂勒曼斯",
+          "jersey": "18",
+          "position": "Midfielder",
+          "age": 29,
+          "nationality": "Belgium",
+          "nationalityZh": "比利时",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/465960.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "AM",
+          "role": "右翼"
+        },
+        {
+          "id": "239350",
+          "name": "Noussair Mazraoui",
+          "nameZh": "努赛尔·马兹拉维",
+          "shortName": "N. Mazraoui",
+          "shortNameZh": "马兹拉维",
+          "jersey": "3",
+          "position": "Defender",
+          "age": 29,
+          "nationality": "Morocco",
+          "nationalityZh": "摩洛哥",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mor.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/775539.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "D",
+          "role": "左后卫"
+        },
+        {
+          "id": "233937",
+          "name": "Lisandro Martínez",
+          "nameZh": "利桑德罗·马丁内斯",
+          "shortName": "L. Martínez",
+          "shortNameZh": "利马",
+          "jersey": "6",
+          "position": "Defender",
+          "age": 28,
+          "nationality": "Argentina",
+          "nationalityZh": "阿根廷",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/847983.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "D",
+          "role": "中后卫"
+        },
+        {
+          "id": "340206",
+          "name": "Leny Yoro",
+          "nameZh": "莱尼·约罗",
+          "shortName": "L. Yoro",
+          "shortNameZh": "约罗",
+          "jersey": "15",
+          "position": "Defender",
+          "age": 21,
+          "nationality": "France",
+          "nationalityZh": "法国",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/1358581.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "D",
+          "role": "中后卫"
+        },
+        {
+          "id": "301425",
+          "name": "Senne Lammens",
+          "nameZh": "森内·拉门斯",
+          "shortName": "S. Lammens",
+          "shortNameZh": "拉门斯",
+          "jersey": "1",
+          "position": "Goalkeeper",
+          "age": 24,
+          "nationality": "Belgium",
+          "nationalityZh": "比利时",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/1178602.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "GK",
+          "role": "门将"
+        }
+      ],
       "metrics": [
         {
           "label": "完整度",
-          "value": 0
+          "value": 90
         },
         {
           "label": "经验值",
-          "value": 74
+          "value": 79
         },
         {
           "label": "攻守平衡",
@@ -60116,15 +60432,168 @@
       "formation": "4-2-3-1",
       "title": "季前赛预测首发 · 对雷克瑟姆",
       "summary": "以考察新援和年轻球员为主，同时保留部分一线队骨干维持阵型结构与比赛节奏。",
-      "players": [],
+      "players": [
+        {
+          "id": "291630",
+          "name": "Amad Diallo",
+          "nameZh": "阿马德·迪亚洛",
+          "shortName": "A. Diallo",
+          "shortNameZh": "阿马德",
+          "jersey": "16",
+          "position": "Forward",
+          "age": 24,
+          "nationality": "Ivory Coast",
+          "nationalityZh": "科特迪瓦",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/civ.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/1070052.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "F",
+          "role": "中锋"
+        },
+        {
+          "id": "271170",
+          "name": "Bryan Mbeumo",
+          "nameZh": "布莱恩·姆伯莫",
+          "shortName": "B. Mbeumo",
+          "shortNameZh": "姆伯莫",
+          "jersey": "19",
+          "position": "Forward",
+          "age": 27,
+          "nationality": "Cameroon",
+          "nationalityZh": "喀麦隆",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crm.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/923312.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "AM",
+          "role": "左翼"
+        },
+        {
+          "id": "314858",
+          "name": "Andrey Santos",
+          "nameZh": "安德烈·桑托斯",
+          "shortName": "A. Santos",
+          "shortNameZh": "桑托斯",
+          "jersey": "17",
+          "position": "Midfielder",
+          "age": 22,
+          "nationality": "Brazil",
+          "nationalityZh": "巴西",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/1372921.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "AM",
+          "role": "前腰"
+        },
+        {
+          "id": "193297",
+          "name": "Youri Tielemans",
+          "nameZh": "尤里·蒂勒曼斯",
+          "shortName": "Y. Tielemans",
+          "shortNameZh": "蒂勒曼斯",
+          "jersey": "18",
+          "position": "Midfielder",
+          "age": 29,
+          "nationality": "Belgium",
+          "nationalityZh": "比利时",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/465960.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "AM",
+          "role": "右翼"
+        },
+        {
+          "id": "239350",
+          "name": "Noussair Mazraoui",
+          "nameZh": "努赛尔·马兹拉维",
+          "shortName": "N. Mazraoui",
+          "shortNameZh": "马兹拉维",
+          "jersey": "3",
+          "position": "Defender",
+          "age": 29,
+          "nationality": "Morocco",
+          "nationalityZh": "摩洛哥",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mor.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/775539.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "D",
+          "role": "左后卫"
+        },
+        {
+          "id": "233937",
+          "name": "Lisandro Martínez",
+          "nameZh": "利桑德罗·马丁内斯",
+          "shortName": "L. Martínez",
+          "shortNameZh": "利马",
+          "jersey": "6",
+          "position": "Defender",
+          "age": 28,
+          "nationality": "Argentina",
+          "nationalityZh": "阿根廷",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/847983.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "D",
+          "role": "中后卫"
+        },
+        {
+          "id": "340206",
+          "name": "Leny Yoro",
+          "nameZh": "莱尼·约罗",
+          "shortName": "L. Yoro",
+          "shortNameZh": "约罗",
+          "jersey": "15",
+          "position": "Defender",
+          "age": 21,
+          "nationality": "France",
+          "nationalityZh": "法国",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/1358581.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "D",
+          "role": "中后卫"
+        },
+        {
+          "id": "130877",
+          "name": "Karl Darlow",
+          "nameZh": "卡尔·达洛",
+          "shortName": "K. Darlow",
+          "shortNameZh": "达洛",
+          "jersey": "12",
+          "position": "Goalkeeper",
+          "age": 36,
+          "nationality": "Wales",
+          "nationalityZh": "威尔士",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/wal.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/163604.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "GK",
+          "role": "门将"
+        }
+      ],
       "metrics": [
         {
           "label": "完整度",
-          "value": 0
+          "value": 90
         },
         {
           "label": "经验值",
-          "value": 74
+          "value": 83
         },
         {
           "label": "攻守平衡",

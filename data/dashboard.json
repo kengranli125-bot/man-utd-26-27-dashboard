@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T13:40:10.786Z",
+  "updatedAt": "2027-01-02T16:36:33.605Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -57690,7 +57690,7 @@
     {
       "id": "401878728",
       "date": "2027-01-02T12:30Z",
-      "status": "upcoming",
+      "status": "completed",
       "venue": "American Express Stadium",
       "competition": "英超",
       "competitionKey": "eng.1",
@@ -57700,14 +57700,14 @@
         "name": "Brighton & Hove Albion",
         "nameZh": "布莱顿",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-        "score": null
+        "score": 4
       },
       "away": {
         "id": "360",
         "name": "Manchester United",
         "nameZh": "曼联",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-        "score": null
+        "score": 2
       },
       "lineups": [
         {
@@ -57762,8 +57762,8 @@
               "starter": true,
               "active": true,
               "subbedIn": false,
-              "subbedOut": false,
-              "substitutionTime": ""
+              "subbedOut": true,
+              "substitutionTime": "78'"
             },
             {
               "id": "238318",
@@ -57786,8 +57786,8 @@
               "starter": true,
               "active": true,
               "subbedIn": false,
-              "subbedOut": false,
-              "substitutionTime": ""
+              "subbedOut": true,
+              "substitutionTime": "78'"
             },
             {
               "id": "387489",
@@ -57798,8 +57798,8 @@
               "starter": true,
               "active": true,
               "subbedIn": false,
-              "subbedOut": false,
-              "substitutionTime": ""
+              "subbedOut": true,
+              "substitutionTime": "66'"
             },
             {
               "id": "132659",
@@ -57822,8 +57822,8 @@
               "starter": true,
               "active": true,
               "subbedIn": false,
-              "subbedOut": false,
-              "substitutionTime": ""
+              "subbedOut": true,
+              "substitutionTime": "66'"
             },
             {
               "id": "301327",
@@ -57846,8 +57846,8 @@
               "starter": true,
               "active": true,
               "subbedIn": false,
-              "subbedOut": false,
-              "substitutionTime": ""
+              "subbedOut": true,
+              "substitutionTime": "89'"
             }
           ],
           "substitutes": [
@@ -57871,9 +57871,9 @@
               "position": "SUB",
               "starter": false,
               "active": true,
-              "subbedIn": false,
+              "subbedIn": true,
               "subbedOut": false,
-              "substitutionTime": ""
+              "substitutionTime": "78'"
             },
             {
               "id": "111114",
@@ -57895,9 +57895,9 @@
               "position": "SUB",
               "starter": false,
               "active": true,
-              "subbedIn": false,
+              "subbedIn": true,
               "subbedOut": false,
-              "substitutionTime": ""
+              "substitutionTime": "66'"
             },
             {
               "id": "289942",
@@ -57919,9 +57919,9 @@
               "position": "SUB",
               "starter": false,
               "active": true,
-              "subbedIn": false,
+              "subbedIn": true,
               "subbedOut": false,
-              "substitutionTime": ""
+              "substitutionTime": "66'"
             },
             {
               "id": "348787",
@@ -57943,9 +57943,9 @@
               "position": "SUB",
               "starter": false,
               "active": true,
-              "subbedIn": false,
+              "subbedIn": true,
               "subbedOut": false,
-              "substitutionTime": ""
+              "substitutionTime": "78'"
             },
             {
               "id": "274285",
@@ -57955,9 +57955,9 @@
               "position": "SUB",
               "starter": false,
               "active": true,
-              "subbedIn": false,
+              "subbedIn": true,
               "subbedOut": false,
-              "substitutionTime": ""
+              "substitutionTime": "89'"
             }
           ]
         },
@@ -57989,8 +57989,8 @@
               "starter": true,
               "active": true,
               "subbedIn": false,
-              "subbedOut": false,
-              "substitutionTime": ""
+              "subbedOut": true,
+              "substitutionTime": "90'+3'"
             },
             {
               "id": "157073",
@@ -58025,8 +58025,8 @@
               "starter": true,
               "active": true,
               "subbedIn": false,
-              "subbedOut": false,
-              "substitutionTime": ""
+              "subbedOut": true,
+              "substitutionTime": "78'"
             },
             {
               "id": "328466",
@@ -58049,8 +58049,8 @@
               "starter": true,
               "active": true,
               "subbedIn": false,
-              "subbedOut": false,
-              "substitutionTime": ""
+              "subbedOut": true,
+              "substitutionTime": "81'"
             },
             {
               "id": "124091",
@@ -58097,8 +58097,8 @@
               "starter": true,
               "active": true,
               "subbedIn": false,
-              "subbedOut": false,
-              "substitutionTime": ""
+              "subbedOut": true,
+              "substitutionTime": "90'+3'"
             }
           ],
           "substitutes": [
@@ -58110,9 +58110,9 @@
               "position": "SUB",
               "starter": false,
               "active": true,
-              "subbedIn": false,
+              "subbedIn": true,
               "subbedOut": false,
-              "substitutionTime": ""
+              "substitutionTime": "90'+3'"
             },
             {
               "id": "5339996",
@@ -58134,9 +58134,9 @@
               "position": "SUB",
               "starter": false,
               "active": true,
-              "subbedIn": false,
+              "subbedIn": true,
               "subbedOut": false,
-              "substitutionTime": ""
+              "substitutionTime": "90'+3'"
             },
             {
               "id": "42250",
@@ -58170,9 +58170,9 @@
               "position": "SUB",
               "starter": false,
               "active": true,
-              "subbedIn": false,
+              "subbedIn": true,
               "subbedOut": false,
-              "substitutionTime": ""
+              "substitutionTime": "78'"
             },
             {
               "id": "276327",
@@ -58182,9 +58182,9 @@
               "position": "SUB",
               "starter": false,
               "active": true,
-              "subbedIn": false,
+              "subbedIn": true,
               "subbedOut": false,
-              "substitutionTime": ""
+              "substitutionTime": "81'"
             },
             {
               "id": "393138",
@@ -58212,7 +58212,1258 @@
             }
           ]
         }
-      ]
+      ],
+      "recap": {
+        "headline": "曼联 2–4 布莱顿",
+        "summary": "曼联客场以 2–4 不敌布莱顿。本场进球：Maxim De Cuyper（9'）、Pascal Struijk（47'）、Jack Hinshelwood（49'）、布莱恩·姆伯莫（51'）、Diego Gómez（69'）、Pascal Gross（82'）。比赛在American Express Stadium进行。",
+        "outcome": "loss",
+        "goals": [
+          {
+            "name": "Maxim De Cuyper",
+            "nameZh": "Maxim De Cuyper",
+            "minute": "9'",
+            "teamId": "331",
+            "text": "Goal! Brighton and Hove Albion 1, Manchester United 0. Maxim De Cuyper (Brighton and Hove Albion) left footed shot from the centre of the box to the high centre of the goal. Assisted by Chema Andrés."
+          },
+          {
+            "name": "Pascal Struijk",
+            "nameZh": "Pascal Struijk",
+            "minute": "47'",
+            "teamId": "360",
+            "text": "Own Goal by Pascal Struijk, Brighton and Hove Albion. Brighton and Hove Albion 1, Manchester United 1."
+          },
+          {
+            "name": "Jack Hinshelwood",
+            "nameZh": "Jack Hinshelwood",
+            "minute": "49'",
+            "teamId": "331",
+            "text": "Goal! Brighton and Hove Albion 2, Manchester United 1. Jack Hinshelwood (Brighton and Hove Albion) right footed shot from the centre of the box to the centre of the goal. Assisted by Ferdi Kadıoğlu."
+          },
+          {
+            "name": "Bryan Mbeumo",
+            "nameZh": "布莱恩·姆伯莫",
+            "minute": "51'",
+            "teamId": "360",
+            "text": "Goal! Brighton and Hove Albion 2, Manchester United 2. Bryan Mbeumo (Manchester United) header from very close range to the bottom left corner. Assisted by Patrick Dorgu."
+          },
+          {
+            "name": "Diego Gómez",
+            "nameZh": "Diego Gómez",
+            "minute": "69'",
+            "teamId": "331",
+            "text": "Goal! Brighton and Hove Albion 3, Manchester United 2. Diego Gómez (Brighton and Hove Albion) right footed shot from the right side of the box to the bottom left corner. Assisted by Georginio Rutter."
+          },
+          {
+            "name": "Pascal Gross",
+            "nameZh": "Pascal Gross",
+            "minute": "82'",
+            "teamId": "331",
+            "text": "Goal! Brighton and Hove Albion 4, Manchester United 2. Pascal Groß (Brighton and Hove Albion) right footed shot from the centre of the box to the bottom left corner. Assisted by Maxim De Cuyper following a set piece situation."
+          }
+        ],
+        "stats": [
+          {
+            "label": "控球率",
+            "united": "47.7",
+            "opponent": "52.3"
+          },
+          {
+            "label": "射门",
+            "united": "10",
+            "opponent": "20"
+          },
+          {
+            "label": "射正",
+            "united": "4",
+            "opponent": "7"
+          },
+          {
+            "label": "角球",
+            "united": "3",
+            "opponent": "7"
+          },
+          {
+            "label": "犯规",
+            "united": "7",
+            "opponent": "17"
+          },
+          {
+            "label": "越位",
+            "united": "2",
+            "opponent": "0"
+          },
+          {
+            "label": "黄牌",
+            "united": "0",
+            "opponent": "2"
+          },
+          {
+            "label": "红牌",
+            "united": "0",
+            "opponent": "0"
+          }
+        ],
+        "statsAvailable": true,
+        "playerStats": [
+          {
+            "teamId": "331",
+            "teamName": "Brighton & Hove Albion",
+            "players": [
+              {
+                "id": "291609",
+                "name": "Bart Verbruggen",
+                "nameZh": "Bart Verbruggen",
+                "starter": true,
+                "position": "G",
+                "jersey": "1",
+                "minutes": "90",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "246771",
+                "name": "Pascal Struijk",
+                "nameZh": "Pascal Struijk",
+                "starter": true,
+                "position": "CD-L",
+                "jersey": "4",
+                "minutes": "90",
+                "goals": 1,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "364962",
+                "name": "Luka Vuskovic",
+                "nameZh": "Luka Vuskovic",
+                "starter": true,
+                "position": "CD-R",
+                "jersey": "44",
+                "minutes": "90",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "216017",
+                "name": "Olivier Boscagli",
+                "nameZh": "Olivier Boscagli",
+                "starter": true,
+                "position": "LB",
+                "jersey": "21",
+                "minutes": "78'",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "238318",
+                "name": "Ferdi Kadioglu",
+                "nameZh": "Ferdi Kadioglu",
+                "starter": true,
+                "position": "RB",
+                "jersey": "24",
+                "minutes": "90",
+                "goals": 0,
+                "assists": 1,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 1,
+                "redCards": 0
+              },
+              {
+                "id": "328011",
+                "name": "Jack Hinshelwood",
+                "nameZh": "Jack Hinshelwood",
+                "starter": true,
+                "position": "AM",
+                "jersey": "8",
+                "minutes": "78'",
+                "goals": 1,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "387489",
+                "name": "Chema Andrés",
+                "nameZh": "Chema Andrés",
+                "starter": true,
+                "position": "LM",
+                "jersey": "14",
+                "minutes": "66'",
+                "goals": 0,
+                "assists": 1,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "132659",
+                "name": "Pascal Gross",
+                "nameZh": "Pascal Gross",
+                "starter": true,
+                "position": "RM",
+                "jersey": "13",
+                "minutes": "90",
+                "goals": 1,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "387655",
+                "name": "Charalambos Kostoulas",
+                "nameZh": "Charalambos Kostoulas",
+                "starter": true,
+                "position": "F",
+                "jersey": "19",
+                "minutes": "66'",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "301327",
+                "name": "Maxim De Cuyper",
+                "nameZh": "Maxim De Cuyper",
+                "starter": true,
+                "position": "AM-L",
+                "jersey": "29",
+                "minutes": "90",
+                "goals": 1,
+                "assists": 1,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "192278",
+                "name": "Diego Gómez",
+                "nameZh": "Diego Gómez",
+                "starter": true,
+                "position": "AM-R",
+                "jersey": "25",
+                "minutes": "89'",
+                "goals": 1,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 1,
+                "redCards": 0
+              },
+              {
+                "id": "359400",
+                "name": "Ibrahim Osman",
+                "nameZh": "Ibrahim Osman",
+                "starter": false,
+                "position": "SUB",
+                "jersey": "15",
+                "minutes": "—",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "304242",
+                "name": "Yasin Ayari",
+                "nameZh": "Yasin Ayari",
+                "starter": false,
+                "position": "SUB",
+                "jersey": "26",
+                "minutes": "78'",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "111114",
+                "name": "Jason Steele",
+                "nameZh": "Jason Steele",
+                "starter": false,
+                "position": "SUB",
+                "jersey": "23",
+                "minutes": "—",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "282186",
+                "name": "Mats Wieffer",
+                "nameZh": "Mats Wieffer",
+                "starter": false,
+                "position": "SUB",
+                "jersey": "27",
+                "minutes": "66'",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "289942",
+                "name": "Michael Svoboda",
+                "nameZh": "Michael Svoboda",
+                "starter": false,
+                "position": "SUB",
+                "jersey": "30",
+                "minutes": "—",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "278061",
+                "name": "Georginio Rutter",
+                "nameZh": "Georginio Rutter",
+                "starter": false,
+                "position": "SUB",
+                "jersey": "10",
+                "minutes": "66'",
+                "goals": 0,
+                "assists": 1,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "348787",
+                "name": "Yankuba Minteh",
+                "nameZh": "Yankuba Minteh",
+                "starter": false,
+                "position": "SUB",
+                "jersey": "11",
+                "minutes": "—",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "306033",
+                "name": "Jaouen Hadjam",
+                "nameZh": "Jaouen Hadjam",
+                "starter": false,
+                "position": "SUB",
+                "jersey": "3",
+                "minutes": "78'",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "274285",
+                "name": "Costinha",
+                "nameZh": "Costinha",
+                "starter": false,
+                "position": "SUB",
+                "jersey": "20",
+                "minutes": "89'",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              }
+            ]
+          },
+          {
+            "teamId": "360",
+            "teamName": "Manchester United",
+            "players": [
+              {
+                "id": "301425",
+                "name": "Senne Lammens",
+                "nameZh": "森内·拉门斯",
+                "starter": true,
+                "position": "G",
+                "jersey": "1",
+                "minutes": "90",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "233937",
+                "name": "Lisandro Martínez",
+                "nameZh": "利桑德罗·马丁内斯",
+                "starter": true,
+                "position": "CD-L",
+                "jersey": "6",
+                "minutes": "90'+3'",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "157073",
+                "name": "Harry Maguire",
+                "nameZh": "哈里·马奎尔",
+                "starter": true,
+                "position": "CD-R",
+                "jersey": "5",
+                "minutes": "90",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "366781",
+                "name": "Patrick Dorgu",
+                "nameZh": "帕特里克·多尔古",
+                "starter": true,
+                "position": "LB",
+                "jersey": "13",
+                "minutes": "90",
+                "goals": 0,
+                "assists": 1,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "239350",
+                "name": "Noussair Mazraoui",
+                "nameZh": "努赛尔·马兹拉维",
+                "starter": true,
+                "position": "RB",
+                "jersey": "3",
+                "minutes": "78'",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "328466",
+                "name": "Kobbie Mainoo",
+                "nameZh": "科比·梅努",
+                "starter": true,
+                "position": "CM-L",
+                "jersey": "37",
+                "minutes": "90",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "193297",
+                "name": "Youri Tielemans",
+                "nameZh": "尤里·蒂勒曼斯",
+                "starter": true,
+                "position": "CM-R",
+                "jersey": "18",
+                "minutes": "81'",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "124091",
+                "name": "Bruno Fernandes",
+                "nameZh": "布鲁诺·费尔南德斯",
+                "starter": true,
+                "position": "LM",
+                "jersey": "8",
+                "minutes": "90",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "238902",
+                "name": "Diogo Dalot",
+                "nameZh": "迪奥戈·达洛特",
+                "starter": true,
+                "position": "RM",
+                "jersey": "2",
+                "minutes": "90",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "230945",
+                "name": "Marcus Rashford",
+                "nameZh": "马库斯·拉什福德",
+                "starter": true,
+                "position": "CF-L",
+                "jersey": "9",
+                "minutes": "90",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "271170",
+                "name": "Bryan Mbeumo",
+                "nameZh": "布莱恩·姆伯莫",
+                "starter": true,
+                "position": "CF-R",
+                "jersey": "19",
+                "minutes": "90'+3'",
+                "goals": 1,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "358180",
+                "name": "Shea Lacey",
+                "nameZh": "Shea Lacey",
+                "starter": false,
+                "position": "SUB",
+                "jersey": "31",
+                "minutes": "90'+3'",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "5339996",
+                "name": "Victor Osezele Musa Aigbomian",
+                "nameZh": "Victor Osezele Musa Aigbomian",
+                "starter": false,
+                "position": "SUB",
+                "jersey": "53",
+                "minutes": "—",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "381055",
+                "name": "Daniel Armer",
+                "nameZh": "Daniel Armer",
+                "starter": false,
+                "position": "SUB",
+                "jersey": "57",
+                "minutes": "90'+3'",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "42250",
+                "name": "Tom Heaton",
+                "nameZh": "Tom Heaton",
+                "starter": false,
+                "position": "SUB",
+                "jersey": "22",
+                "minutes": "—",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "130877",
+                "name": "Karl Darlow",
+                "nameZh": "卡尔·达洛",
+                "starter": false,
+                "position": "SUB",
+                "jersey": "12",
+                "minutes": "—",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "291630",
+                "name": "Amad Diallo",
+                "nameZh": "阿马德·迪亚洛",
+                "starter": false,
+                "position": "SUB",
+                "jersey": "16",
+                "minutes": "78'",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "276327",
+                "name": "Joshua Zirkzee",
+                "nameZh": "约书亚·齐尔克泽",
+                "starter": false,
+                "position": "SUB",
+                "jersey": "11",
+                "minutes": "81'",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "393138",
+                "name": "Tyler Fletcher",
+                "nameZh": "泰勒·弗莱彻",
+                "starter": false,
+                "position": "SUB",
+                "jersey": "39",
+                "minutes": "—",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              },
+              {
+                "id": "356940",
+                "name": "Harry Amass",
+                "nameZh": "哈里·阿马斯",
+                "starter": false,
+                "position": "SUB",
+                "jersey": "41",
+                "minutes": "—",
+                "goals": 0,
+                "assists": 0,
+                "shots": "—",
+                "shotsOnTarget": "—",
+                "saves": "—",
+                "yellowCards": 0,
+                "redCards": 0
+              }
+            ]
+          }
+        ],
+        "lineups": [
+          {
+            "teamId": "331",
+            "teamName": "Brighton & Hove Albion",
+            "logo": "",
+            "formation": "4-2-3-1",
+            "confirmed": true,
+            "starters": [
+              {
+                "id": "291609",
+                "name": "Bart Verbruggen",
+                "nameZh": "Bart Verbruggen",
+                "jersey": "1",
+                "position": "G",
+                "starter": true,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": false,
+                "substitutionTime": ""
+              },
+              {
+                "id": "246771",
+                "name": "Pascal Struijk",
+                "nameZh": "Pascal Struijk",
+                "jersey": "4",
+                "position": "CD-L",
+                "starter": true,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": false,
+                "substitutionTime": ""
+              },
+              {
+                "id": "364962",
+                "name": "Luka Vuskovic",
+                "nameZh": "Luka Vuskovic",
+                "jersey": "44",
+                "position": "CD-R",
+                "starter": true,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": false,
+                "substitutionTime": ""
+              },
+              {
+                "id": "216017",
+                "name": "Olivier Boscagli",
+                "nameZh": "Olivier Boscagli",
+                "jersey": "21",
+                "position": "LB",
+                "starter": true,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": true,
+                "substitutionTime": "78'"
+              },
+              {
+                "id": "238318",
+                "name": "Ferdi Kadioglu",
+                "nameZh": "Ferdi Kadioglu",
+                "jersey": "24",
+                "position": "RB",
+                "starter": true,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": false,
+                "substitutionTime": ""
+              },
+              {
+                "id": "328011",
+                "name": "Jack Hinshelwood",
+                "nameZh": "Jack Hinshelwood",
+                "jersey": "8",
+                "position": "AM",
+                "starter": true,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": true,
+                "substitutionTime": "78'"
+              },
+              {
+                "id": "387489",
+                "name": "Chema Andrés",
+                "nameZh": "Chema Andrés",
+                "jersey": "14",
+                "position": "LM",
+                "starter": true,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": true,
+                "substitutionTime": "66'"
+              },
+              {
+                "id": "132659",
+                "name": "Pascal Gross",
+                "nameZh": "Pascal Gross",
+                "jersey": "13",
+                "position": "RM",
+                "starter": true,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": false,
+                "substitutionTime": ""
+              },
+              {
+                "id": "387655",
+                "name": "Charalambos Kostoulas",
+                "nameZh": "Charalambos Kostoulas",
+                "jersey": "19",
+                "position": "F",
+                "starter": true,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": true,
+                "substitutionTime": "66'"
+              },
+              {
+                "id": "301327",
+                "name": "Maxim De Cuyper",
+                "nameZh": "Maxim De Cuyper",
+                "jersey": "29",
+                "position": "AM-L",
+                "starter": true,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": false,
+                "substitutionTime": ""
+              },
+              {
+                "id": "192278",
+                "name": "Diego Gómez",
+                "nameZh": "Diego Gómez",
+                "jersey": "25",
+                "position": "AM-R",
+                "starter": true,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": true,
+                "substitutionTime": "89'"
+              }
+            ],
+            "substitutes": [
+              {
+                "id": "359400",
+                "name": "Ibrahim Osman",
+                "nameZh": "Ibrahim Osman",
+                "jersey": "15",
+                "position": "SUB",
+                "starter": false,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": false,
+                "substitutionTime": ""
+              },
+              {
+                "id": "304242",
+                "name": "Yasin Ayari",
+                "nameZh": "Yasin Ayari",
+                "jersey": "26",
+                "position": "SUB",
+                "starter": false,
+                "active": true,
+                "subbedIn": true,
+                "subbedOut": false,
+                "substitutionTime": "78'"
+              },
+              {
+                "id": "111114",
+                "name": "Jason Steele",
+                "nameZh": "Jason Steele",
+                "jersey": "23",
+                "position": "SUB",
+                "starter": false,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": false,
+                "substitutionTime": ""
+              },
+              {
+                "id": "282186",
+                "name": "Mats Wieffer",
+                "nameZh": "Mats Wieffer",
+                "jersey": "27",
+                "position": "SUB",
+                "starter": false,
+                "active": true,
+                "subbedIn": true,
+                "subbedOut": false,
+                "substitutionTime": "66'"
+              },
+              {
+                "id": "289942",
+                "name": "Michael Svoboda",
+                "nameZh": "Michael Svoboda",
+                "jersey": "30",
+                "position": "SUB",
+                "starter": false,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": false,
+                "substitutionTime": ""
+              },
+              {
+                "id": "278061",
+                "name": "Georginio Rutter",
+                "nameZh": "Georginio Rutter",
+                "jersey": "10",
+                "position": "SUB",
+                "starter": false,
+                "active": true,
+                "subbedIn": true,
+                "subbedOut": false,
+                "substitutionTime": "66'"
+              },
+              {
+                "id": "348787",
+                "name": "Yankuba Minteh",
+                "nameZh": "Yankuba Minteh",
+                "jersey": "11",
+                "position": "SUB",
+                "starter": false,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": false,
+                "substitutionTime": ""
+              },
+              {
+                "id": "306033",
+                "name": "Jaouen Hadjam",
+                "nameZh": "Jaouen Hadjam",
+                "jersey": "3",
+                "position": "SUB",
+                "starter": false,
+                "active": true,
+                "subbedIn": true,
+                "subbedOut": false,
+                "substitutionTime": "78'"
+              },
+              {
+                "id": "274285",
+                "name": "Costinha",
+                "nameZh": "Costinha",
+                "jersey": "20",
+                "position": "SUB",
+                "starter": false,
+                "active": true,
+                "subbedIn": true,
+                "subbedOut": false,
+                "substitutionTime": "89'"
+              }
+            ]
+          },
+          {
+            "teamId": "360",
+            "teamName": "Manchester United",
+            "logo": "",
+            "formation": "4-4-2",
+            "confirmed": true,
+            "starters": [
+              {
+                "id": "301425",
+                "name": "Senne Lammens",
+                "nameZh": "森内·拉门斯",
+                "jersey": "1",
+                "position": "G",
+                "starter": true,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": false,
+                "substitutionTime": ""
+              },
+              {
+                "id": "233937",
+                "name": "Lisandro Martínez",
+                "nameZh": "利桑德罗·马丁内斯",
+                "jersey": "6",
+                "position": "CD-L",
+                "starter": true,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": true,
+                "substitutionTime": "90'+3'"
+              },
+              {
+                "id": "157073",
+                "name": "Harry Maguire",
+                "nameZh": "哈里·马奎尔",
+                "jersey": "5",
+                "position": "CD-R",
+                "starter": true,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": false,
+                "substitutionTime": ""
+              },
+              {
+                "id": "366781",
+                "name": "Patrick Dorgu",
+                "nameZh": "帕特里克·多尔古",
+                "jersey": "13",
+                "position": "LB",
+                "starter": true,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": false,
+                "substitutionTime": ""
+              },
+              {
+                "id": "239350",
+                "name": "Noussair Mazraoui",
+                "nameZh": "努赛尔·马兹拉维",
+                "jersey": "3",
+                "position": "RB",
+                "starter": true,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": true,
+                "substitutionTime": "78'"
+              },
+              {
+                "id": "328466",
+                "name": "Kobbie Mainoo",
+                "nameZh": "科比·梅努",
+                "jersey": "37",
+                "position": "CM-L",
+                "starter": true,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": false,
+                "substitutionTime": ""
+              },
+              {
+                "id": "193297",
+                "name": "Youri Tielemans",
+                "nameZh": "尤里·蒂勒曼斯",
+                "jersey": "18",
+                "position": "CM-R",
+                "starter": true,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": true,
+                "substitutionTime": "81'"
+              },
+              {
+                "id": "124091",
+                "name": "Bruno Fernandes",
+                "nameZh": "布鲁诺·费尔南德斯",
+                "jersey": "8",
+                "position": "LM",
+                "starter": true,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": false,
+                "substitutionTime": ""
+              },
+              {
+                "id": "238902",
+                "name": "Diogo Dalot",
+                "nameZh": "迪奥戈·达洛特",
+                "jersey": "2",
+                "position": "RM",
+                "starter": true,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": false,
+                "substitutionTime": ""
+              },
+              {
+                "id": "230945",
+                "name": "Marcus Rashford",
+                "nameZh": "马库斯·拉什福德",
+                "jersey": "9",
+                "position": "CF-L",
+                "starter": true,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": false,
+                "substitutionTime": ""
+              },
+              {
+                "id": "271170",
+                "name": "Bryan Mbeumo",
+                "nameZh": "布莱恩·姆伯莫",
+                "jersey": "19",
+                "position": "CF-R",
+                "starter": true,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": true,
+                "substitutionTime": "90'+3'"
+              }
+            ],
+            "substitutes": [
+              {
+                "id": "358180",
+                "name": "Shea Lacey",
+                "nameZh": "Shea Lacey",
+                "jersey": "31",
+                "position": "SUB",
+                "starter": false,
+                "active": true,
+                "subbedIn": true,
+                "subbedOut": false,
+                "substitutionTime": "90'+3'"
+              },
+              {
+                "id": "5339996",
+                "name": "Victor Osezele Musa Aigbomian",
+                "nameZh": "Victor Osezele Musa Aigbomian",
+                "jersey": "53",
+                "position": "SUB",
+                "starter": false,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": false,
+                "substitutionTime": ""
+              },
+              {
+                "id": "381055",
+                "name": "Daniel Armer",
+                "nameZh": "Daniel Armer",
+                "jersey": "57",
+                "position": "SUB",
+                "starter": false,
+                "active": true,
+                "subbedIn": true,
+                "subbedOut": false,
+                "substitutionTime": "90'+3'"
+              },
+              {
+                "id": "42250",
+                "name": "Tom Heaton",
+                "nameZh": "Tom Heaton",
+                "jersey": "22",
+                "position": "SUB",
+                "starter": false,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": false,
+                "substitutionTime": ""
+              },
+              {
+                "id": "130877",
+                "name": "Karl Darlow",
+                "nameZh": "卡尔·达洛",
+                "jersey": "12",
+                "position": "SUB",
+                "starter": false,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": false,
+                "substitutionTime": ""
+              },
+              {
+                "id": "291630",
+                "name": "Amad Diallo",
+                "nameZh": "阿马德·迪亚洛",
+                "jersey": "16",
+                "position": "SUB",
+                "starter": false,
+                "active": true,
+                "subbedIn": true,
+                "subbedOut": false,
+                "substitutionTime": "78'"
+              },
+              {
+                "id": "276327",
+                "name": "Joshua Zirkzee",
+                "nameZh": "约书亚·齐尔克泽",
+                "jersey": "11",
+                "position": "SUB",
+                "starter": false,
+                "active": true,
+                "subbedIn": true,
+                "subbedOut": false,
+                "substitutionTime": "81'"
+              },
+              {
+                "id": "393138",
+                "name": "Tyler Fletcher",
+                "nameZh": "泰勒·弗莱彻",
+                "jersey": "39",
+                "position": "SUB",
+                "starter": false,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": false,
+                "substitutionTime": ""
+              },
+              {
+                "id": "356940",
+                "name": "Harry Amass",
+                "nameZh": "哈里·阿马斯",
+                "jersey": "41",
+                "position": "SUB",
+                "starter": false,
+                "active": true,
+                "subbedIn": false,
+                "subbedOut": false,
+                "substitutionTime": ""
+              }
+            ]
+          }
+        ],
+        "generatedAt": "2027-01-02T16:36:33.596Z"
+      }
     },
     {
       "id": "401879170",

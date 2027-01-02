@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:07:15.603Z",
+  "updatedAt": "2027-01-02T13:40:10.786Z",
   "season": "2026/27",
   "statusMessage": "已同步 53 场全赛事赛程 · 含季前赛",
   "standingsStatus": "verified",
@@ -57684,7 +57684,7 @@
             ]
           }
         ],
-        "generatedAt": "2027-01-02T06:07:14.164Z"
+        "generatedAt": "2027-01-02T13:40:09.693Z"
       }
     },
     {
@@ -57709,7 +57709,510 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
         "score": null
       },
-      "lineups": []
+      "lineups": [
+        {
+          "teamId": "331",
+          "teamName": "Brighton & Hove Albion",
+          "logo": "",
+          "formation": "4-2-3-1",
+          "confirmed": true,
+          "starters": [
+            {
+              "id": "291609",
+              "name": "Bart Verbruggen",
+              "nameZh": "Bart Verbruggen",
+              "jersey": "1",
+              "position": "G",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "246771",
+              "name": "Pascal Struijk",
+              "nameZh": "Pascal Struijk",
+              "jersey": "4",
+              "position": "CD-L",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "364962",
+              "name": "Luka Vuskovic",
+              "nameZh": "Luka Vuskovic",
+              "jersey": "44",
+              "position": "CD-R",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "216017",
+              "name": "Olivier Boscagli",
+              "nameZh": "Olivier Boscagli",
+              "jersey": "21",
+              "position": "LB",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "238318",
+              "name": "Ferdi Kadioglu",
+              "nameZh": "Ferdi Kadioglu",
+              "jersey": "24",
+              "position": "RB",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "328011",
+              "name": "Jack Hinshelwood",
+              "nameZh": "Jack Hinshelwood",
+              "jersey": "8",
+              "position": "AM",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "387489",
+              "name": "Chema Andrés",
+              "nameZh": "Chema Andrés",
+              "jersey": "14",
+              "position": "LM",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "132659",
+              "name": "Pascal Gross",
+              "nameZh": "Pascal Gross",
+              "jersey": "13",
+              "position": "RM",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "387655",
+              "name": "Charalambos Kostoulas",
+              "nameZh": "Charalambos Kostoulas",
+              "jersey": "19",
+              "position": "F",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "301327",
+              "name": "Maxim De Cuyper",
+              "nameZh": "Maxim De Cuyper",
+              "jersey": "29",
+              "position": "AM-L",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "192278",
+              "name": "Diego Gómez",
+              "nameZh": "Diego Gómez",
+              "jersey": "25",
+              "position": "AM-R",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            }
+          ],
+          "substitutes": [
+            {
+              "id": "359400",
+              "name": "Ibrahim Osman",
+              "nameZh": "Ibrahim Osman",
+              "jersey": "15",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "304242",
+              "name": "Yasin Ayari",
+              "nameZh": "Yasin Ayari",
+              "jersey": "26",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "111114",
+              "name": "Jason Steele",
+              "nameZh": "Jason Steele",
+              "jersey": "23",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "282186",
+              "name": "Mats Wieffer",
+              "nameZh": "Mats Wieffer",
+              "jersey": "27",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "289942",
+              "name": "Michael Svoboda",
+              "nameZh": "Michael Svoboda",
+              "jersey": "30",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "278061",
+              "name": "Georginio Rutter",
+              "nameZh": "Georginio Rutter",
+              "jersey": "10",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "348787",
+              "name": "Yankuba Minteh",
+              "nameZh": "Yankuba Minteh",
+              "jersey": "11",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "306033",
+              "name": "Jaouen Hadjam",
+              "nameZh": "Jaouen Hadjam",
+              "jersey": "3",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "274285",
+              "name": "Costinha",
+              "nameZh": "Costinha",
+              "jersey": "20",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            }
+          ]
+        },
+        {
+          "teamId": "360",
+          "teamName": "Manchester United",
+          "logo": "",
+          "formation": "4-4-2",
+          "confirmed": true,
+          "starters": [
+            {
+              "id": "301425",
+              "name": "Senne Lammens",
+              "nameZh": "森内·拉门斯",
+              "jersey": "1",
+              "position": "G",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "233937",
+              "name": "Lisandro Martínez",
+              "nameZh": "利桑德罗·马丁内斯",
+              "jersey": "6",
+              "position": "CD-L",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "157073",
+              "name": "Harry Maguire",
+              "nameZh": "哈里·马奎尔",
+              "jersey": "5",
+              "position": "CD-R",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "366781",
+              "name": "Patrick Dorgu",
+              "nameZh": "帕特里克·多尔古",
+              "jersey": "13",
+              "position": "LB",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "239350",
+              "name": "Noussair Mazraoui",
+              "nameZh": "努赛尔·马兹拉维",
+              "jersey": "3",
+              "position": "RB",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "328466",
+              "name": "Kobbie Mainoo",
+              "nameZh": "科比·梅努",
+              "jersey": "37",
+              "position": "CM-L",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "193297",
+              "name": "Youri Tielemans",
+              "nameZh": "尤里·蒂勒曼斯",
+              "jersey": "18",
+              "position": "CM-R",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "124091",
+              "name": "Bruno Fernandes",
+              "nameZh": "布鲁诺·费尔南德斯",
+              "jersey": "8",
+              "position": "LM",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "238902",
+              "name": "Diogo Dalot",
+              "nameZh": "迪奥戈·达洛特",
+              "jersey": "2",
+              "position": "RM",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "230945",
+              "name": "Marcus Rashford",
+              "nameZh": "马库斯·拉什福德",
+              "jersey": "9",
+              "position": "CF-L",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "271170",
+              "name": "Bryan Mbeumo",
+              "nameZh": "布莱恩·姆伯莫",
+              "jersey": "19",
+              "position": "CF-R",
+              "starter": true,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            }
+          ],
+          "substitutes": [
+            {
+              "id": "358180",
+              "name": "Shea Lacey",
+              "nameZh": "Shea Lacey",
+              "jersey": "31",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "5339996",
+              "name": "Victor Osezele Musa Aigbomian",
+              "nameZh": "Victor Osezele Musa Aigbomian",
+              "jersey": "53",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "381055",
+              "name": "Daniel Armer",
+              "nameZh": "Daniel Armer",
+              "jersey": "57",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "42250",
+              "name": "Tom Heaton",
+              "nameZh": "Tom Heaton",
+              "jersey": "22",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "130877",
+              "name": "Karl Darlow",
+              "nameZh": "卡尔·达洛",
+              "jersey": "12",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "291630",
+              "name": "Amad Diallo",
+              "nameZh": "阿马德·迪亚洛",
+              "jersey": "16",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "276327",
+              "name": "Joshua Zirkzee",
+              "nameZh": "约书亚·齐尔克泽",
+              "jersey": "11",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "393138",
+              "name": "Tyler Fletcher",
+              "nameZh": "泰勒·弗莱彻",
+              "jersey": "39",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            },
+            {
+              "id": "356940",
+              "name": "Harry Amass",
+              "nameZh": "哈里·阿马斯",
+              "jersey": "41",
+              "position": "SUB",
+              "starter": false,
+              "active": true,
+              "subbedIn": false,
+              "subbedOut": false,
+              "substitutionTime": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "401879170",
@@ -59052,6 +59555,20 @@
   ],
   "news": [
     {
+      "title": "Brighton vs Man United LIVE: Premier League score, updates and commentary",
+      "published": "2027-01-02T13:28:07Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50943851/brighton-hove-albion-manchester-united-live-premier-league-updates",
+      "image": "https://a.espncdn.com/photo/2027/0102/r1766430_1296x729_16-9.jpg",
+      "titleZh": "布莱顿对曼联直播：英超联赛比分、最新消息和解说"
+    },
+    {
+      "title": "Premier League live updates: Man United trail at Brighton",
+      "published": "2027-01-02T12:45:32Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50931841/premier-league-live-updates-manchester-united-arsenal",
+      "image": "https://a.espncdn.com/photo/2027/0102/r1766424_1296x729_16-9.jpg",
+      "titleZh": "英超联赛实时更新：曼联在布莱顿落后"
+    },
+    {
       "title": "Transfer rumors, news: Man United among clubs eyeing Myles Lewis-Skelly",
       "published": "2027-01-01T22:27:35Z",
       "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
@@ -59120,20 +59637,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
       "image": "https://a.espncdn.com/photo/2026/1231/r1765962_1296x729_16-9.jpg",
       "titleZh": "ESPN英超联赛赛季中期奖项：最佳球员、最差签约等"
-    },
-    {
-      "title": "Manchester United's January transfer window: Budget, needs and potential exits",
-      "published": "2026-12-31T12:11:10Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits",
-      "image": "https://a.espncdn.com/photo/2026/1231/r1765900_1295x729_16-9.png",
-      "titleZh": "曼联1月转会窗口：预算、需求和潜在离队球员"
-    },
-    {
-      "title": "Man United, Harry Maguire wrongly awarded penalty against Arsenal - PL panel",
-      "published": "2026-12-31T11:15:46Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50928275/man-united-harry-maguire-arsenal-penalty",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762412_1296x729_16-9.jpg",
-      "titleZh": "英超联赛裁判小组：曼联的哈里·马奎尔对阿森纳的判罚有误"
     }
   ],
   "transfers": [
@@ -59163,16 +59666,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
       "image": "https://a.espncdn.com/photo/2026/0512/r1657348_1296x729_16-9.jpg",
       "titleZh": "皇家马德里和曼联就加布里埃尔·韦加的转会达成一致",
-      "player": "",
-      "status": "推进中",
-      "statusType": "progress"
-    },
-    {
-      "title": "Manchester United's January transfer window: Budget, needs and potential exits",
-      "published": "2026-12-31T12:11:10Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits",
-      "image": "https://a.espncdn.com/photo/2026/1231/r1765900_1295x729_16-9.png",
-      "titleZh": "曼联1月转会窗口：预算、需求和潜在离队球员",
       "player": "",
       "status": "推进中",
       "statusType": "progress"
@@ -59226,9 +59719,9 @@
       "nationalityZh": "英格兰",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
       "headshot": "",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
     },
     {
       "id": "325550",
@@ -59260,9 +59753,9 @@
       "nationalityZh": "葡萄牙",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/751550.png",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
     },
     {
       "id": "239350",
@@ -59311,9 +59804,9 @@
       "nationalityZh": "英格兰",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/255610.png",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
     },
     {
       "id": "233937",
@@ -59345,9 +59838,9 @@
       "nationalityZh": "丹麦",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/den.png",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/1526560.png",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
     },
     {
       "id": "340206",
@@ -59365,23 +59858,6 @@
       "statusType": "available",
       "statusLabel": "可用",
       "availabilityScore": 90
-    },
-    {
-      "id": "167127",
-      "name": "Luke Shaw",
-      "nameZh": "卢克·肖",
-      "shortName": "L. Shaw",
-      "shortNameZh": "卢克·肖",
-      "jersey": "23",
-      "position": "Defender",
-      "age": 31,
-      "nationality": "England",
-      "nationalityZh": "英格兰",
-      "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
-      "headshot": "https://images.fotmob.com/image_resources/playerimages/362694.png",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
     },
     {
       "id": "356044",
@@ -59413,9 +59889,9 @@
       "nationalityZh": "英格兰",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/1430832.png",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
     },
     {
       "id": "386199",
@@ -59447,9 +59923,9 @@
       "nationalityZh": "Scotland",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/sco.png",
       "headshot": "",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
     },
     {
       "id": "397133",
@@ -59498,9 +59974,9 @@
       "nationalityZh": "葡萄牙",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/422685.png",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
     },
     {
       "id": "314858",
@@ -59554,6 +60030,23 @@
       "availabilityScore": 38
     },
     {
+      "id": "167127",
+      "name": "Luke Shaw",
+      "nameZh": "卢克·肖",
+      "shortName": "L. Shaw",
+      "shortNameZh": "卢克·肖",
+      "jersey": "23",
+      "position": "Midfielder",
+      "age": 31,
+      "nationality": "England",
+      "nationalityZh": "英格兰",
+      "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+      "headshot": "https://images.fotmob.com/image_resources/playerimages/362694.png",
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
+    },
+    {
       "id": "241468",
       "name": "Manuel Ugarte",
       "nameZh": "曼努埃尔·乌加特",
@@ -59588,9 +60081,9 @@
       "nationalityZh": "英格兰",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/1292810.png",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
     },
     {
       "id": "205081",
@@ -59622,9 +60115,9 @@
       "nationalityZh": "Scotland",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/sco.png",
       "headshot": "",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
     },
     {
       "id": "381057",
@@ -59656,9 +60149,9 @@
       "nationalityZh": "英格兰",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/696365.png",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
     },
     {
       "id": "259902",
@@ -59690,9 +60183,9 @@
       "nationalityZh": "荷兰",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
       "headshot": "https://images.fotmob.com/image_resources/playerimages/950830.png",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
     },
     {
       "id": "291630",
@@ -59775,9 +60268,9 @@
       "nationalityZh": "英格兰",
       "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
       "headshot": "",
-      "statusType": "out",
-      "statusLabel": "伤缺/观察",
-      "availabilityScore": 38
+      "statusType": "available",
+      "statusLabel": "可用",
+      "availabilityScore": 90
     }
   ],
   "staff": [
@@ -60107,6 +60600,63 @@
           "role": "门将"
         },
         {
+          "id": "167127",
+          "name": "Luke Shaw",
+          "nameZh": "卢克·肖",
+          "shortName": "L. Shaw",
+          "shortNameZh": "卢克·肖",
+          "jersey": "23",
+          "position": "Midfielder",
+          "age": 31,
+          "nationality": "England",
+          "nationalityZh": "英格兰",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/362694.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "D",
+          "role": "中后卫"
+        },
+        {
+          "id": "157073",
+          "name": "Harry Maguire",
+          "nameZh": "哈里·马奎尔",
+          "shortName": "H. Maguire",
+          "shortNameZh": "马奎尔",
+          "jersey": "5",
+          "position": "Defender",
+          "age": 33,
+          "nationality": "England",
+          "nationalityZh": "英格兰",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/255610.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "D",
+          "role": "中后卫"
+        },
+        {
+          "id": "366781",
+          "name": "Patrick Dorgu",
+          "nameZh": "帕特里克·多尔古",
+          "shortName": "P. Dorgu",
+          "shortNameZh": "多尔古",
+          "jersey": "13",
+          "position": "Defender",
+          "age": 22,
+          "nationality": "Denmark",
+          "nationalityZh": "丹麦",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/den.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/1526560.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "D",
+          "role": "左后卫"
+        },
+        {
           "id": "239350",
           "name": "Noussair Mazraoui",
           "nameZh": "努赛尔·马兹拉维",
@@ -60123,45 +60673,7 @@
           "statusLabel": "可用",
           "availabilityScore": 90,
           "line": "D",
-          "role": "中后卫"
-        },
-        {
-          "id": "233937",
-          "name": "Lisandro Martínez",
-          "nameZh": "利桑德罗·马丁内斯",
-          "shortName": "L. Martínez",
-          "shortNameZh": "利马",
-          "jersey": "6",
-          "position": "Defender",
-          "age": 28,
-          "nationality": "Argentina",
-          "nationalityZh": "阿根廷",
-          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
-          "headshot": "https://images.fotmob.com/image_resources/playerimages/847983.png",
-          "statusType": "available",
-          "statusLabel": "可用",
-          "availabilityScore": 90,
-          "line": "D",
-          "role": "中后卫"
-        },
-        {
-          "id": "340206",
-          "name": "Leny Yoro",
-          "nameZh": "莱尼·约罗",
-          "shortName": "L. Yoro",
-          "shortNameZh": "约罗",
-          "jersey": "15",
-          "position": "Defender",
-          "age": 21,
-          "nationality": "France",
-          "nationalityZh": "法国",
-          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
-          "headshot": "https://images.fotmob.com/image_resources/playerimages/1358581.png",
-          "statusType": "available",
-          "statusLabel": "可用",
-          "availabilityScore": 90,
-          "line": "D",
-          "role": "左后卫"
+          "role": "右后卫"
         },
         {
           "id": "193297",
@@ -60181,6 +60693,25 @@
           "availabilityScore": 90,
           "line": "DM",
           "role": "前腰"
+        },
+        {
+          "id": "328466",
+          "name": "Kobbie Mainoo",
+          "nameZh": "科比·梅努",
+          "shortName": "K. Mainoo",
+          "shortNameZh": "梅努",
+          "jersey": "37",
+          "position": "Midfielder",
+          "age": 21,
+          "nationality": "England",
+          "nationalityZh": "英格兰",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/1292810.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "DM",
+          "role": "中场"
         },
         {
           "id": "314858",
@@ -60202,23 +60733,42 @@
           "role": "中场"
         },
         {
-          "id": "291630",
-          "name": "Amad Diallo",
-          "nameZh": "阿马德·迪亚洛",
-          "shortName": "A. Diallo",
-          "shortNameZh": "阿马德",
-          "jersey": "16",
+          "id": "230945",
+          "name": "Marcus Rashford",
+          "nameZh": "马库斯·拉什福德",
+          "shortName": "M. Rashford",
+          "shortNameZh": "拉什福德",
+          "jersey": "9",
           "position": "Forward",
-          "age": 24,
-          "nationality": "Ivory Coast",
-          "nationalityZh": "科特迪瓦",
-          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/civ.png",
-          "headshot": "https://images.fotmob.com/image_resources/playerimages/1070052.png",
+          "age": 29,
+          "nationality": "England",
+          "nationalityZh": "英格兰",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/696365.png",
           "statusType": "available",
           "statusLabel": "可用",
           "availabilityScore": 90,
           "line": "F",
           "role": "中锋"
+        },
+        {
+          "id": "124091",
+          "name": "Bruno Fernandes",
+          "nameZh": "布鲁诺·费尔南德斯",
+          "shortName": "B. Fernandes",
+          "shortNameZh": "B费",
+          "jersey": "8",
+          "position": "Midfielder",
+          "age": 32,
+          "nationality": "Portugal",
+          "nationalityZh": "葡萄牙",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/422685.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "AM",
+          "role": "左翼"
         },
         {
           "id": "271170",
@@ -60237,7 +60787,7 @@
           "statusLabel": "可用",
           "availabilityScore": 90,
           "line": "AM",
-          "role": "左翼"
+          "role": "右翼"
         }
       ],
       "metrics": [
@@ -60247,7 +60797,7 @@
         },
         {
           "label": "经验值",
-          "value": 79
+          "value": 84
         },
         {
           "label": "攻守平衡",
@@ -60261,6 +60811,63 @@
       "summary": "更重视转换防守与后场速度，使用机动性更强的右路组合，应对高强度淘汰赛节奏。",
       "players": [
         {
+          "id": "276327",
+          "name": "Joshua Zirkzee",
+          "nameZh": "约书亚·齐尔克泽",
+          "shortName": "J. Zirkzee",
+          "shortNameZh": "齐尔克泽",
+          "jersey": "11",
+          "position": "Forward",
+          "age": 25,
+          "nationality": "Netherlands",
+          "nationalityZh": "荷兰",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/950830.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "F",
+          "role": "中锋"
+        },
+        {
+          "id": "230945",
+          "name": "Marcus Rashford",
+          "nameZh": "马库斯·拉什福德",
+          "shortName": "M. Rashford",
+          "shortNameZh": "拉什福德",
+          "jersey": "9",
+          "position": "Forward",
+          "age": 29,
+          "nationality": "England",
+          "nationalityZh": "英格兰",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/696365.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "AM",
+          "role": "左翼"
+        },
+        {
+          "id": "124091",
+          "name": "Bruno Fernandes",
+          "nameZh": "布鲁诺·费尔南德斯",
+          "shortName": "B. Fernandes",
+          "shortNameZh": "B费",
+          "jersey": "8",
+          "position": "Midfielder",
+          "age": 32,
+          "nationality": "Portugal",
+          "nationalityZh": "葡萄牙",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/422685.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "AM",
+          "role": "前腰"
+        },
+        {
           "id": "291630",
           "name": "Amad Diallo",
           "nameZh": "阿马德·迪亚洛",
@@ -60276,27 +60883,27 @@
           "statusType": "available",
           "statusLabel": "可用",
           "availabilityScore": 90,
-          "line": "F",
-          "role": "中锋"
+          "line": "AM",
+          "role": "右翼"
         },
         {
-          "id": "271170",
-          "name": "Bryan Mbeumo",
-          "nameZh": "布莱恩·姆伯莫",
-          "shortName": "B. Mbeumo",
-          "shortNameZh": "姆伯莫",
-          "jersey": "19",
-          "position": "Forward",
-          "age": 27,
-          "nationality": "Cameroon",
-          "nationalityZh": "喀麦隆",
-          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crm.png",
-          "headshot": "https://images.fotmob.com/image_resources/playerimages/923312.png",
+          "id": "328466",
+          "name": "Kobbie Mainoo",
+          "nameZh": "科比·梅努",
+          "shortName": "K. Mainoo",
+          "shortNameZh": "梅努",
+          "jersey": "37",
+          "position": "Midfielder",
+          "age": 21,
+          "nationality": "England",
+          "nationalityZh": "英格兰",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/1292810.png",
           "statusType": "available",
           "statusLabel": "可用",
           "availabilityScore": 90,
-          "line": "AM",
-          "role": "左翼"
+          "line": "DM",
+          "role": "中场"
         },
         {
           "id": "314858",
@@ -60314,41 +60921,22 @@
           "statusType": "available",
           "statusLabel": "可用",
           "availabilityScore": 90,
-          "line": "AM",
-          "role": "前腰"
+          "line": "DM",
+          "role": "中场"
         },
         {
-          "id": "193297",
-          "name": "Youri Tielemans",
-          "nameZh": "尤里·蒂勒曼斯",
-          "shortName": "Y. Tielemans",
-          "shortNameZh": "蒂勒曼斯",
-          "jersey": "18",
-          "position": "Midfielder",
-          "age": 29,
-          "nationality": "Belgium",
-          "nationalityZh": "比利时",
-          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
-          "headshot": "https://images.fotmob.com/image_resources/playerimages/465960.png",
-          "statusType": "available",
-          "statusLabel": "可用",
-          "availabilityScore": 90,
-          "line": "AM",
-          "role": "右翼"
-        },
-        {
-          "id": "239350",
-          "name": "Noussair Mazraoui",
-          "nameZh": "努赛尔·马兹拉维",
-          "shortName": "N. Mazraoui",
-          "shortNameZh": "马兹拉维",
-          "jersey": "3",
+          "id": "366781",
+          "name": "Patrick Dorgu",
+          "nameZh": "帕特里克·多尔古",
+          "shortName": "P. Dorgu",
+          "shortNameZh": "多尔古",
+          "jersey": "13",
           "position": "Defender",
-          "age": 29,
-          "nationality": "Morocco",
-          "nationalityZh": "摩洛哥",
-          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mor.png",
-          "headshot": "https://images.fotmob.com/image_resources/playerimages/775539.png",
+          "age": 22,
+          "nationality": "Denmark",
+          "nationalityZh": "丹麦",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/den.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/1526560.png",
           "statusType": "available",
           "statusLabel": "可用",
           "availabilityScore": 90,
@@ -60392,6 +60980,25 @@
           "availabilityScore": 90,
           "line": "D",
           "role": "中后卫"
+        },
+        {
+          "id": "239350",
+          "name": "Noussair Mazraoui",
+          "nameZh": "努赛尔·马兹拉维",
+          "shortName": "N. Mazraoui",
+          "shortNameZh": "马兹拉维",
+          "jersey": "3",
+          "position": "Defender",
+          "age": 29,
+          "nationality": "Morocco",
+          "nationalityZh": "摩洛哥",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mor.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/775539.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "D",
+          "role": "右后卫"
         },
         {
           "id": "301425",
@@ -60420,7 +61027,7 @@
         },
         {
           "label": "经验值",
-          "value": 79
+          "value": 78
         },
         {
           "label": "攻守平衡",
@@ -60433,6 +61040,63 @@
       "title": "季前赛预测首发 · 对雷克瑟姆",
       "summary": "以考察新援和年轻球员为主，同时保留部分一线队骨干维持阵型结构与比赛节奏。",
       "players": [
+        {
+          "id": "276327",
+          "name": "Joshua Zirkzee",
+          "nameZh": "约书亚·齐尔克泽",
+          "shortName": "J. Zirkzee",
+          "shortNameZh": "齐尔克泽",
+          "jersey": "11",
+          "position": "Forward",
+          "age": 25,
+          "nationality": "Netherlands",
+          "nationalityZh": "荷兰",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/950830.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "F",
+          "role": "中锋"
+        },
+        {
+          "id": "230945",
+          "name": "Marcus Rashford",
+          "nameZh": "马库斯·拉什福德",
+          "shortName": "M. Rashford",
+          "shortNameZh": "拉什福德",
+          "jersey": "9",
+          "position": "Forward",
+          "age": 29,
+          "nationality": "England",
+          "nationalityZh": "英格兰",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/696365.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "AM",
+          "role": "左翼"
+        },
+        {
+          "id": "124091",
+          "name": "Bruno Fernandes",
+          "nameZh": "布鲁诺·费尔南德斯",
+          "shortName": "B. Fernandes",
+          "shortNameZh": "B费",
+          "jersey": "8",
+          "position": "Midfielder",
+          "age": 32,
+          "nationality": "Portugal",
+          "nationalityZh": "葡萄牙",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/422685.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "AM",
+          "role": "前腰"
+        },
         {
           "id": "291630",
           "name": "Amad Diallo",
@@ -60449,27 +61113,8 @@
           "statusType": "available",
           "statusLabel": "可用",
           "availabilityScore": 90,
-          "line": "F",
-          "role": "中锋"
-        },
-        {
-          "id": "271170",
-          "name": "Bryan Mbeumo",
-          "nameZh": "布莱恩·姆伯莫",
-          "shortName": "B. Mbeumo",
-          "shortNameZh": "姆伯莫",
-          "jersey": "19",
-          "position": "Forward",
-          "age": 27,
-          "nationality": "Cameroon",
-          "nationalityZh": "喀麦隆",
-          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crm.png",
-          "headshot": "https://images.fotmob.com/image_resources/playerimages/923312.png",
-          "statusType": "available",
-          "statusLabel": "可用",
-          "availabilityScore": 90,
           "line": "AM",
-          "role": "左翼"
+          "role": "右翼"
         },
         {
           "id": "314858",
@@ -60487,41 +61132,41 @@
           "statusType": "available",
           "statusLabel": "可用",
           "availabilityScore": 90,
-          "line": "AM",
-          "role": "前腰"
+          "line": "DM",
+          "role": "中场"
         },
         {
-          "id": "193297",
-          "name": "Youri Tielemans",
-          "nameZh": "尤里·蒂勒曼斯",
-          "shortName": "Y. Tielemans",
-          "shortNameZh": "蒂勒曼斯",
-          "jersey": "18",
+          "id": "328466",
+          "name": "Kobbie Mainoo",
+          "nameZh": "科比·梅努",
+          "shortName": "K. Mainoo",
+          "shortNameZh": "梅努",
+          "jersey": "37",
           "position": "Midfielder",
-          "age": 29,
-          "nationality": "Belgium",
-          "nationalityZh": "比利时",
-          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
-          "headshot": "https://images.fotmob.com/image_resources/playerimages/465960.png",
+          "age": 21,
+          "nationality": "England",
+          "nationalityZh": "英格兰",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/1292810.png",
           "statusType": "available",
           "statusLabel": "可用",
           "availabilityScore": 90,
-          "line": "AM",
-          "role": "右翼"
+          "line": "DM",
+          "role": "中场"
         },
         {
-          "id": "239350",
-          "name": "Noussair Mazraoui",
-          "nameZh": "努赛尔·马兹拉维",
-          "shortName": "N. Mazraoui",
-          "shortNameZh": "马兹拉维",
-          "jersey": "3",
+          "id": "356940",
+          "name": "Harry Amass",
+          "nameZh": "哈里·阿马斯",
+          "shortName": "H. Amass",
+          "shortNameZh": "阿马斯",
+          "jersey": "41",
           "position": "Defender",
-          "age": 29,
-          "nationality": "Morocco",
-          "nationalityZh": "摩洛哥",
-          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mor.png",
-          "headshot": "https://images.fotmob.com/image_resources/playerimages/775539.png",
+          "age": 19,
+          "nationality": "England",
+          "nationalityZh": "英格兰",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/1430832.png",
           "statusType": "available",
           "statusLabel": "可用",
           "availabilityScore": 90,
@@ -60529,18 +61174,18 @@
           "role": "左后卫"
         },
         {
-          "id": "233937",
-          "name": "Lisandro Martínez",
-          "nameZh": "利桑德罗·马丁内斯",
-          "shortName": "L. Martínez",
-          "shortNameZh": "利马",
-          "jersey": "6",
+          "id": "238902",
+          "name": "Diogo Dalot",
+          "nameZh": "迪奥戈·达洛特",
+          "shortName": "D. Dalot",
+          "shortNameZh": "达洛特",
+          "jersey": "2",
           "position": "Defender",
-          "age": 28,
-          "nationality": "Argentina",
-          "nationalityZh": "阿根廷",
-          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
-          "headshot": "https://images.fotmob.com/image_resources/playerimages/847983.png",
+          "age": 27,
+          "nationality": "Portugal",
+          "nationalityZh": "葡萄牙",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/751550.png",
           "statusType": "available",
           "statusLabel": "可用",
           "availabilityScore": 90,
@@ -60565,6 +61210,25 @@
           "availabilityScore": 90,
           "line": "D",
           "role": "中后卫"
+        },
+        {
+          "id": "239350",
+          "name": "Noussair Mazraoui",
+          "nameZh": "努赛尔·马兹拉维",
+          "shortName": "N. Mazraoui",
+          "shortNameZh": "马兹拉维",
+          "jersey": "3",
+          "position": "Defender",
+          "age": 29,
+          "nationality": "Morocco",
+          "nationalityZh": "摩洛哥",
+          "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mor.png",
+          "headshot": "https://images.fotmob.com/image_resources/playerimages/775539.png",
+          "statusType": "available",
+          "statusLabel": "可用",
+          "availabilityScore": 90,
+          "line": "D",
+          "role": "右后卫"
         },
         {
           "id": "130877",
@@ -60593,7 +61257,7 @@
         },
         {
           "label": "经验值",
-          "value": 83
+          "value": 80
         },
         {
           "label": "攻守平衡",
